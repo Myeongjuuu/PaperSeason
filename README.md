@@ -2,6 +2,10 @@
 
 연구자를 위한 학회 탐색, 투고 과정, 일정 비교 서비스입니다. GitHub Pages에서 동작하는 정적 페이지이며 공개 공식 페이지를 확인하는 Python 수집기를 포함합니다.
 
+## 공개 페이지
+
+[Paper Season 열기](https://openprojectarchive.github.io/PaperSeason/)
+
 ## 현재 구현
 
 - ML / CV / NLP·LLM / 음성·오디오 / 로보틱스 / AI for Science / Neuroscience / AI 전반의 28종 학회. 연도별 30개 기록(NeurIPS, ICML은 2026/2027을 함께 수록).
@@ -35,7 +39,7 @@ http://127.0.0.1:8765 에서 확인합니다. `index.html` 직접 열기도 가�
 4. **Actions → Publish Paper Season → Run workflow**를 실행합니다.
 5. **Settings → Actions → General → Workflow permissions**에서 저장소 데이터 커밋을 위한 쓰기 권한이 허용되어야 합니다. 조직 정책 / 브랜치 보호로 직접 push가 차단되면 워크플로가 실패하므로 저장소 정책에 맞는 PR 흐름으로 수정해야 합니다.
 
-배포 후 `https://사용자명.github.io/저장소명/`에서 동작합니다. 현재 전달물은 로컬 파일이며 GitHub 배포나 정기 실행을 활성화하지 않았습니다.
+배포 후 `https://사용자명.github.io/저장소명/`에서 동작합니다. 이 저장소는 GitHub Actions로 배포합니다. 공개 주소: https://openprojectarchive.github.io/PaperSeason/
 
 워크플로는 **6시간 간격 (UTC 00:17 / 06:17 / 12:17 / 18:17)**, 수동 실행, `main` push 시 실행됩니다. GitHub 스케줄은 정시 실행을 보장하지 않으며 비활성 저장소에서는 중단될 수 있습니다. 화면의 마지막 실행 시각으로 동작 상태를 확인할 수 있습니다.
 
