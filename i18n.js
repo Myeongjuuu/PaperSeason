@@ -1,11 +1,12 @@
 window.PAPER_I18N = {
+  venueKind:['학회 구분','Venue type'],mainConference:['본 학회','Main conference'],workshop:['워크숍','Workshop'],
   navResearch:['내 연구','My research'],manageResearch:['관심 학회·투고 관리','Saved venues & submissions'],
   navSchedule:['일정 보드','Schedule'],navProcess:['투고 과정','Submission journey'],navData:['출처·업데이트','Sources & updates'],
   eyebrow:['연구자를 위한 학회 탐색과 투고 일정','Conference discovery & deadlines for researchers'],
   title:['연구의 다음 일정, 한눈에','Your next research milestone, at a glance'],
   intro:['어디에 투고할지부터, 다음에 무엇을 준비할지까지.','Find where to submit. Know what comes next.'],
   fields:['연구 분야','Research fields'],search:['학회·연구 주제·도시 검색','Search conference, research topic, or city'],
-  allFields:['전체 분야','All fields'],all:['전체','All'],submission:['제출·등록','Submissions'],conference:['학회 개최','Conferences'],review:['심사·결과','Reviews & decisions'],
+  allFields:['전체 분야','All fields'],all:['전체','All'],submission:['제출·등록','Submissions'],conference:['개최','Meetings'],review:['심사·결과','Reviews & decisions'],
   starred:['관심 학회만','Saved only'],past:['지난 일정 포함','Include past events'],status:['일정 상태','Event status'],sort:['정렬','Sort'],timezone:['표시 시간','Timezone'],
   soon:['7일 이내','Within 7 days'],upcoming:['다가오는 일정','Upcoming'],unknown:['공식 발표 전','Not announced'],closed:['지난 일정','Past'],changed:['일정 변경됨','Date changed'],
   deadlineSort:['가까운 일정순','Next event first'],nameSort:['학회 이름순','Conference name'],kst:['한국 (KST)','Korea (KST)'],original:['공식 시간','Original timezone'],

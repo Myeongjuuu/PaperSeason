@@ -1820,5 +1820,434 @@
       "생체 영상"
     ],
     "kind": "conference"
+  },
+  {
+    "id": "ccai26",
+    "name": "Climate Change AI",
+    "fullName": "Tackling Climate Change with Machine Learning",
+    "kind": "workshop",
+    "parent": "NeurIPS",
+    "year": 2026,
+    "field": "Science",
+    "location": "Sydney, Australia",
+    "source": "https://www.climatechange.ai/events/neurips2026",
+    "tags": [
+      "climate",
+      "energy",
+      "기후",
+      "환경"
+    ],
+    "events": [
+      {
+        "stage": "abstract",
+        "label": "초록 제출",
+        "type": "submission",
+        "source": "https://www.climatechange.ai/events/neurips2026",
+        "at": "2026-08-29T23:59:00-12:00",
+        "original": "2026-08-29 23:59 AoE"
+      },
+      {
+        "stage": "paper",
+        "label": "본논문 제출",
+        "type": "submission",
+        "source": "https://www.climatechange.ai/events/neurips2026",
+        "at": "2026-08-29T23:59:00-12:00",
+        "original": "2026-08-29 23:59 AoE"
+      },
+      {
+        "stage": "notification",
+        "label": "채택 결과 발표",
+        "type": "review",
+        "source": "https://www.climatechange.ai/events/neurips2026",
+        "at": "2026-09-29T23:59:00-12:00",
+        "original": "2026-09-29 23:59 AoE"
+      },
+      {
+        "stage": "conference",
+        "label": "워크숍 개최",
+        "type": "conference",
+        "source": "https://www.climatechange.ai/events/neurips2026",
+        "date": "2026-12-11",
+        "end": "2026-12-11",
+        "zone": "Australia/Sydney"
+      }
+    ],
+    "milestones": {
+      "abstract": {
+        "at": "2026-08-29T23:59:00-12:00",
+        "original": "2026-08-29 23:59 AoE",
+        "source": "https://www.climatechange.ai/events/neurips2026",
+        "checked": "2026-12-03",
+        "evidence": "Abstract submission deadline: August 22, 2026, extended to August 29, 2026, 23:59 AoE",
+        "auto": true
+      },
+      "paper": {
+        "at": "2026-08-29T23:59:00-12:00",
+        "original": "2026-08-29 23:59 AoE",
+        "source": "https://www.climatechange.ai/events/neurips2026",
+        "checked": "2026-12-03",
+        "evidence": "Submission deadline for workshop contributions: August 29, 2026, 23:59 AoE",
+        "auto": true
+      },
+      "notification": {
+        "at": "2026-09-29T23:59:00-12:00",
+        "original": "2026-09-29 23:59 AoE",
+        "source": "https://www.climatechange.ai/events/neurips2026",
+        "checked": "2026-12-03",
+        "evidence": "Decisions released: September 29, 2026, 23:59 AoE",
+        "auto": true
+      },
+      "conference": {
+        "date": "2026-12-11",
+        "end": "2026-12-11",
+        "zone": "Australia/Sydney",
+        "source": "https://www.climatechange.ai/events/neurips2026",
+        "checked": "2026-12-03",
+        "evidence": "Workshop date: December 11, 2026",
+        "auto": true
+      }
+    }
+  },
+  {
+    "id": "opt26",
+    "name": "OPT",
+    "fullName": "Optimization for Machine Learning",
+    "kind": "workshop",
+    "parent": "NeurIPS",
+    "year": 2026,
+    "field": "ML",
+    "location": "Sydney, Australia",
+    "source": "https://opt-ml.org/index.html",
+    "tags": [
+      "optimization",
+      "최적화"
+    ],
+    "events": [
+      {
+        "stage": "paper",
+        "label": "본논문 제출",
+        "type": "submission",
+        "source": "https://opt-ml.org/index.html",
+        "at": "2026-09-04T23:59:00-12:00",
+        "original": "2026-09-04 23:59 AoE"
+      },
+      {
+        "stage": "notification",
+        "label": "채택 결과 발표",
+        "type": "review",
+        "source": "https://opt-ml.org/index.html",
+        "date": "2026-09-29",
+        "end": "2026-09-29",
+        "dateOnly": true,
+        "original": "2026-09-29 · time not announced"
+      },
+      {
+        "stage": "camera",
+        "label": "최종 논문 제출",
+        "type": "submission",
+        "source": "https://opt-ml.org/index.html",
+        "date": "2026-11-27",
+        "end": "2026-11-27",
+        "dateOnly": true,
+        "original": "2026-11-27 · 시각 미공개"
+      },
+      {
+        "stage": "conference",
+        "label": "워크숍 개최",
+        "type": "conference",
+        "source": "https://opt-ml.org/index.html",
+        "date": "2026-12-11",
+        "end": "2026-12-11",
+        "zone": "Australia/Sydney"
+      }
+    ],
+    "milestones": {
+      "paper": {
+        "at": "2026-09-04T23:59:00-12:00",
+        "original": "2026-09-04 23:59 AoE",
+        "source": "https://opt-ml.org/index.html",
+        "checked": "2026-12-03",
+        "evidence": "Deadline for submission of papers: September 4, 2026 (AoE)",
+        "auto": true
+      },
+      "notification": {
+        "on": "2026-09-29",
+        "original": "2026-09-29 · time not announced",
+        "source": "https://opt-ml.org/index.html",
+        "checked": "2026-12-03",
+        "evidence": "Notification of acceptance: September 29, 2026 (AoE)",
+        "auto": true
+      },
+      "camera": {
+        "on": "2026-11-27",
+        "original": "2026-11-27 · 시각 미공개",
+        "source": "https://opt-ml.org/index.html",
+        "checked": "2026-12-03",
+        "evidence": "Camera-ready papers upload to openreview: Nov 27, 2026 ( OPT2026 style file required )",
+        "auto": true
+      },
+      "conference": {
+        "date": "2026-12-11",
+        "end": "2026-12-11",
+        "zone": "Australia/Sydney",
+        "source": "https://opt-ml.org/index.html",
+        "checked": "2026-12-03",
+        "evidence": "Workshop date: December 11, 2026",
+        "auto": true
+      }
+    }
+  },
+  {
+    "id": "robotlearning26",
+    "name": "Robot Learning",
+    "fullName": "8th Robot Learning Workshop: Is Physical AI Going Zero-Shot?",
+    "kind": "workshop",
+    "parent": "NeurIPS",
+    "year": 2026,
+    "field": "Robotics",
+    "location": "Sydney, Australia",
+    "source": "https://www.robot-learning.ml/2026/submissions/",
+    "tags": [
+      "physical AI",
+      "robot learning",
+      "로봇학습"
+    ],
+    "events": [
+      {
+        "stage": "paper",
+        "label": "본논문 제출",
+        "type": "submission",
+        "source": "https://www.robot-learning.ml/2026/submissions/",
+        "at": "2026-09-02T23:59:00-12:00",
+        "original": "2026-09-02 23:59 AoE"
+      },
+      {
+        "stage": "notification",
+        "label": "채택 결과 발표",
+        "type": "review",
+        "source": "https://www.robot-learning.ml/2026/submissions/",
+        "date": "2026-09-29",
+        "end": "2026-09-29",
+        "dateOnly": true,
+        "original": "2026-09-29 · 시각 미공개"
+      },
+      {
+        "stage": "camera",
+        "label": "최종 논문 제출",
+        "type": "submission",
+        "source": "https://www.robot-learning.ml/2026/submissions/",
+        "at": "2026-11-06T23:59:00-12:00",
+        "original": "2026-11-06 23:59 AoE"
+      },
+      {
+        "stage": "conference",
+        "label": "워크숍 개최",
+        "type": "conference",
+        "source": "https://www.robot-learning.ml/2026/submissions/",
+        "date": "2026-12-12",
+        "end": "2026-12-12",
+        "zone": "Australia/Sydney"
+      }
+    ],
+    "milestones": {
+      "paper": {
+        "at": "2026-09-02T23:59:00-12:00",
+        "original": "2026-09-02 23:59 AoE",
+        "source": "https://www.robot-learning.ml/2026/submissions/",
+        "checked": "2026-12-03",
+        "evidence": "Submission Deadline : September 2, 2026 (11:59 PM AoE)",
+        "auto": true
+      },
+      "notification": {
+        "on": "2026-09-29",
+        "original": "2026-09-29 · 시각 미공개",
+        "source": "https://www.robot-learning.ml/2026/submissions/",
+        "checked": "2026-12-03",
+        "evidence": "Decisions Announced : September 29, 2026",
+        "auto": true
+      },
+      "camera": {
+        "at": "2026-11-06T23:59:00-12:00",
+        "original": "2026-11-06 23:59 AoE",
+        "source": "https://www.robot-learning.ml/2026/submissions/",
+        "checked": "2026-12-03",
+        "evidence": "Camera Ready Deadline : November 6, 2026 (11:59 PM AoE)",
+        "auto": true
+      },
+      "conference": {
+        "date": "2026-12-12",
+        "end": "2026-12-12",
+        "zone": "Australia/Sydney",
+        "source": "https://www.robot-learning.ml/2026/submissions/",
+        "checked": "2026-12-03",
+        "evidence": "Workshop Day : Saturday, December 12, 2026 @ NeurIPS 2026, Sydney (Grand Ballroom B2 & B3)",
+        "auto": true
+      }
+    }
+  },
+  {
+    "id": "brainbody26",
+    "name": "Brain & Body FM",
+    "fullName": "Foundation Models for the Brain and Body",
+    "kind": "workshop",
+    "parent": "NeurIPS",
+    "year": 2026,
+    "field": "Neuroscience",
+    "location": "Sydney, Australia",
+    "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
+    "tags": [
+      "EEG",
+      "BCI",
+      "foundation models",
+      "뇌파",
+      "biosignals"
+    ],
+    "events": [
+      {
+        "stage": "paper",
+        "label": "본논문 제출",
+        "type": "submission",
+        "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
+        "at": "2026-09-05T23:59:00-12:00",
+        "original": "2026-09-05 23:59 AoE"
+      },
+      {
+        "stage": "notification",
+        "label": "채택 결과 발표",
+        "type": "review",
+        "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
+        "date": "2026-09-29",
+        "end": "2026-09-29",
+        "dateOnly": true,
+        "original": "2026-09-29 · 시각 미공개"
+      },
+      {
+        "stage": "camera",
+        "label": "최종 논문 제출",
+        "type": "submission",
+        "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
+        "date": "2026-11-06",
+        "end": "2026-11-06",
+        "dateOnly": true,
+        "original": "2026-11-06 · 시각 미공개"
+      },
+      {
+        "stage": "conference",
+        "label": "워크숍 개최",
+        "type": "conference",
+        "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
+        "date": "2026-12-12",
+        "end": "2026-12-12",
+        "zone": "Australia/Sydney"
+      }
+    ],
+    "milestones": {
+      "paper": {
+        "at": "2026-09-05T23:59:00-12:00",
+        "original": "2026-09-05 23:59 AoE",
+        "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
+        "checked": "2026-12-03",
+        "evidence": "Submission Deadline September 5, 2026 AoE",
+        "auto": true
+      },
+      "notification": {
+        "on": "2026-09-29",
+        "original": "2026-09-29 · 시각 미공개",
+        "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
+        "checked": "2026-12-03",
+        "evidence": "Accept/Reject Notification September 29, 2026",
+        "auto": true
+      },
+      "camera": {
+        "on": "2026-11-06",
+        "original": "2026-11-06 · 시각 미공개",
+        "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
+        "checked": "2026-12-03",
+        "evidence": "Camera Ready Deadline November 6, 2026 Upcoming",
+        "auto": true
+      },
+      "conference": {
+        "date": "2026-12-12",
+        "end": "2026-12-12",
+        "zone": "Australia/Sydney",
+        "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
+        "checked": "2026-12-03",
+        "evidence": "Workshop December 12, 2026 Upcoming",
+        "auto": true
+      }
+    }
+  },
+  {
+    "id": "ai4mat26",
+    "name": "AI4Mat",
+    "fullName": "AI for Accelerated Materials Design",
+    "kind": "workshop",
+    "parent": "NeurIPS",
+    "year": 2026,
+    "field": "Science",
+    "location": "Sydney, Australia",
+    "source": "https://sites.google.com/view/ai4mat/submissions",
+    "tags": [
+      "materials",
+      "chemistry",
+      "신소재",
+      "화학"
+    ],
+    "events": [
+      {
+        "stage": "paper",
+        "label": "본논문 제출",
+        "type": "submission",
+        "source": "https://sites.google.com/view/ai4mat/submissions",
+        "at": "2026-08-29T23:59:00-12:00",
+        "original": "2026-08-29 23:59 AoE"
+      },
+      {
+        "stage": "notification",
+        "label": "채택 결과 발표",
+        "type": "review",
+        "source": "https://sites.google.com/view/ai4mat/submissions",
+        "date": "2026-09-29",
+        "end": "2026-09-29",
+        "dateOnly": true,
+        "original": "2026-09-29 · 시각 미공개"
+      },
+      {
+        "stage": "conference",
+        "label": "워크숍 개최",
+        "type": "conference",
+        "source": "https://sites.google.com/view/ai4mat/schedule",
+        "date": "2026-12-12",
+        "end": "2026-12-12",
+        "zone": "Australia/Sydney"
+      }
+    ],
+    "milestones": {
+      "paper": {
+        "at": "2026-08-29T23:59:00-12:00",
+        "original": "2026-08-29 23:59 AoE",
+        "source": "https://sites.google.com/view/ai4mat/submissions",
+        "checked": "2026-12-03",
+        "evidence": "Submission Deadline: August 29th , 2026 (AOE)",
+        "auto": true
+      },
+      "notification": {
+        "on": "2026-09-29",
+        "original": "2026-09-29 · 시각 미공개",
+        "source": "https://sites.google.com/view/ai4mat/submissions",
+        "checked": "2026-12-03",
+        "evidence": "Author Notification Deadline: September 29th, 2026",
+        "auto": true
+      },
+      "conference": {
+        "date": "2026-12-12",
+        "end": "2026-12-12",
+        "zone": "Australia/Sydney",
+        "source": "https://sites.google.com/view/ai4mat/schedule",
+        "checked": "2026-12-03",
+        "evidence": "workshop is scheduled to be on December 12 , 2026",
+        "auto": true
+      }
+    }
   }
 ]

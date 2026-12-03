@@ -13,6 +13,7 @@ from pathlib import Path
 import re
 from urllib.request import Request, urlopen
 from official_adapters import CUSTOM_SOURCES, extract_custom
+from workshop_adapters import WORKSHOPS, extract_workshop
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGES = [
@@ -118,6 +119,9 @@ def apply_update(c,stage,value,source,evidence,now,changes):
         elif 'on' in value:
             for k in ('at','on'): e.pop(k,None)
             e.update(date=value['on'],end=value['on'],dateOnly=True,original=value.get('original',value['on']),source=source)
+        elif 'date' in value:
+            for k in ('at','on','dateOnly'):e.pop(k,None)
+            e.update(value);e['source']=source
 
 def infer_stage(e):
     label=e['label']
@@ -150,8 +154,8 @@ def main():
                 records[e['stage']].setdefault('source',c['source'])
                 records[e['stage']].setdefault('checked','2026-12-03')
         if args.offline or (target and c['id'] not in target): continue
-        url,section=SOURCES.get(c['id'],(CUSTOM_SOURCES.get(c['id'],c['source']),None))
-        automatic=bool(section or c['id'] in CUSTOM_SOURCES)
+        url,section=SOURCES.get(c['id'],(WORKSHOPS[c['id']]['pages'][0] if c['id'] in WORKSHOPS else CUSTOM_SOURCES.get(c['id'],c['source']),None))
+        automatic=bool(section or c['id'] in CUSTOM_SOURCES or c['id'] in WORKSHOPS)
         entry={'id':c['id'],'source':url,'checked_at':now,'mode':'automatic' if automatic else 'monitor'}
         try:
             content,kind=fetch(url)
@@ -162,7 +166,20 @@ def main():
             fingerprint=hashlib.sha256(stable).hexdigest()
             entry['fingerprint']=fingerprint
             entry['changed']=bool(old.get(c['id'],{}).get('fingerprint') and old[c['id']]['fingerprint']!=fingerprint)
-            if c['id'] in CUSTOM_SOURCES:
+            if c['id'] in WORKSHOPS:
+                updates=extract_workshop(c['id'],content.decode('utf-8',errors='replace'),url,parse_date)
+                for extra_url in WORKSHOPS[c['id']]['pages'][1:]:
+                    extra,_=fetch(extra_url)
+                    updates+=extract_workshop(c['id'],extra.decode('utf-8',errors='replace'),extra_url,parse_date)
+                if not updates:raise ValueError('Workshop schedule not found; last verified dates retained')
+                for stage,value,source,evidence in updates:apply_update(c,stage,value,source,evidence,now,changes)
+                collected={x[0] for x in updates}
+                expected=set(WORKSHOPS[c['id']]['rules'])|{'conference'}
+                missing=sorted(expected-collected)
+                for stage in missing:
+                    if stage in records:records[stage]['needs_review']=True
+                entry.update(status='needs-review' if missing else 'synced',updated_fields=len(updates),review_fields=missing)
+            elif c['id'] in CUSTOM_SOURCES:
                 updates=extract_custom(c['id'],content.decode('utf-8',errors='replace'),parse_date)
                 if not updates: raise ValueError('Published-date structure changed; last verified values retained')
                 for stage,value,evidence in updates:apply_update(c,stage,value,url,evidence,now,changes)

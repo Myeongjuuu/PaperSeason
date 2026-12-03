@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-03T08:38:29+00:00",
+  "last_run": "2026-12-03T08:44:11+00:00",
   "sources": [
     {
       "id": "neurips26",
@@ -312,6 +312,61 @@
       "changed": false,
       "status": "monitored",
       "message": "공식 페이지 변경 감시 · 날짜 자동 추출 규칙은 아직 미지원"
+    },
+    {
+      "id": "ccai26",
+      "source": "https://www.climatechange.ai/events/neurips2026",
+      "checked_at": "2026-12-03T08:43:07+00:00",
+      "mode": "automatic",
+      "fingerprint": "1b808b957a873aa80549bceb3f1ad90ac3012e5c39d8998c71b845755aef6d2a",
+      "changed": false,
+      "status": "synced",
+      "updated_fields": 4,
+      "review_fields": []
+    },
+    {
+      "id": "opt26",
+      "source": "https://opt-ml.org/index.html",
+      "checked_at": "2026-12-03T08:43:07+00:00",
+      "mode": "automatic",
+      "fingerprint": "7c6fd5e2d4d770dc4e77aa81f32adfa5cc5cc6c74e8386c79ebf133dffe26ad2",
+      "changed": false,
+      "status": "synced",
+      "updated_fields": 4,
+      "review_fields": []
+    },
+    {
+      "id": "robotlearning26",
+      "source": "https://www.robot-learning.ml/2026/submissions/",
+      "checked_at": "2026-12-03T08:43:07+00:00",
+      "mode": "automatic",
+      "fingerprint": "f02562cdc254dade00f1cfec717ba261c87446ffc7aae083f7dd2f8dc57ba2b0",
+      "changed": false,
+      "status": "synced",
+      "updated_fields": 4,
+      "review_fields": []
+    },
+    {
+      "id": "brainbody26",
+      "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
+      "checked_at": "2026-12-03T08:43:07+00:00",
+      "mode": "automatic",
+      "fingerprint": "2581af0eac57891f51a8aa29843ecb0298be40e10c23945e6d2d506d11d35fdf",
+      "changed": false,
+      "status": "synced",
+      "updated_fields": 4,
+      "review_fields": []
+    },
+    {
+      "id": "ai4mat26",
+      "source": "https://sites.google.com/view/ai4mat/submissions",
+      "checked_at": "2026-12-03T08:44:11+00:00",
+      "mode": "automatic",
+      "fingerprint": "5597a1884bae63976093577b156149869f4dbfb90e7bd7d8930d6dea16e4b900",
+      "changed": false,
+      "status": "synced",
+      "updated_fields": 3,
+      "review_fields": []
     }
   ]
 }

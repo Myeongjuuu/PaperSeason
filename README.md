@@ -8,8 +8,8 @@
 
 ## 현재 구현
 
-- ML / CV / NLP·LLM / 음성·오디오 / 로보틱스 / AI for Science / Neuroscience / AI 전반의 28종 학회. 연도별 30개 기록(NeurIPS, ICML은 2026/2027을 함께 수록).
-- 가까운 일정 보드, 학회 찾기, 월간 달력, 90일 타임라인. 한국어·영어 전환을 지원합니다. 학회 개최는 주 경계에서만 나뉘는 연속 기간 막대.
+- ML / CV / NLP·LLM / 음성·오디오 / 로보틱스 / AI for Science / Neuroscience / AI 전반의 28종 학회와 NeurIPS 워크숍 5종. 연도별 35개 기록(NeurIPS, ICML은 2026/2027을 함께 수록).
+- 가까운 일정 보드, 학회 찾기, 월간 달력, 월·날짜별로 묶은 90일 타임라인(7/30/90일 선택). 한국어·영어 전환을 지원합니다. 학회 개최는 주 경계에서만 나뉘는 연속 기간 막대.
 - 유형 / 분야 / 검색 / 관심 학회 / 지난 일정 / 상태 필터와 목록 정렬.
 - 정확한 날짜와 시간, KST / UTC / 공식 시간 전환. 시각 미공개 일정은 날짜로만 표시.
 - `.ics` 캘린더 저장. 날짜만 공개된 일정은 종일 일정으로 저장.
@@ -60,7 +60,7 @@ http://127.0.0.1:8765 에서 확인합니다. `index.html` 직접 열기도 가�
 
 ## 자동화 범위
 
-### 날짜 자동 추출 지원: 12개 연도별 일정
+### 날짜 자동 추출 지원: 17개 연도별 일정
 
 - ICML 2026 / ICML 2027
 - ICLR 2027
@@ -68,6 +68,7 @@ http://127.0.0.1:8765 에서 확인합니다. `index.html` 직접 열기도 가�
 - CVPR 2027
 - AISTATS 2027
 - INTERSPEECH / ICASSP / ICRA / MICCAI / EMBC / ISBI 2027
+- NeurIPS 2026 워크숍: Brain & Body FM / Robot Learning / OPT / AI4Mat / Climate Change AI
 
 공식 Dates 페이지의 메인 논문 표 또는 해당 공식 출처 전용 규칙으로 읽습니다. 지원 라벨이 있고 날짜가 하나로 해석되는 경우 갱신합니다. 현재 어댑터는 메인 표에 존재하는 단계만 수집하므로, 다른 저자 안내 페이지에 있는 날짜까지 자동 수집하지는 않습니다.
 
@@ -91,6 +92,24 @@ http://127.0.0.1:8765 에서 확인합니다. `index.html` 직접 열기도 가�
 - 네트워크 오류 / 구조 변경 시 해당 출처의 기존 값을 보존하고 실패 상태를 공개합니다.
 - 스크립트와 nonce를 제외한 공개 텍스트를 비교해 무의미한 페이지 변경 감지를 줄입니다.
 - 모든 일정과 변경 감지가 완전히 자동으로 해결되는 버전은 아닙니다. 어댑터 지원 범위 밖의 일정에는 추가 확인이 필요합니다.
+
+## 워크숍
+
+워크숍은 `kind: workshop`, `parent: NeurIPS`를 가진 독립적인 연도별 투고처입니다. 본 학회의 권장 제출일을 복사하지 않습니다. 각 워크숍의 자체 CFP에서 초록·논문·결과·최종본·개최일을 읽으며, 동일한 6시간 GitHub Actions 실행에서 갱신하고 연장 이력을 남깁니다. 본 학회/워크숍 필터, 관심 저장, 달력, 개인 사이클에 함께 연결됩니다.
+
+수록 및 자동 추출 출처:
+
+- Brain & Body FM: https://brainbodyfm-workshop.github.io/call-for-papers.html
+- Robot Learning: https://www.robot-learning.ml/2026/submissions/
+- OPT: https://opt-ml.org/index.html
+- AI4Mat: https://sites.google.com/view/ai4mat/submissions 및 /schedule
+- Climate Change AI: https://www.climatechange.ai/events/neurips2026
+
+NeurIPS 공식 채택 목록: https://blog.neurips.cc/2026/08/10/announcing-the-neurips-2026-workshops/
+
+2026년 등록 출처를 대상으로 하며, 새 워크숍이나 다음 연도 출처를 자동 생성하지 않습니다. 루트 사이트가 2027년으로 바뀌면 2026년 날짜를 덮어쓰지 않고 수집 확인 상태를 남깁니다. 취소선이 옛 날짜를 뜻하는 경우와 종료된 마감 전체를 취소선으로 표시하는 경우를 출처별로 구분합니다. AI4Mat 개최일은 불확정 CFP 문구 대신 확정 일정 페이지에서 읽습니다.
+
+날짜/워크숍 테스트 22개와 개인 기록 테스트 5개를 배포 때 실행합니다.
 
 ## 소스 수정
 
