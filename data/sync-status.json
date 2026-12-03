@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-03T08:22:49+00:00",
+  "last_run": "2026-12-03T08:25:23+00:00",
   "sources": [
     {
       "id": "neurips26",
       "source": "https://nips.cc/Conferences/2026/Dates",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "automatic",
       "fingerprint": "969136e3ef270c3a9f85087b132962fd67332e82cd25a82bfc5b2bedffdf7208",
       "changed": false,
@@ -15,7 +15,7 @@
     {
       "id": "icml27",
       "source": "https://icml.cc/Conferences/2027/Dates",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "automatic",
       "fingerprint": "87360a784dc3a7d9fffca07d429b24e04f9462bbdc337e7b1482a21a757bda6a",
       "changed": false,
@@ -26,10 +26,10 @@
     {
       "id": "iclr27",
       "source": "https://iclr.cc/Conferences/2027/Dates",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "automatic",
-      "fingerprint": "0599b53a69de24390b818ca1ceb3bf778ab44be865ef7c75126e6fe9b1348a2e",
-      "changed": false,
+      "fingerprint": "9a77dcb0320d9e960858a5cccafb313833b27f793f948d4eb8110c218acea054",
+      "changed": true,
       "status": "synced",
       "updated_fields": 8,
       "review_fields": []
@@ -37,7 +37,7 @@
     {
       "id": "aistats27",
       "source": "https://virtual.aistats.org/Conferences/2027/Dates",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "automatic",
       "fingerprint": "48e6cb931e6110897e7775e7c0d14a5bc4e786131132c228a10ed9a28f50ad28",
       "changed": false,
@@ -48,7 +48,7 @@
     {
       "id": "cvpr27",
       "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "automatic",
       "fingerprint": "a6d63b23c05331cb0926c4a439a21677d48df59ffeeaa8aafe32ebe8aab31d64",
       "changed": false,
@@ -59,7 +59,7 @@
     {
       "id": "neurips27",
       "source": "https://neurips.cc/Conferences/FutureMeetings",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "936843f92ecf01198e1ba0dda3b372d625160fdbfd4e4da652d56bd589d7d109",
       "changed": false,
@@ -69,7 +69,7 @@
     {
       "id": "uai27",
       "source": "https://www.auai.org/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "c7da11b34e1277521d83b49b5229cf9a2ecbabe66014fc390db17cc240bfe4f9",
       "changed": false,
@@ -79,27 +79,27 @@
     {
       "id": "iccv27",
       "source": "https://iccv.thecvf.com/Conferences/2027/Dates",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
-      "fingerprint": "74173a9160c4453b918dfb1b9b7b669bfee1701aacbbb7156c5fc037bd0740ea",
-      "changed": false,
-      "status": "monitored",
+      "fingerprint": "9c0f5e83479f305400e12d4031be0d630363a3efc484929705c10668398eb1e7",
+      "changed": true,
+      "status": "changed-review",
       "message": "공식 페이지 변경 감시 · 날짜 자동 추출 규칙은 아직 미지원"
     },
     {
       "id": "eccv26",
       "source": "https://eccv.ecva.net/Conferences/2026/Dates",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
-      "fingerprint": "c972b65f9c2b733f3d2e27c4c5e0fe1629fc1cf8b623b39656ddbb4f9ade24fc",
-      "changed": false,
-      "status": "monitored",
+      "fingerprint": "acccad987f067c485dd8964b16d282114893da4c76ee3515686815c928a6cb5c",
+      "changed": true,
+      "status": "changed-review",
       "message": "공식 페이지 변경 감시 · 날짜 자동 추출 규칙은 아직 미지원"
     },
     {
       "id": "acl27",
       "source": "https://2027.aclweb.org/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "8e7165f12d0be81912a39711a228034af03df7a15a90e914b05faedf8933a283",
       "changed": false,
@@ -109,7 +109,7 @@
     {
       "id": "emnlp27",
       "source": "https://2027.aclweb.org/assets/docs/Sponsorship_brochure_for_ACL_2027_Conferences_-_2026-11-11.pdf",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "163e0c9215007b82a9fd5c44653ba2e043e77327bb8f9cd23849867ec18f88c1",
       "changed": false,
@@ -119,7 +119,7 @@
     {
       "id": "naacl27",
       "source": "https://2027.naacl.org/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "946ede9b0cc2ab93a60103d29641ce77005b0e48de26f97c5a05a8e458f7467b",
       "changed": false,
@@ -129,7 +129,7 @@
     {
       "id": "eacl27",
       "source": "https://2027.eacl.org/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "00e4120a9cdebe848896e3ff22d95d1411c092caba04c854779e86cbaa47cca7",
       "changed": false,
@@ -139,7 +139,7 @@
     {
       "id": "colm27",
       "source": "https://colm.cc/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "72c675c8da020bf34ec61a4f1e70c30c073a07136d20b06a0624983f3aeb5f60",
       "changed": false,
@@ -149,7 +149,7 @@
     {
       "id": "aaai27",
       "source": "https://aaai.org/conference/aaai/aaai-27/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "d4b85cd371c8ca9b8a85ed65b03d8e32fac0996cc39a67ca974860138265d694",
       "changed": false,
@@ -159,7 +159,7 @@
     {
       "id": "ijcai27",
       "source": "https://2027.ijcai.org/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "f3b826c64011d20293fe2e6874db11a947fef1cf5a803c3a2e4db263f2296ec4",
       "changed": false,
@@ -169,7 +169,7 @@
     {
       "id": "sfn27",
       "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "38ca8d20a2b574edf1a2288c6833a97b1ea3a33bad6afd6300aa5a42edc1c4e7",
       "changed": false,
@@ -179,7 +179,7 @@
     {
       "id": "cosyne27",
       "source": "https://www.cosyne.org/cosyne-home",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "5306628d58ce9d36bbaf5f60ffda105ac6cedffb2e95dc08964d70feb94c5833",
       "changed": false,
@@ -189,7 +189,7 @@
     {
       "id": "ohbm27",
       "source": "https://humanbrainmapping.org/ohbm-2027/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "ffbde1e672c78b295879c7cf458a8e1db19e397fb328936fd87ef283372eafab",
       "changed": false,
@@ -199,7 +199,7 @@
     {
       "id": "cns27",
       "source": "https://www.cnsorg.org/future-meetings",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "3ddcae26782bf555da676dd8cfec2a350e822c5a2bca766f7aa146a459129490",
       "changed": false,
@@ -209,7 +209,7 @@
     {
       "id": "ccn27",
       "source": "https://www.ccneuro.org/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "bcc5ceb192b51e76ab09b599f61a0ec22c4e4bf0788a603d782f2e65baa6607b",
       "changed": false,
@@ -219,7 +219,7 @@
     {
       "id": "icml26",
       "source": "https://icml.cc/Conferences/2026/Dates",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "automatic",
       "fingerprint": "40f18a63dc6a41d4fb96ccaaf4ba75e43b4ac0cf7e658fa7081fab5efd86b27e",
       "changed": false,
@@ -230,7 +230,7 @@
     {
       "id": "interspeech27",
       "source": "https://interspeech2027.org/calls/call_for_papers/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "automatic",
       "fingerprint": "4def8ce719f035b9149b6282cb6f62a2ba1e60d4a9f17a2ada07ddedf4f6404b",
       "changed": false,
@@ -241,7 +241,7 @@
     {
       "id": "icassp27",
       "source": "https://2027.ieeeicassp.org/important-dates/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "automatic",
       "fingerprint": "af785dad30be128cc1978f4f0f56e5305786577172fcfde0ebb78f48fb901ccf",
       "changed": false,
@@ -252,7 +252,7 @@
     {
       "id": "icra27",
       "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "automatic",
       "fingerprint": "0fbcd97e264f7d42cc5bf1c3616448513560d639a4227e520e095e7d59712dc1",
       "changed": false,
@@ -263,7 +263,7 @@
     {
       "id": "miccai27",
       "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "automatic",
       "fingerprint": "d1db7cbbd67eac8802694124a4d73ed1b2d6aa69801bee896d981bca197e4c9f",
       "changed": false,
@@ -274,7 +274,7 @@
     {
       "id": "embc27",
       "source": "https://embc.embs.org/2027/important-dates/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "automatic",
       "fingerprint": "43b07db102ddc9968ef6c32084c7ca76fe6c998ca6e44e2230d71c8f93779510",
       "changed": false,
@@ -285,7 +285,7 @@
     {
       "id": "isbi27",
       "source": "https://biomedicalimaging.org/2027/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "automatic",
       "fingerprint": "b1d75ce9e5aee0542e88c52ae7f9713fd588327bfb25ff2f7e725d48870c1aba",
       "changed": false,
@@ -296,7 +296,7 @@
     {
       "id": "iros27",
       "source": "https://2027.ieee-iros.org/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "f409b72995b79adbd6e70bdc87a980c1f21af25fd4a28cbcd45146f59fe3c525",
       "changed": false,
@@ -306,7 +306,7 @@
     {
       "id": "corl27",
       "source": "https://www.corl.org/",
-      "checked_at": "2026-12-03T08:22:49+00:00",
+      "checked_at": "2026-12-03T08:25:23+00:00",
       "mode": "monitor",
       "fingerprint": "b29e7d2cb24c417f9e3a9690ff6efac44aef174ef1a3ee00c733056769fb82c1",
       "changed": false,
