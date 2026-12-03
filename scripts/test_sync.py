@@ -1,7 +1,9 @@
 import json
 from pathlib import Path
 import unittest
-from sync_dates import parse_date, Rows, STAGES, apply_update
+from sync_dates import parse_date, Rows, STAGES, apply_update, fetch
+from unittest.mock import patch,MagicMock
+from urllib.error import URLError,HTTPError
 from official_adapters import extract_custom
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -64,5 +66,15 @@ class ScheduleChanges(unittest.TestCase):
     def test_embc_does_not_mix_tracks(self):
         rows=extract_custom('embc27','Full Contributed Papers 24 Jan 2027 Submission Deadline 1 Page Research Poster Papers 22 Feb 2027 Submission Deadline',parse_date)
         self.assertEqual(len(rows),1);self.assertEqual(rows[0][1]['at'],'2027-01-24T23:59:00-12:00')
+
+class SourceRetry(unittest.TestCase):
+    def test_transient_network_failure_is_retried(self):
+        response=MagicMock();response.__enter__.return_value.read.return_value=b'official schedule';response.__enter__.return_value.headers={'Content-Type':'text/html'}
+        with patch('sync_dates.urlopen',side_effect=[URLError('timeout'),response]) as request,patch('sync_dates.time.sleep'):
+            self.assertEqual(fetch('https://example.org')[0],b'official schedule');self.assertEqual(request.call_count,2)
+    def test_access_denied_is_not_retried(self):
+        with patch('sync_dates.urlopen',side_effect=HTTPError('https://example.org',403,'denied',{},None)) as request,patch('sync_dates.time.sleep'):
+            with self.assertRaises(HTTPError):fetch('https://example.org')
+            self.assertEqual(request.call_count,1)
 
 if __name__=='__main__': unittest.main()

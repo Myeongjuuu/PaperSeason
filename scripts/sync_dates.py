@@ -11,7 +11,9 @@ from html import unescape
 import json
 from pathlib import Path
 import re
+import time
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 from official_adapters import CUSTOM_SOURCES, extract_custom
 from workshop_adapters import WORKSHOPS, extract_workshop
 
@@ -132,8 +134,14 @@ def infer_stage(e):
     return e.get('stage','paper')
 
 def fetch(url):
-    with urlopen(Request(url,headers={'User-Agent':'PaperSeason-ScheduleMonitor/1.0 (+public conference dates)'}),timeout=25) as r:
-        return r.read(3_000_000),r.headers.get('Content-Type','')
+    for attempt in range(3):
+        try:
+            with urlopen(Request(url,headers={'User-Agent':'PaperSeason-ScheduleMonitor/1.0 (+public conference dates)'}),timeout=25) as r:
+                return r.read(3_000_000),r.headers.get('Content-Type','')
+        except OSError as exc:
+            if isinstance(exc,HTTPError) and exc.code not in (429,500,502,503,504):raise
+            if attempt==2:raise
+            time.sleep(attempt+1)
 
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument('--offline',action='store_true'); ap.add_argument('--only'); args=ap.parse_args()

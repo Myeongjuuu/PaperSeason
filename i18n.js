@@ -1,8 +1,10 @@
 window.PAPER_I18N = {
+  navWorkshops:['워크숍','Workshops'],
+  backToTop:['맨 위로','Back to top'],
   venueKind:['학회 구분','Venue type'],mainConference:['본 학회','Main conference'],workshop:['워크숍','Workshop'],
-  navResearch:['내 연구','My research'],manageResearch:['관심 학회·투고 관리','Saved venues & submissions'],
+  navResearch:['관심 학회 플랜','Saved venue plans'],manageResearch:['관심 학회·준비 순서','Saved venues & preparation'],
   navSchedule:['일정 보드','Schedule'],navProcess:['투고 과정','Submission journey'],navData:['출처·업데이트','Sources & updates'],
-  eyebrow:['연구자를 위한 학회 탐색과 투고 일정','Conference discovery & deadlines for researchers'],
+  eyebrow:['연구자를 위한 학회 탐색과 투고 일정 사이트','A conference discovery & deadline site for researchers'],
   title:['연구의 다음 일정, 한눈에','Your next research milestone, at a glance'],
   intro:['어디에 투고할지부터, 다음에 무엇을 준비할지까지.','Find where to submit. Know what comes next.'],
   fields:['연구 분야','Research fields'],search:['학회·연구 주제·도시 검색','Search conference, research topic, or city'],

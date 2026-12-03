@@ -25,6 +25,8 @@ jobs:
           python-version: '3.12'
       - name: Sync official schedules
         run: python scripts/sync_dates.py
+      - name: Refresh official workshop directories
+        run: python scripts/sync_catalog.py
       - name: Check dates and data integrity
         run: python -m unittest discover -s scripts -p 'test_*.py'
       - uses: actions/setup-node@v4
@@ -36,7 +38,7 @@ jobs:
         run: |
           git config user.name "paper-season-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/conferences.json data/stages.json data/sync-status.json data/changes.json conferences.js
+          git add data/conferences.json data/stages.json data/sync-status.json data/changes.json data/workshop-catalog.json conferences.js catalog.js
           if ! git diff --cached --quiet; then
             git commit -m "Update official schedules and source health"
             git push origin HEAD:main
@@ -45,7 +47,7 @@ jobs:
       - name: Prepare static files
         run: |
           mkdir -p _site/data
-          cp index.html styles.css app.js i18n.js conferences.js personal-model.js personal.js .nojekyll _site/
+          cp index.html styles.css app.js i18n.js conferences.js personal-model.js personal.js catalog.js catalog-ui.js .nojekyll _site/
           cp data/*.json _site/data/
       - uses: actions/upload-pages-artifact@v4
         with:
