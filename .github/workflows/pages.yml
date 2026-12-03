@@ -27,6 +27,11 @@ jobs:
         run: python scripts/sync_dates.py
       - name: Check dates and data integrity
         run: python -m unittest discover -s scripts -p 'test_*.py'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check personal research records
+        run: node --test scripts/test_personal.cjs
       - name: Record verified data and source health
         run: |
           git config user.name "paper-season-bot"
@@ -40,7 +45,7 @@ jobs:
       - name: Prepare static files
         run: |
           mkdir -p _site/data
-          cp index.html styles.css app.js i18n.js conferences.js .nojekyll _site/
+          cp index.html styles.css app.js i18n.js conferences.js personal-model.js personal.js .nojekyll _site/
           cp data/*.json _site/data/
       - uses: actions/upload-pages-artifact@v4
         with:

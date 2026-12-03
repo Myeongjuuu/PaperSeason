@@ -1,4 +1,5 @@
 window.PAPER_I18N = {
+  navResearch:['내 연구','My research'],manageResearch:['관심 학회·투고 관리','Saved venues & submissions'],
   navSchedule:['일정 보드','Schedule'],navProcess:['투고 과정','Submission journey'],navData:['출처·업데이트','Sources & updates'],
   eyebrow:['연구자를 위한 학회 탐색과 투고 일정','Conference discovery & deadlines for researchers'],
   title:['연구의 다음 일정, 한눈에','Your next research milestone, at a glance'],

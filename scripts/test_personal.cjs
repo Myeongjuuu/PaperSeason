@@ -1,0 +1,10 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const model=require('../personal-model.js');
+const venues=[{id:'a',milestones:{paper:{on:'2027-01-02'},notification:{on:'2027-02-03'},unknown:{}}},{id:'b'}];
+const cycle=(id='one')=>({id,venue:'a',title:'My paper',status:'draft',done:[],tasks:[],notes:'',archived:false});
+test('official checklist contains only published dates in chronological order',()=>{assert.deepEqual(model.officialStages(venues[0]).map(x=>x.id),['paper','notification']);});
+test('backup round trip preserves separate papers, completion and archived state',()=>{const a=cycle(),b=cycle('two');a.done=['paper'];a.notes='<script>notes stay literal</script>';b.archived=true;assert.deepEqual(model.normalize(JSON.parse(JSON.stringify({version:1,cycles:[a,b]})),venues).cycles,[a,b]);});
+test('restore merges without erasing existing records or duplicating IDs',()=>{const a=cycle(),b=cycle('two'),altered={...a,title:'Older backup'};assert.deepEqual(model.merge([a],[altered,b]),[a,b]);});
+test('malformed backups and unknown venue editions are rejected',()=>{for(const data of [{version:2,cycles:[]},{version:1,cycles:[{...cycle(),venue:'missing'}]},{version:1,cycles:[{...cycle(),status:'automatically accepted'}]},{version:1,cycles:[cycle(),cycle()]}])assert.throws(()=>model.normalize(data,venues));});
+test('user progress is never inferred from past official deadlines',()=>{const c=cycle();const old={id:'old',milestones:{paper:{on:'2000-01-01'}}};model.officialStages(old);assert.deepEqual(c.done,[]);assert.equal(c.status,'draft');});
