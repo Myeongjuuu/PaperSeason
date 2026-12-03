@@ -1,0 +1,50 @@
+name: Publish Paper Season
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *' # Check every six hours; scheduled runs may be delayed.
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Sync official schedules
+        run: python scripts/sync_dates.py
+      - name: Check dates and data integrity
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Record verified data and source health
+        run: |
+          git config user.name "paper-season-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/conferences.json data/stages.json data/sync-status.json data/changes.json conferences.js
+          if ! git diff --cached --quiet; then
+            git commit -m "Update official schedules and source health"
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - name: Prepare static files
+        run: |
+          mkdir -p _site/data
+          cp index.html styles.css app.js i18n.js conferences.js .nojekyll _site/
+          cp data/*.json _site/data/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - name: Deploy updated site
+        id: deployment
+        uses: actions/deploy-pages@v4

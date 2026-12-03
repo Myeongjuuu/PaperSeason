@@ -1,0 +1,117 @@
+[
+  {
+    "id": "cfp",
+    "label": "CFP 공개",
+    "group": "준비"
+  },
+  {
+    "id": "profile",
+    "label": "OpenReview 프로필 등록",
+    "group": "준비"
+  },
+  {
+    "id": "abstract",
+    "label": "초록 제출",
+    "group": "제출"
+  },
+  {
+    "id": "paper",
+    "label": "본논문 제출",
+    "group": "제출"
+  },
+  {
+    "id": "paper_update",
+    "label": "논문 수정 마감",
+    "group": "제출"
+  },
+  {
+    "id": "supplement",
+    "label": "추가 자료 제출",
+    "group": "제출"
+  },
+  {
+    "id": "desk",
+    "label": "사전 심사 / Phase 1",
+    "group": "심사"
+  },
+  {
+    "id": "peer",
+    "label": "논문 심사",
+    "group": "심사"
+  },
+  {
+    "id": "reviews",
+    "label": "리뷰 공개",
+    "group": "심사"
+  },
+  {
+    "id": "rebuttal_start",
+    "label": "Rebuttal 시작",
+    "group": "심사"
+  },
+  {
+    "id": "rebuttal_end",
+    "label": "Rebuttal 마감",
+    "group": "심사"
+  },
+  {
+    "id": "discussion_start",
+    "label": "저자·리뷰어 토론 시작",
+    "group": "심사"
+  },
+  {
+    "id": "discussion_end",
+    "label": "저자·리뷰어 토론 마감",
+    "group": "심사"
+  },
+  {
+    "id": "meta_start",
+    "label": "메타리뷰 시작",
+    "group": "심사"
+  },
+  {
+    "id": "meta",
+    "label": "메타리뷰 공개 / 종료",
+    "group": "심사"
+  },
+  {
+    "id": "reviewer_discussion_end",
+    "label": "리뷰어·AC 토론 마감",
+    "group": "심사"
+  },
+  {
+    "id": "commitment",
+    "label": "ARR 커밋",
+    "group": "결과"
+  },
+  {
+    "id": "notification",
+    "label": "채택 결과 발표",
+    "group": "결과"
+  },
+  {
+    "id": "camera",
+    "label": "최종 논문 제출",
+    "group": "결과"
+  },
+  {
+    "id": "registration",
+    "label": "저자 등록",
+    "group": "발표"
+  },
+  {
+    "id": "poster",
+    "label": "포스터·영상 제출",
+    "group": "발표"
+  },
+  {
+    "id": "conference",
+    "label": "학회 개최",
+    "group": "발표"
+  },
+  {
+    "id": "proceedings",
+    "label": "논문집 출판",
+    "group": "발표"
+  }
+]

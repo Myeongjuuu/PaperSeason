@@ -1,0 +1,1824 @@
+[
+  {
+    "id": "neurips26",
+    "name": "NeurIPS",
+    "year": 2026,
+    "field": "ML",
+    "location": "Sydney · Atlanta · Paris",
+    "source": "https://nips.cc/Conferences/2026/Dates",
+    "events": [
+      {
+        "type": "submission",
+        "label": "초록 마감",
+        "at": "2026-05-04T23:59:00-12:00",
+        "original": "2026-05-04 23:59 AoE",
+        "note": "",
+        "stage": "abstract",
+        "source": "https://nips.cc/Conferences/2026/Dates"
+      },
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "at": "2026-05-06T23:59:00-12:00",
+        "original": "2026-05-06 23:59 AoE",
+        "note": "초록 선등록 필요",
+        "stage": "paper",
+        "source": "https://nips.cc/Conferences/2026/Dates"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2026-12-06",
+        "end": "2026-12-12",
+        "zone": "Australia/Sydney",
+        "note": "시드니 일정 기준 · 위성 행사 12월 9–13일",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "abstract": {
+        "at": "2026-05-04T23:59:00-12:00",
+        "original": "2026-05-04 23:59 AoE",
+        "source": "https://nips.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Paper Abstract Submission Deadline | May 04 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "paper": {
+        "at": "2026-05-06T23:59:00-12:00",
+        "original": "2026-05-06 23:59 AoE",
+        "source": "https://nips.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Full Paper Submission Deadline | May 06 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "conference": {
+        "date": "2026-12-06",
+        "end": "2026-12-12",
+        "zone": "Australia/Sydney",
+        "note": "시드니 일정 기준 · 위성 행사 12월 9–13일",
+        "source": "https://nips.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03"
+      },
+      "reviews": {
+        "on": "2026-07-22",
+        "original": "2026-07-22 23:59 AoE · 시각 미공개",
+        "source": "https://nips.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Reviews Released to Authors | Jul 22 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "discussion_start": {
+        "on": "2026-07-27",
+        "original": "2026-07-27 23:59 AoE · 시각 미공개",
+        "source": "https://nips.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Author + Reviewer + AC Discussion Period Starts | Jul 27 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "discussion_end": {
+        "on": "2026-08-03",
+        "original": "2026-08-03 23:59 AoE · 시각 미공개",
+        "source": "https://nips.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Author + Reviewer + AC Discussion Period Ends | Aug 03 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "notification": {
+        "on": "2026-09-24",
+        "original": "2026-09-24 23:59 AoE · 시각 미공개",
+        "source": "https://nips.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Paper Author Notifications | Sep 24 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "camera": {
+        "at": "2026-11-06T23:59:00-12:00",
+        "original": "2026-11-06 23:59 AoE",
+        "source": "https://nips.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Paper Camera Ready Deadline | Nov 06 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "reviewer_discussion_end": {
+        "on": "2026-08-10",
+        "original": "2026-08-10 23:59 AoE · 시각 미공개",
+        "source": "https://nips.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Reviewer + AC Discussion Period Ends | Aug 10 '26 (Anywhere on Earth)",
+        "auto": true
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "neurips27",
+    "name": "NeurIPS",
+    "year": 2027,
+    "field": "ML",
+    "location": "Europe · 도시 확인 대기",
+    "source": "https://neurips.cc/Conferences/FutureMeetings",
+    "events": [
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "at": null,
+        "original": "",
+        "note": "2027 CFP 확인 대기",
+        "stage": "paper"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": null,
+        "end": null,
+        "zone": null,
+        "note": "유럽 개최 예정 · 정확한 날짜 확인 대기",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {},
+    "kind": "conference"
+  },
+  {
+    "id": "icml27",
+    "name": "ICML",
+    "year": 2027,
+    "field": "ML",
+    "location": "Rio de Janeiro, Brazil",
+    "source": "https://icml.cc/Conferences/2027/CallForPapers",
+    "events": [
+      {
+        "type": "submission",
+        "label": "초록 마감",
+        "at": "2027-01-14T23:59:00-12:00",
+        "original": "2027-01-14 23:59 AoE",
+        "note": "",
+        "stage": "abstract",
+        "source": "https://icml.cc/Conferences/2027/Dates"
+      },
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "at": "2027-01-22T23:59:00-12:00",
+        "original": "2027-01-22 23:59 AoE",
+        "note": "초록 선등록 필요",
+        "stage": "paper",
+        "source": "https://icml.cc/Conferences/2027/Dates"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-07-31",
+        "end": "2027-08-06",
+        "zone": "America/Sao_Paulo",
+        "note": "Expo·튜토리얼·워크숍 포함",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "abstract": {
+        "at": "2027-01-14T23:59:00-12:00",
+        "original": "2027-01-14 23:59 AoE",
+        "source": "https://icml.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Abstract Submission Deadline | Jan 14 '27 (Anywhere on Earth)",
+        "auto": true
+      },
+      "paper": {
+        "at": "2027-01-22T23:59:00-12:00",
+        "original": "2027-01-22 23:59 AoE",
+        "source": "https://icml.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Full Paper Submission Deadline | Jan 22 '27 (Anywhere on Earth)",
+        "auto": true
+      },
+      "conference": {
+        "date": "2027-07-31",
+        "end": "2027-08-06",
+        "zone": "America/Sao_Paulo",
+        "note": "Expo·튜토리얼·워크숍 포함",
+        "source": "https://icml.cc/Conferences/2027/CallForPapers",
+        "checked": "2026-12-03"
+      },
+      "profile": {
+        "at": "2026-12-31T23:59:00-12:00",
+        "original": "2026-12-31 23:59 AoE",
+        "source": "https://icml.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Suggested OpenReview Account Creation Deadline | Dec 31 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "desk": {
+        "on": "2027-02-23",
+        "original": "2027-02-23 · 시각 미공개",
+        "source": "https://icml.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "First-Stage Rejection Notification | Feb 23 '27",
+        "auto": true
+      },
+      "notification": {
+        "on": "2027-05-03",
+        "original": "2027-05-03 · 시각 미공개",
+        "source": "https://icml.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Author Notification (Final Decisions) | May 03 '27",
+        "auto": true
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "iclr27",
+    "name": "ICLR",
+    "year": 2027,
+    "field": "ML",
+    "location": "개최지 확인 대기",
+    "source": "https://iclr.cc/Conferences/2027/Dates",
+    "events": [
+      {
+        "type": "submission",
+        "label": "초록 마감",
+        "at": "2026-09-18T23:59:00-12:00",
+        "original": "2026-09-18 23:59 AoE",
+        "note": "",
+        "stage": "abstract",
+        "source": "https://iclr.cc/Conferences/2027/Dates"
+      },
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "at": "2026-09-25T23:59:00-12:00",
+        "original": "2026-09-25 23:59 AoE",
+        "note": "초록 선등록 필요",
+        "stage": "paper",
+        "source": "https://iclr.cc/Conferences/2027/Dates"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-04-26",
+        "end": "2027-04-30",
+        "zone": null,
+        "note": "본회의 4월 26–28일 · 개최 시간대 확인 대기",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "abstract": {
+        "at": "2026-09-18T23:59:00-12:00",
+        "original": "2026-09-18 23:59 AoE",
+        "source": "https://iclr.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Abstract Deadline | Sep 18 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "paper": {
+        "at": "2026-09-25T23:59:00-12:00",
+        "original": "2026-09-25 23:59 AoE",
+        "source": "https://iclr.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Paper Deadline | Sep 25 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "conference": {
+        "date": "2027-04-26",
+        "end": "2027-04-30",
+        "zone": null,
+        "note": "본회의 4월 26–28일 · 개최 시간대 확인 대기",
+        "source": "https://iclr.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03"
+      },
+      "reviews": {
+        "on": "2026-11-05",
+        "original": "2026-11-05 · 시각 미공개",
+        "source": "https://iclr.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Reviews Released | Nov 05 '26",
+        "auto": true
+      },
+      "discussion_start": {
+        "on": "2026-11-05",
+        "original": "2026-11-05 · 시각 미공개",
+        "source": "https://iclr.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Author- Reviewer Discussion Begins | Nov 05 '26",
+        "auto": true
+      },
+      "discussion_end": {
+        "on": "2026-11-18",
+        "original": "2026-11-18 · 시각 미공개",
+        "source": "https://iclr.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Author- Reviewer Discussion Ends | Nov 18 '26",
+        "auto": true
+      },
+      "meta_start": {
+        "on": "2026-11-19",
+        "original": "2026-11-19 · 시각 미공개",
+        "source": "https://iclr.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Reviewer- A C Discussion and Meta-reviewing Begins | Nov 19 '26",
+        "auto": true
+      },
+      "meta": {
+        "on": "2026-12-16",
+        "original": "2026-12-16 · 시각 미공개",
+        "source": "https://iclr.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Reviewer- A C Discussion and Meta-reviewing Ends | Dec 16 '26",
+        "auto": true
+      },
+      "notification": {
+        "on": "2026-12-16",
+        "original": "2026-12-16 · 시각 미공개",
+        "source": "https://iclr.cc/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Final Decisions | Dec 16 '26",
+        "auto": true
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "aistats27",
+    "name": "AISTATS",
+    "year": 2027,
+    "field": "ML",
+    "location": "Montréal, Canada",
+    "source": "https://aistats.org/aistats2027/dates.html",
+    "events": [
+      {
+        "type": "submission",
+        "label": "초록 마감",
+        "at": "2026-09-29T23:59:00-12:00",
+        "original": "2026-09-29 23:59 AoE",
+        "note": "",
+        "stage": "abstract",
+        "source": "https://virtual.aistats.org/Conferences/2027/Dates"
+      },
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "at": "2026-10-06T23:59:00-12:00",
+        "original": "2026-10-06 23:59 AoE",
+        "note": "초록 선등록 필요",
+        "stage": "paper"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-05-03",
+        "end": "2027-05-06",
+        "zone": "America/Toronto",
+        "note": "",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "abstract": {
+        "at": "2026-09-29T23:59:00-12:00",
+        "original": "2026-09-29 23:59 AoE",
+        "source": "https://virtual.aistats.org/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Abstract Submission Deadline | Sep 29 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "paper": {
+        "at": "2026-10-06T23:59:00-12:00",
+        "original": "2026-10-06 23:59 AoE",
+        "note": "초록 선등록 필요",
+        "source": "https://aistats.org/aistats2027/dates.html",
+        "checked": "2026-12-03"
+      },
+      "conference": {
+        "date": "2027-05-03",
+        "end": "2027-05-06",
+        "zone": "America/Toronto",
+        "note": "",
+        "source": "https://aistats.org/aistats2027/dates.html",
+        "checked": "2026-12-03"
+      },
+      "reviews": {
+        "on": "2026-11-16",
+        "original": "2026-11-16 · 시각 미공개",
+        "source": "https://virtual.aistats.org/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Reviews Released | Nov 16 '26",
+        "auto": true
+      },
+      "discussion_start": {
+        "on": "2026-11-24",
+        "original": "2026-11-24 · 시각 미공개",
+        "source": "https://virtual.aistats.org/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Author Reviewer Discussion Period Begins | Nov 24 '26",
+        "auto": true
+      },
+      "discussion_end": {
+        "on": "2026-12-03",
+        "original": "2026-12-03 · 시각 미공개",
+        "source": "https://virtual.aistats.org/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Author Reviewer Discussion Period Ends | Dec 03 '26",
+        "auto": true
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "uai27",
+    "name": "UAI",
+    "year": 2027,
+    "field": "ML",
+    "location": "개최지 확인 대기",
+    "source": "https://www.auai.org/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "at": null,
+        "original": "",
+        "note": "2027 공식 일정 확인 대기",
+        "stage": "paper"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": null,
+        "end": null,
+        "zone": null,
+        "note": "2027 공식 일정 확인 대기",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {},
+    "kind": "conference"
+  },
+  {
+    "id": "cvpr27",
+    "name": "CVPR",
+    "year": 2027,
+    "field": "CV",
+    "location": "Seattle, USA",
+    "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+    "events": [
+      {
+        "type": "submission",
+        "label": "논문 등록 마감",
+        "at": "2026-11-10T23:59:00-12:00",
+        "original": "2026-11-10 23:59 AoE",
+        "note": "",
+        "stage": "abstract"
+      },
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "at": "2026-11-16T23:59:00-12:00",
+        "original": "2026-11-16 23:59 AoE",
+        "note": "논문 선등록 필요",
+        "stage": "paper"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-06-20",
+        "end": "2027-06-24",
+        "zone": "America/Los_Angeles",
+        "note": "본회의 6월 22–24일",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "abstract": {
+        "at": "2026-11-10T23:59:00-12:00",
+        "original": "2026-11-10 23:59 AoE",
+        "note": "",
+        "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+        "checked": "2026-12-03"
+      },
+      "paper": {
+        "at": "2026-11-16T23:59:00-12:00",
+        "original": "2026-11-16 23:59 AoE",
+        "note": "논문 선등록 필요",
+        "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+        "checked": "2026-12-03"
+      },
+      "conference": {
+        "date": "2027-06-20",
+        "end": "2027-06-24",
+        "zone": "America/Los_Angeles",
+        "note": "본회의 6월 22–24일",
+        "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+        "checked": "2026-12-03"
+      },
+      "supplement": {
+        "at": "2026-11-23T23:59:00-12:00",
+        "original": "2026-11-23 23:59 AoE",
+        "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Supplementary Materials Deadline | Nov 23 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "reviews": {
+        "on": "2027-01-25",
+        "original": "2027-01-25 23:59 AoE · 시각 미공개",
+        "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Reviews Released | Jan 25 '27 (Anywhere on Earth)",
+        "auto": true
+      },
+      "notification": {
+        "on": "2027-02-25",
+        "original": "2027-02-25 23:59 AoE · 시각 미공개",
+        "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Final Decisions | Feb 25 '27 (Anywhere on Earth)",
+        "auto": true
+      },
+      "rebuttal_start": {
+        "on": "2027-01-25",
+        "source": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+        "checked": "2026-12-03",
+        "evidence": "Rebuttal Period | January 25 - February 1, 2027 AOE",
+        "note": "공식 CFP의 기간 · 정확한 시각 추가 확인"
+      },
+      "rebuttal_end": {
+        "on": "2027-02-01",
+        "source": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+        "checked": "2026-12-03",
+        "evidence": "Rebuttal Period | January 25 - February 1, 2027 AOE",
+        "note": "공식 CFP의 기간 · 정확한 시각 추가 확인"
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "iccv27",
+    "name": "ICCV",
+    "year": 2027,
+    "field": "CV",
+    "location": "Hong Kong",
+    "source": "https://iccv.thecvf.com/Conferences/2027/Dates",
+    "events": [
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "at": null,
+        "original": "",
+        "note": "2027 CFP 확인 대기",
+        "stage": "paper"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-10-03",
+        "end": "2027-10-07",
+        "zone": "Asia/Hong_Kong",
+        "note": "공식 Dates 페이지 기준 · 본회의 10월 5–7일",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "conference": {
+        "date": "2027-10-03",
+        "end": "2027-10-07",
+        "zone": "Asia/Hong_Kong",
+        "note": "공식 Dates 페이지 기준 · 본회의 10월 5–7일",
+        "source": "https://iccv.thecvf.com/Conferences/2027/Dates",
+        "checked": "2026-12-03"
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "eccv26",
+    "name": "ECCV",
+    "year": 2026,
+    "field": "CV",
+    "location": "Malmö, Sweden",
+    "source": "https://eccv.ecva.net/Conferences/2026/Dates",
+    "events": [
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "at": "2026-03-05T22:00:00Z",
+        "original": "2026-03-05 22:00 UTC",
+        "note": "격년 개최 · 2027년 행사 없음",
+        "stage": "paper"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2026-09-08",
+        "end": "2026-09-12",
+        "zone": "Europe/Stockholm",
+        "note": "격년 개최 · 2027년 행사 없음",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "paper": {
+        "at": "2026-03-05T22:00:00Z",
+        "original": "2026-03-05 22:00 UTC",
+        "note": "격년 개최 · 2027년 행사 없음",
+        "source": "https://eccv.ecva.net/Conferences/2026/Dates",
+        "checked": "2026-12-03"
+      },
+      "conference": {
+        "date": "2026-09-08",
+        "end": "2026-09-12",
+        "zone": "Europe/Stockholm",
+        "note": "격년 개최 · 2027년 행사 없음",
+        "source": "https://eccv.ecva.net/Conferences/2026/Dates",
+        "checked": "2026-12-03"
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "acl27",
+    "name": "ACL",
+    "year": 2027,
+    "field": "NLP",
+    "location": "Kyoto, Japan",
+    "source": "https://2027.aclweb.org/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "ARR 제출 마감",
+        "at": null,
+        "original": "",
+        "note": "공식 제출 일정 재확인 필요",
+        "stage": "paper"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-08-17",
+        "end": "2027-08-22",
+        "zone": "Asia/Tokyo",
+        "note": "",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "conference": {
+        "date": "2027-08-17",
+        "end": "2027-08-22",
+        "zone": "Asia/Tokyo",
+        "note": "",
+        "source": "https://2027.aclweb.org/",
+        "checked": "2026-12-03"
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "emnlp27",
+    "name": "EMNLP",
+    "year": 2027,
+    "field": "NLP",
+    "location": "Cancún, Mexico",
+    "source": "https://2027.aclweb.org/assets/docs/Sponsorship_brochure_for_ACL_2027_Conferences_-_2026-11-11.pdf",
+    "events": [
+      {
+        "type": "submission",
+        "label": "ARR 제출 마감",
+        "at": null,
+        "original": "",
+        "note": "2027 CFP 확인 대기",
+        "stage": "paper"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": null,
+        "end": null,
+        "zone": null,
+        "note": "주최 측 후원 안내: 11월 초 · 정확한 날짜 확인 대기",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {},
+    "kind": "conference"
+  },
+  {
+    "id": "naacl27",
+    "name": "NAACL",
+    "year": 2027,
+    "field": "NLP",
+    "location": "San Francisco, USA",
+    "source": "https://2027.naacl.org/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "ARR 제출 마감",
+        "at": "2026-10-12T23:59:00-12:00",
+        "original": "2026-10-12 23:59 AoE",
+        "note": "",
+        "stage": "paper"
+      },
+      {
+        "type": "submission",
+        "label": "ARR 커밋 마감",
+        "at": "2026-12-23T23:59:00-12:00",
+        "original": "2026-12-23 23:59 AoE",
+        "note": "기존 ARR 심사를 받은 논문의 학회 지정 단계",
+        "stage": "commitment"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-06-01",
+        "end": "2027-06-05",
+        "zone": "America/Los_Angeles",
+        "note": "",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "paper": {
+        "at": "2026-10-12T23:59:00-12:00",
+        "original": "2026-10-12 23:59 AoE",
+        "note": "",
+        "source": "https://2027.naacl.org/",
+        "checked": "2026-12-03"
+      },
+      "commitment": {
+        "at": "2026-12-23T23:59:00-12:00",
+        "original": "2026-12-23 23:59 AoE",
+        "note": "기존 ARR 심사를 받은 논문의 학회 지정 단계",
+        "source": "https://2027.naacl.org/",
+        "checked": "2026-12-03"
+      },
+      "conference": {
+        "date": "2027-06-01",
+        "end": "2027-06-05",
+        "zone": "America/Los_Angeles",
+        "note": "",
+        "source": "https://2027.naacl.org/",
+        "checked": "2026-12-03"
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "eacl27",
+    "name": "EACL",
+    "year": 2027,
+    "field": "NLP",
+    "location": "Athens, Greece",
+    "source": "https://2027.eacl.org/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "ARR 제출 마감",
+        "at": "2026-08-03T23:59:00-12:00",
+        "original": "2026-08-03 23:59 AoE",
+        "note": "",
+        "stage": "paper"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-03-09",
+        "end": "2027-03-14",
+        "zone": "Europe/Athens",
+        "note": "",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "paper": {
+        "at": "2026-08-03T23:59:00-12:00",
+        "original": "2026-08-03 23:59 AoE",
+        "note": "",
+        "source": "https://2027.eacl.org/",
+        "checked": "2026-12-03"
+      },
+      "conference": {
+        "date": "2027-03-09",
+        "end": "2027-03-14",
+        "zone": "Europe/Athens",
+        "note": "",
+        "source": "https://2027.eacl.org/",
+        "checked": "2026-12-03"
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "colm27",
+    "name": "COLM",
+    "year": 2027,
+    "field": "NLP",
+    "location": "개최지 확인 대기",
+    "source": "https://colm.cc/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "at": null,
+        "original": "",
+        "note": "2027 공식 일정 확인 대기",
+        "stage": "paper"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": null,
+        "end": null,
+        "zone": null,
+        "note": "공식 홈페이지에서 2027 일정 확인 대기",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {},
+    "kind": "conference"
+  },
+  {
+    "id": "aaai27",
+    "name": "AAAI",
+    "year": 2027,
+    "field": "AI",
+    "location": "Montréal, Canada",
+    "source": "https://aaai.org/conference/aaai/aaai-27/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "초록 마감",
+        "at": "2026-07-21T23:59:00-12:00",
+        "original": "2026-07-21 23:59 AoE",
+        "note": "",
+        "stage": "abstract"
+      },
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "at": "2026-07-28T23:59:00-12:00",
+        "original": "2026-07-28 23:59 AoE",
+        "note": "초록 선등록 필요",
+        "stage": "paper"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-02-16",
+        "end": "2027-02-23",
+        "zone": "America/Toronto",
+        "note": "",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "abstract": {
+        "at": "2026-07-21T23:59:00-12:00",
+        "original": "2026-07-21 23:59 AoE",
+        "note": "",
+        "source": "https://aaai.org/conference/aaai/aaai-27/",
+        "checked": "2026-12-03"
+      },
+      "paper": {
+        "at": "2026-07-28T23:59:00-12:00",
+        "original": "2026-07-28 23:59 AoE",
+        "note": "초록 선등록 필요",
+        "source": "https://aaai.org/conference/aaai/aaai-27/",
+        "checked": "2026-12-03"
+      },
+      "conference": {
+        "date": "2027-02-16",
+        "end": "2027-02-23",
+        "zone": "America/Toronto",
+        "note": "",
+        "source": "https://aaai.org/conference/aaai/aaai-27/",
+        "checked": "2026-12-03"
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "ijcai27",
+    "name": "IJCAI",
+    "year": 2027,
+    "field": "AI",
+    "location": "Kyoto, Japan",
+    "source": "https://2027.ijcai.org/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "초록 마감",
+        "at": "2027-01-04T23:59:00-12:00",
+        "original": "2027-01-04 23:59 AoE",
+        "note": "",
+        "stage": "abstract"
+      },
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "at": "2027-01-11T23:59:00-12:00",
+        "original": "2027-01-11 23:59 AoE",
+        "note": "초록 선등록 필요",
+        "stage": "paper"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-08-07",
+        "end": "2027-08-13",
+        "zone": "Asia/Tokyo",
+        "note": "교토 본 행사 기준 · 위성 행사 별도",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "abstract": {
+        "at": "2027-01-04T23:59:00-12:00",
+        "original": "2027-01-04 23:59 AoE",
+        "note": "",
+        "source": "https://2027.ijcai.org/",
+        "checked": "2026-12-03"
+      },
+      "paper": {
+        "at": "2027-01-11T23:59:00-12:00",
+        "original": "2027-01-11 23:59 AoE",
+        "note": "초록 선등록 필요",
+        "source": "https://2027.ijcai.org/",
+        "checked": "2026-12-03"
+      },
+      "conference": {
+        "date": "2027-08-07",
+        "end": "2027-08-13",
+        "zone": "Asia/Tokyo",
+        "note": "교토 본 행사 기준 · 위성 행사 별도",
+        "source": "https://2027.ijcai.org/",
+        "checked": "2026-12-03"
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "sfn27",
+    "name": "SfN",
+    "year": 2027,
+    "field": "Neuroscience",
+    "location": "Chicago, USA",
+    "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines",
+    "events": [
+      {
+        "type": "submission",
+        "label": "초록 마감",
+        "at": "2027-05-25T17:00:00-04:00",
+        "original": "2027-05-25 17:00 EDT",
+        "note": "Society for Neuroscience 정규 초록",
+        "stage": "abstract"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-10-23",
+        "end": "2027-10-27",
+        "zone": "America/Chicago",
+        "note": "",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "abstract": {
+        "at": "2027-05-25T17:00:00-04:00",
+        "original": "2027-05-25 17:00 EDT",
+        "note": "Society for Neuroscience 정규 초록",
+        "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines",
+        "checked": "2026-12-03"
+      },
+      "conference": {
+        "date": "2027-10-23",
+        "end": "2027-10-27",
+        "zone": "America/Chicago",
+        "note": "",
+        "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines",
+        "checked": "2026-12-03"
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "cosyne27",
+    "name": "COSYNE",
+    "year": 2027,
+    "field": "Neuroscience",
+    "location": "Montréal, Canada",
+    "source": "https://www.cosyne.org/cosyne-home",
+    "events": [
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-03-11",
+        "end": "2027-03-16",
+        "zone": "America/Toronto",
+        "note": "Computational and Systems Neuroscience · 초록 접수 종료",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "conference": {
+        "date": "2027-03-11",
+        "end": "2027-03-16",
+        "zone": "America/Toronto",
+        "note": "Computational and Systems Neuroscience · 초록 접수 종료",
+        "source": "https://www.cosyne.org/cosyne-home",
+        "checked": "2026-12-03"
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "ohbm27",
+    "name": "OHBM",
+    "year": 2027,
+    "field": "Neuroscience",
+    "location": "Toronto, Canada",
+    "source": "https://humanbrainmapping.org/ohbm-2027/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "초록 마감",
+        "at": "2026-12-14T23:59:00-05:00",
+        "original": "2026-12-14 23:59 EST",
+        "source": "https://www.humanbrainmapping.org/files/2027-Toronto/OHBM_2027_Abstract_Submission_Guidelines_FINAL_docx_%281%29.pdf",
+        "note": "Organization for Human Brain Mapping",
+        "stage": "abstract"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-06-26",
+        "end": "2027-06-30",
+        "zone": "America/Toronto",
+        "note": "",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "abstract": {
+        "at": "2026-12-14T23:59:00-05:00",
+        "original": "2026-12-14 23:59 EST",
+        "source": "https://www.humanbrainmapping.org/files/2027-Toronto/OHBM_2027_Abstract_Submission_Guidelines_FINAL_docx_%281%29.pdf",
+        "note": "Organization for Human Brain Mapping",
+        "checked": "2026-12-03"
+      },
+      "conference": {
+        "date": "2027-06-26",
+        "end": "2027-06-30",
+        "zone": "America/Toronto",
+        "note": "",
+        "source": "https://humanbrainmapping.org/ohbm-2027/",
+        "checked": "2026-12-03"
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "cns27",
+    "name": "CNS*",
+    "year": 2027,
+    "field": "Neuroscience",
+    "location": "Gran Canaria, Spain",
+    "source": "https://www.cnsorg.org/future-meetings",
+    "events": [
+      {
+        "type": "submission",
+        "label": "초록 마감",
+        "at": null,
+        "original": "",
+        "note": "Computational Neuroscience · 2027 CFP 확인 대기",
+        "stage": "abstract"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-07-10",
+        "end": "2027-07-14",
+        "zone": "Atlantic/Canary",
+        "note": "계산신경과학 학회 · Cognitive Neuroscience Society와 별개",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "conference": {
+        "date": "2027-07-10",
+        "end": "2027-07-14",
+        "zone": "Atlantic/Canary",
+        "note": "계산신경과학 학회 · Cognitive Neuroscience Society와 별개",
+        "source": "https://www.cnsorg.org/future-meetings",
+        "checked": "2026-12-03"
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "ccn27",
+    "name": "CCN",
+    "year": 2027,
+    "field": "Neuroscience",
+    "location": "Edinburgh, UK",
+    "source": "https://www.ccneuro.org/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "8쪽 논문 초록 마감",
+        "at": "2027-02-01T23:59:00-12:00",
+        "original": "2027-02-01 23:59 AoE",
+        "note": "",
+        "stage": "abstract"
+      },
+      {
+        "type": "submission",
+        "label": "8쪽 본논문 마감",
+        "at": "2027-02-04T23:59:00-12:00",
+        "original": "2027-02-04 23:59 AoE",
+        "note": "초록 선등록 필요",
+        "stage": "paper"
+      },
+      {
+        "type": "submission",
+        "label": "2쪽 확장 초록 마감",
+        "at": "2027-04-01T23:59:00-12:00",
+        "original": "2027-04-01 23:59 AoE",
+        "note": "8쪽 proceedings 논문과 별도 트랙",
+        "stage": "abstract"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-07-26",
+        "end": "2027-07-29",
+        "zone": "Europe/London",
+        "note": "Cognitive Computational Neuroscience",
+        "stage": "conference"
+      }
+    ],
+    "milestones": {
+      "abstract": {
+        "at": "2027-02-01T23:59:00-12:00",
+        "original": "2027-02-01 23:59 AoE",
+        "note": "",
+        "source": "https://www.ccneuro.org/",
+        "checked": "2026-12-03"
+      },
+      "paper": {
+        "at": "2027-02-04T23:59:00-12:00",
+        "original": "2027-02-04 23:59 AoE",
+        "note": "초록 선등록 필요",
+        "source": "https://www.ccneuro.org/",
+        "checked": "2026-12-03"
+      },
+      "conference": {
+        "date": "2027-07-26",
+        "end": "2027-07-29",
+        "zone": "Europe/London",
+        "note": "Cognitive Computational Neuroscience",
+        "source": "https://www.ccneuro.org/",
+        "checked": "2026-12-03"
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "icml26",
+    "name": "ICML",
+    "year": 2026,
+    "field": "ML",
+    "location": "Seoul, South Korea",
+    "source": "https://icml.cc/Conferences/2026/Dates",
+    "events": [
+      {
+        "type": "submission",
+        "label": "초록 마감",
+        "stage": "abstract",
+        "at": "2026-01-23T23:59:00-12:00",
+        "original": "2026-01-23 23:59 AoE",
+        "source": "https://icml.cc/Conferences/2026/Dates"
+      },
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "stage": "paper",
+        "at": "2026-01-28T23:59:00-12:00",
+        "original": "2026-01-28 23:59 AoE",
+        "note": "초록 선등록 필요",
+        "source": "https://icml.cc/Conferences/2026/Dates"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "stage": "conference",
+        "date": "2026-07-06",
+        "end": "2026-07-11",
+        "zone": "Asia/Seoul"
+      }
+    ],
+    "milestones": {
+      "abstract": {
+        "at": "2026-01-23T23:59:00-12:00",
+        "original": "2026-01-23 23:59 AoE",
+        "source": "https://icml.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Abstract Submission Deadline | Jan 23 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "paper": {
+        "at": "2026-01-28T23:59:00-12:00",
+        "original": "2026-01-28 23:59 AoE",
+        "source": "https://icml.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Full Paper Submission Deadline | Jan 28 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "conference": {
+        "date": "2026-07-06",
+        "end": "2026-07-11",
+        "zone": "Asia/Seoul",
+        "source": "https://icml.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03"
+      },
+      "reviews": {
+        "on": "2026-03-24",
+        "original": "2026-03-24 23:59 AoE · 시각 미공개",
+        "source": "https://icml.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Reviews Released to Authors | Mar 24 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "discussion_end": {
+        "on": "2026-04-07",
+        "original": "2026-04-07 23:59 AoE · 시각 미공개",
+        "source": "https://icml.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Author Reviewer Discussion Ends | Apr 07 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "rebuttal_end": {
+        "at": "2026-03-30T23:59:00-12:00",
+        "original": "2026-03-30 23:59 AoE",
+        "source": "https://icml.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Author Response Deadline | Mar 30 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "reviewer_discussion_end": {
+        "on": "2026-04-12",
+        "original": "2026-04-12 23:59 AoE · 시각 미공개",
+        "source": "https://icml.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "AC-Reviewer Discussion Ends | Apr 12 '26 (Anywhere on Earth)",
+        "auto": true
+      },
+      "notification": {
+        "on": "2026-04-30",
+        "original": "2026-04-30 23:59 AoE · 시각 미공개",
+        "source": "https://icml.cc/Conferences/2026/Dates",
+        "checked": "2026-12-03",
+        "evidence": "Author Notification | Apr 30 '26 (Anywhere on Earth)",
+        "auto": true
+      }
+    },
+    "kind": "conference"
+  },
+  {
+    "id": "interspeech27",
+    "name": "INTERSPEECH",
+    "year": 2027,
+    "field": "Speech",
+    "location": "São Paulo, Brazil",
+    "source": "https://interspeech2027.org/calls/call_for_papers/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "stage": "paper",
+        "date": "2027-02-09",
+        "end": "2027-02-09",
+        "dateOnly": true,
+        "original": "2027-02-09 · 시각 미공개",
+        "source": "https://interspeech2027.org/calls/call_for_papers/"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "stage": "conference",
+        "date": "2027-08-29",
+        "end": "2027-09-02",
+        "zone": "America/Sao_Paulo"
+      }
+    ],
+    "milestones": {
+      "paper": {
+        "on": "2027-02-09",
+        "original": "2027-02-09 · 시각 미공개",
+        "source": "https://interspeech2027.org/calls/call_for_papers/",
+        "checked": "2026-12-03",
+        "evidence": "09 Feb 2027 | paper",
+        "auto": true
+      },
+      "rebuttal_start": {
+        "on": "2027-04-13",
+        "original": "2027-04-13 · 시각 미공개",
+        "source": "https://interspeech2027.org/calls/call_for_papers/",
+        "checked": "2026-12-03",
+        "evidence": "13–20 Apr 2027 Rebuttal period",
+        "auto": true
+      },
+      "rebuttal_end": {
+        "on": "2027-04-20",
+        "original": "2027-04-20 · 시각 미공개",
+        "source": "https://interspeech2027.org/calls/call_for_papers/",
+        "checked": "2026-12-03",
+        "evidence": "13–20 Apr 2027 Rebuttal period",
+        "auto": true
+      },
+      "notification": {
+        "on": "2027-06-02",
+        "original": "2027-06-02 · 시각 미공개",
+        "source": "https://interspeech2027.org/calls/call_for_papers/",
+        "checked": "2026-12-03",
+        "evidence": "02 Jun 2027 | notification",
+        "auto": true
+      },
+      "camera": {
+        "on": "2027-06-09",
+        "original": "2027-06-09 · 시각 미공개",
+        "source": "https://interspeech2027.org/calls/call_for_papers/",
+        "checked": "2026-12-03",
+        "evidence": "09 Jun 2027 | camera",
+        "auto": true
+      },
+      "conference": {
+        "date": "2027-08-29",
+        "end": "2027-09-02",
+        "zone": "America/Sao_Paulo",
+        "source": "https://interspeech2027.org/calls/call_for_papers/",
+        "checked": "2026-12-03"
+      },
+      "paper_update": {
+        "on": "2027-02-16",
+        "original": "2027-02-16 · 시각 미공개",
+        "source": "https://interspeech2027.org/calls/call_for_papers/",
+        "checked": "2026-12-03",
+        "evidence": "16 Feb 2027 | paper_update",
+        "auto": true
+      }
+    },
+    "tags": [
+      "speech recognition",
+      "speech synthesis",
+      "ASR",
+      "TTS",
+      "음성 인식",
+      "음성 합성"
+    ],
+    "kind": "conference"
+  },
+  {
+    "id": "icassp27",
+    "name": "ICASSP",
+    "year": 2027,
+    "field": "Speech",
+    "location": "Toronto, Canada",
+    "source": "https://2027.ieeeicassp.org/important-dates/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "stage": "paper",
+        "date": "2026-09-23",
+        "end": "2026-09-23",
+        "dateOnly": true,
+        "original": "2026-09-23 · 시각 미공개",
+        "source": "https://2027.ieeeicassp.org/important-dates/"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "stage": "conference",
+        "date": "2027-05-16",
+        "end": "2027-05-21",
+        "zone": "America/Toronto"
+      }
+    ],
+    "milestones": {
+      "paper": {
+        "on": "2026-09-23",
+        "original": "2026-09-23 · 시각 미공개",
+        "source": "https://2027.ieeeicassp.org/important-dates/",
+        "checked": "2026-12-03",
+        "evidence": "23 Sep 2026 | paper",
+        "auto": true
+      },
+      "notification": {
+        "on": "2027-01-13",
+        "original": "2027-01-13 · 시각 미공개",
+        "source": "https://2027.ieeeicassp.org/important-dates/",
+        "checked": "2026-12-03",
+        "evidence": "13 Jan 2027 | notification",
+        "auto": true
+      },
+      "camera": {
+        "on": "2027-01-27",
+        "original": "2027-01-27 · 시각 미공개",
+        "source": "https://2027.ieeeicassp.org/important-dates/",
+        "checked": "2026-12-03",
+        "evidence": "27 Jan 2027 | camera",
+        "auto": true
+      },
+      "registration": {
+        "on": "2027-02-10",
+        "original": "2027-02-10 · 시각 미공개",
+        "source": "https://2027.ieeeicassp.org/important-dates/",
+        "checked": "2026-12-03",
+        "evidence": "10 Feb 2027 | registration",
+        "auto": true
+      },
+      "conference": {
+        "date": "2027-05-16",
+        "end": "2027-05-21",
+        "zone": "America/Toronto",
+        "source": "https://2027.ieeeicassp.org/important-dates/",
+        "checked": "2026-12-03"
+      }
+    },
+    "tags": [
+      "audio",
+      "signal processing",
+      "speech",
+      "신호 처리",
+      "오디오",
+      "음성"
+    ],
+    "kind": "conference"
+  },
+  {
+    "id": "icra27",
+    "name": "ICRA",
+    "year": 2027,
+    "field": "Robotics",
+    "location": "Seoul, South Korea",
+    "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "stage": "paper",
+        "at": "2026-09-15T23:59:00-07:00",
+        "original": "2026-09-15 23:59 America/Los_Angeles",
+        "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "stage": "conference",
+        "date": "2027-05-24",
+        "end": "2027-05-28",
+        "zone": "Asia/Seoul"
+      }
+    ],
+    "milestones": {
+      "notification": {
+        "on": "2027-01-31",
+        "original": "2027-01-31 · 시각 미공개",
+        "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
+        "checked": "2026-12-03",
+        "evidence": "31 January 2027 | notification",
+        "auto": true
+      },
+      "camera": {
+        "at": "2027-03-06T23:59:00-08:00",
+        "original": "2027-03-06 23:59 America/Los_Angeles",
+        "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
+        "checked": "2026-12-03",
+        "evidence": "6 March 2027 | camera",
+        "auto": true
+      },
+      "paper": {
+        "at": "2026-09-15T23:59:00-07:00",
+        "original": "2026-09-15 23:59 America/Los_Angeles",
+        "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
+        "checked": "2026-12-03",
+        "evidence": "15 September 2026 | paper",
+        "auto": true
+      },
+      "conference": {
+        "date": "2027-05-24",
+        "end": "2027-05-28",
+        "zone": "Asia/Seoul",
+        "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
+        "checked": "2026-12-03"
+      }
+    },
+    "tags": [
+      "robotics",
+      "automation",
+      "embodied AI",
+      "로봇",
+      "로보틱스",
+      "자동화"
+    ],
+    "kind": "conference"
+  },
+  {
+    "id": "iros27",
+    "name": "IROS",
+    "year": 2027,
+    "field": "Robotics",
+    "location": "Florence, Italy",
+    "source": "https://2027.ieee-iros.org/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "stage": "paper",
+        "at": null,
+        "note": "2027 CFP 발표 전"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "stage": "conference",
+        "date": "2027-09-27",
+        "end": "2027-10-01",
+        "zone": "Europe/Rome"
+      }
+    ],
+    "tags": [
+      "robotics",
+      "intelligent robots",
+      "로봇",
+      "로보틱스"
+    ],
+    "kind": "conference",
+    "milestones": {
+      "conference": {
+        "date": "2027-09-27",
+        "end": "2027-10-01",
+        "zone": "Europe/Rome",
+        "source": "https://2027.ieee-iros.org/",
+        "checked": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "corl27",
+    "name": "CoRL",
+    "year": 2027,
+    "field": "Robotics",
+    "location": "발표 전",
+    "source": "https://www.corl.org/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "stage": "paper",
+        "at": null,
+        "note": "2027 CFP 발표 전"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "stage": "conference",
+        "date": null,
+        "end": null,
+        "zone": null
+      }
+    ],
+    "tags": [
+      "robot learning",
+      "reinforcement learning",
+      "로봇 학습",
+      "강화 학습"
+    ],
+    "kind": "conference",
+    "milestones": {}
+  },
+  {
+    "id": "miccai27",
+    "name": "MICCAI",
+    "year": 2027,
+    "field": "Science",
+    "location": "Auckland, New Zealand",
+    "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "초록 마감",
+        "stage": "abstract",
+        "date": "2027-02-11",
+        "end": "2027-02-11",
+        "dateOnly": true,
+        "original": "2027-02-11 · 시각 미공개",
+        "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/"
+      },
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "stage": "paper",
+        "date": "2027-02-25",
+        "end": "2027-02-25",
+        "dateOnly": true,
+        "original": "2027-02-25 · 시각 미공개",
+        "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "stage": "conference",
+        "date": "2027-09-27",
+        "end": "2027-10-01",
+        "zone": "Pacific/Auckland"
+      }
+    ],
+    "tags": [
+      "medical imaging",
+      "computer assisted intervention",
+      "의료 영상",
+      "의료영상",
+      "생체 영상"
+    ],
+    "kind": "conference",
+    "milestones": {
+      "abstract": {
+        "on": "2027-02-11",
+        "original": "2027-02-11 · 시각 미공개",
+        "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
+        "checked": "2026-12-03",
+        "evidence": "February 11, 2027 | abstract",
+        "auto": true
+      },
+      "paper": {
+        "on": "2027-02-25",
+        "original": "2027-02-25 · 시각 미공개",
+        "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
+        "checked": "2026-12-03",
+        "evidence": "February 25, 2027 | paper",
+        "auto": true
+      },
+      "conference": {
+        "date": "2027-09-27",
+        "end": "2027-10-01",
+        "zone": "Pacific/Auckland",
+        "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
+        "checked": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "embc27",
+    "name": "EMBC",
+    "year": 2027,
+    "field": "Science",
+    "location": "Singapore",
+    "source": "https://embc.embs.org/2027/important-dates/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "stage": "paper",
+        "at": "2027-01-24T23:59:00-12:00",
+        "original": "2027-01-24 23:59 AoE",
+        "source": "https://embc.embs.org/2027/important-dates/"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "stage": "conference",
+        "date": "2027-07-11",
+        "end": "2027-07-15",
+        "zone": "Asia/Singapore"
+      }
+    ],
+    "milestones": {
+      "notification": {
+        "on": "2027-04-16",
+        "original": "2027-04-16 · 시각 미공개",
+        "source": "https://embc.embs.org/2027/important-dates/",
+        "checked": "2026-12-03",
+        "evidence": "16 April 2027 | notification",
+        "auto": true
+      },
+      "camera": {
+        "at": "2027-04-30T23:59:00-12:00",
+        "original": "2027-04-30 23:59 AoE",
+        "source": "https://embc.embs.org/2027/important-dates/",
+        "checked": "2026-12-03",
+        "evidence": "30 April 2027 | camera",
+        "auto": true
+      },
+      "paper": {
+        "at": "2027-01-24T23:59:00-12:00",
+        "original": "2027-01-24 23:59 AoE",
+        "source": "https://embc.embs.org/2027/important-dates/",
+        "checked": "2026-12-03",
+        "evidence": "24 January 2027 | paper",
+        "auto": true
+      },
+      "conference": {
+        "date": "2027-07-11",
+        "end": "2027-07-15",
+        "zone": "Asia/Singapore",
+        "source": "https://embc.embs.org/2027/important-dates/",
+        "checked": "2026-12-03"
+      }
+    },
+    "tags": [
+      "biomedical engineering",
+      "neural engineering",
+      "BCI",
+      "생체 신호",
+      "의공학",
+      "뇌공학"
+    ],
+    "kind": "conference"
+  },
+  {
+    "id": "isbi27",
+    "name": "ISBI",
+    "year": 2027,
+    "field": "Science",
+    "location": "Lausanne, Switzerland",
+    "source": "https://biomedicalimaging.org/2027/",
+    "events": [
+      {
+        "type": "submission",
+        "label": "본논문 마감",
+        "stage": "paper",
+        "at": "2026-11-02T23:59:00-05:00",
+        "original": "2026-11-02 23:59 America/New_York",
+        "source": "https://biomedicalimaging.org/2027/"
+      },
+      {
+        "type": "submission",
+        "label": "1쪽 초록 마감",
+        "stage": "abstract",
+        "at": "2027-02-01T23:59:00-05:00",
+        "original": "2027-02-01 23:59 America/New_York",
+        "note": "1-page abstract track",
+        "source": "https://biomedicalimaging.org/2027/"
+      },
+      {
+        "type": "conference",
+        "label": "학회 개최",
+        "stage": "conference",
+        "date": "2027-05-25",
+        "end": "2027-05-28",
+        "zone": "Europe/Zurich"
+      }
+    ],
+    "milestones": {
+      "notification": {
+        "on": "2027-01-12",
+        "original": "2027-01-12 · 시각 미공개",
+        "source": "https://biomedicalimaging.org/2027/",
+        "checked": "2026-12-03",
+        "evidence": "12 January 2027 | notification",
+        "auto": true
+      },
+      "camera": {
+        "at": "2027-01-26T23:59:00-05:00",
+        "original": "2027-01-26 23:59 America/New_York",
+        "source": "https://biomedicalimaging.org/2027/",
+        "checked": "2026-12-03",
+        "evidence": "26 January 2027 | camera",
+        "auto": true
+      },
+      "paper": {
+        "at": "2026-11-02T23:59:00-05:00",
+        "original": "2026-11-02 23:59 America/New_York",
+        "source": "https://biomedicalimaging.org/2027/",
+        "checked": "2026-12-03",
+        "evidence": "2 November 2026 | paper",
+        "auto": true
+      },
+      "abstract": {
+        "at": "2027-02-01T23:59:00-05:00",
+        "original": "2027-02-01 23:59 America/New_York",
+        "source": "https://biomedicalimaging.org/2027/",
+        "checked": "2026-12-03",
+        "evidence": "1 February 2027 | abstract",
+        "auto": true
+      },
+      "conference": {
+        "date": "2027-05-25",
+        "end": "2027-05-28",
+        "zone": "Europe/Zurich",
+        "source": "https://biomedicalimaging.org/2027/",
+        "checked": "2026-12-03"
+      }
+    },
+    "tags": [
+      "biomedical imaging",
+      "medical imaging",
+      "의료 영상",
+      "생체 영상"
+    ],
+    "kind": "conference"
+  }
+]
