@@ -162,3 +162,8 @@ ECCV는 2026년 기록이며 ‘지난 일정 포함’으로 볼 수 있습니�
 `sync_catalog.py` refreshes accepted workshop names and links from NeurIPS, ICLR, ICML, CVPR, ACL 2026 and EACL 2027. These directories are distinct from the five workshops whose own CFP deadlines have dedicated adapters. No date or user progress is inherited by name similarity. Catalog identity includes parent conference, edition, official URL and title; all displayed items link to official directories or their listed workshop sites. A failed refresh retains the previous list and marks its status. Next-edition source URLs need validation before being added.
 
 The optional personal paper tracker is collapsed by default. Saving a venue immediately builds an edition-specific preparation sequence from verified milestones, with paper/decision/camera-ready dates emphasized. Preparation hints are general guidance; they are not venue-specific mandatory rules.
+
+
+## Conference / workshop page separation
+
+`index.html` uses `data-page="conferences"`; `workshops.html` uses `data-page="workshops"`. App event generation, topic counts, calendar, timeline, process selector and saved-venue plans are built from the current page's scoped venue list. They never combine workshops into the default conference board. The workshop catalog loads only on `workshops.html`. Personal paper forms were removed from the interface; existing browser-stored paper records are not deleted or read into the UI. The main page retains the original board and shared design.
