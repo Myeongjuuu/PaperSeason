@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-03T08:59:34+00:00",
+  "checked_at": "2026-12-03T09:01:38+00:00",
   "groups": [
     {
       "parent": "NeurIPS",
       "year": 2026,
       "parser": "neurips",
       "source": "https://blog.neurips.cc/2026/08/10/announcing-the-neurips-2026-workshops/",
-      "checked_at": "2026-12-03T08:59:34+00:00",
+      "checked_at": "2026-12-03T09:01:38+00:00",
       "items": [
         {
           "id": "b7b757ae61a3b088",
@@ -528,7 +528,7 @@
       "year": 2026,
       "parser": "iclr",
       "source": "https://blog.iclr.cc/2026/01/13/iclr2026-workshops/",
-      "checked_at": "2026-12-03T08:59:34+00:00",
+      "checked_at": "2026-12-03T09:01:38+00:00",
       "items": [
         {
           "id": "4df40684990fe1f8",
@@ -740,7 +740,7 @@
       "year": 2026,
       "parser": "icml",
       "source": "https://blog.icml.cc/2026/04/06/announcing-the-icml-2026-workshops-and-affinity-workshops/",
-      "checked_at": "2026-12-03T08:59:34+00:00",
+      "checked_at": "2026-12-03T09:01:38+00:00",
       "items": [
         {
           "id": "d18bf895d84e23ea",
@@ -987,7 +987,7 @@
       "year": 2026,
       "parser": "cvpr",
       "source": "https://cvpr.thecvf.com/Conferences/2026/Workshops",
-      "checked_at": "2026-12-03T08:59:34+00:00",
+      "checked_at": "2026-12-03T09:01:38+00:00",
       "items": [
         {
           "id": "8e01675adcf951a8",
@@ -1764,7 +1764,7 @@
       "year": 2026,
       "parser": "acl",
       "source": "https://2026.aclweb.org/program/workshops/",
-      "checked_at": "2026-12-03T08:59:34+00:00",
+      "checked_at": "2026-12-03T09:01:38+00:00",
       "items": [
         {
           "id": "ad30712c4ae683c7",
@@ -1797,9 +1797,9 @@
           "url": "https://sites.google.com/view/dravidianlangtech-2026"
         },
         {
-          "id": "a579059af4eab269",
+          "id": "e22e4dffae42ca7f",
           "title": "The 9th Workshop on Event Extraction and Understanding: Challenges and Applications (EEUCA 2026)",
-          "url": "https://2026.aclweb.org/program/workshops/#"
+          "url": "https://2026.aclweb.org/program/workshops/"
         },
         {
           "id": "5248f9ac732c6d63",
@@ -1832,9 +1832,9 @@
           "url": "https://healthlanguageprocessing.org/smm4h-2026/"
         },
         {
-          "id": "2cf69216f5b5e8d7",
+          "id": "c817250e0a7c8e9a",
           "title": "Seventh Workshop on NLP and Computational Social Science (NLP+CSS)",
-          "url": "https://2026.aclweb.org/program/workshops/#"
+          "url": "https://2026.aclweb.org/program/workshops/"
         },
         {
           "id": "80542343570f8eba",
@@ -1872,14 +1872,14 @@
           "url": "https://nlp.jhu.edu/magmar/#sched"
         },
         {
-          "id": "2db3cdaaa1b4cfd1",
+          "id": "60f89f0509da063e",
           "title": "The Ninth Workshop on the Use of Computational Methods in the Study of Endangered Languages (ComputEL-9)",
-          "url": "https://2026.aclweb.org/program/workshops/#"
+          "url": "https://2026.aclweb.org/program/workshops/"
         },
         {
-          "id": "32330cc713000961",
+          "id": "f5e62123c77584c9",
           "title": "Eleventh Workshop on Computational Linguistics and Clinical Psychology (CLPsych)",
-          "url": "https://2026.aclweb.org/program/workshops/#"
+          "url": "https://2026.aclweb.org/program/workshops/"
         },
         {
           "id": "15a73eca80bdbea7",
@@ -1893,15 +1893,15 @@
         }
       ],
       "status": "synced",
-      "added": 0,
-      "removed": 0
+      "added": 4,
+      "removed": 4
     },
     {
       "parent": "EACL",
       "year": 2027,
       "parser": "eacl",
       "source": "https://2027.eacl.org/program/workshops/",
-      "checked_at": "2026-12-03T08:59:34+00:00",
+      "checked_at": "2026-12-03T09:01:38+00:00",
       "items": [
         {
           "id": "13807005e01c281b",
