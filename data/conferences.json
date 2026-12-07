@@ -40,7 +40,7 @@
         "at": "2026-05-04T23:59:00-12:00",
         "original": "2026-05-04 23:59 AoE",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Paper Abstract Submission Deadline | May 04 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -48,7 +48,7 @@
         "at": "2026-05-06T23:59:00-12:00",
         "original": "2026-05-06 23:59 AoE",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Full Paper Submission Deadline | May 06 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -64,7 +64,7 @@
         "on": "2026-07-22",
         "original": "2026-07-22 23:59 AoE · 시각 미공개",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Reviews Released to Authors | Jul 22 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -72,7 +72,7 @@
         "on": "2026-07-27",
         "original": "2026-07-27 23:59 AoE · 시각 미공개",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Author + Reviewer + AC Discussion Period Starts | Jul 27 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -80,7 +80,7 @@
         "on": "2026-08-03",
         "original": "2026-08-03 23:59 AoE · 시각 미공개",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Author + Reviewer + AC Discussion Period Ends | Aug 03 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -88,7 +88,7 @@
         "on": "2026-09-24",
         "original": "2026-09-24 23:59 AoE · 시각 미공개",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Paper Author Notifications | Sep 24 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -96,7 +96,7 @@
         "at": "2026-11-06T23:59:00-12:00",
         "original": "2026-11-06 23:59 AoE",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Paper Camera Ready Deadline | Nov 06 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -104,7 +104,7 @@
         "on": "2026-08-10",
         "original": "2026-08-10 23:59 AoE · 시각 미공개",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Reviewer + AC Discussion Period Ends | Aug 10 '26 (Anywhere on Earth)",
         "auto": true
       }
@@ -181,7 +181,7 @@
         "at": "2027-01-14T23:59:00-12:00",
         "original": "2027-01-14 23:59 AoE",
         "source": "https://icml.cc/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Abstract Submission Deadline | Jan 14 '27 (Anywhere on Earth)",
         "auto": true
       },
@@ -189,7 +189,7 @@
         "at": "2027-01-22T23:59:00-12:00",
         "original": "2027-01-22 23:59 AoE",
         "source": "https://icml.cc/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Full Paper Submission Deadline | Jan 22 '27 (Anywhere on Earth)",
         "auto": true
       },
@@ -205,7 +205,7 @@
         "at": "2026-12-31T23:59:00-12:00",
         "original": "2026-12-31 23:59 AoE",
         "source": "https://icml.cc/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Suggested OpenReview Account Creation Deadline | Dec 31 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -213,7 +213,7 @@
         "on": "2027-02-23",
         "original": "2027-02-23 · 시각 미공개",
         "source": "https://icml.cc/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "First-Stage Rejection Notification | Feb 23 '27",
         "auto": true
       },
@@ -221,7 +221,7 @@
         "on": "2027-05-03",
         "original": "2027-05-03 · 시각 미공개",
         "source": "https://icml.cc/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Author Notification (Final Decisions) | May 03 '27",
         "auto": true
       }
@@ -269,7 +269,7 @@
         "at": "2026-09-18T23:59:00-12:00",
         "original": "2026-09-18 23:59 AoE",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Abstract Deadline | Sep 18 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -277,7 +277,7 @@
         "at": "2026-09-25T23:59:00-12:00",
         "original": "2026-09-25 23:59 AoE",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Paper Deadline | Sep 25 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -293,7 +293,7 @@
         "on": "2026-11-05",
         "original": "2026-11-05 · 시각 미공개",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Reviews Released | Nov 05 '26",
         "auto": true
       },
@@ -301,7 +301,7 @@
         "on": "2026-11-05",
         "original": "2026-11-05 · 시각 미공개",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Author- Reviewer Discussion Begins | Nov 05 '26",
         "auto": true
       },
@@ -309,7 +309,7 @@
         "on": "2026-11-18",
         "original": "2026-11-18 · 시각 미공개",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Author- Reviewer Discussion Ends | Nov 18 '26",
         "auto": true
       },
@@ -317,7 +317,7 @@
         "on": "2026-11-19",
         "original": "2026-11-19 · 시각 미공개",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Reviewer- A C Discussion and Meta-reviewing Begins | Nov 19 '26",
         "auto": true
       },
@@ -325,7 +325,7 @@
         "on": "2026-12-16",
         "original": "2026-12-16 · 시각 미공개",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Reviewer- A C Discussion and Meta-reviewing Ends | Dec 16 '26",
         "auto": true
       },
@@ -333,7 +333,7 @@
         "on": "2026-12-16",
         "original": "2026-12-16 · 시각 미공개",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Final Decisions | Dec 16 '26",
         "auto": true
       }
@@ -380,7 +380,7 @@
         "at": "2026-09-29T23:59:00-12:00",
         "original": "2026-09-29 23:59 AoE",
         "source": "https://virtual.aistats.org/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Abstract Submission Deadline | Sep 29 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -403,7 +403,7 @@
         "on": "2026-11-16",
         "original": "2026-11-16 · 시각 미공개",
         "source": "https://virtual.aistats.org/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Reviews Released | Nov 16 '26",
         "auto": true
       },
@@ -411,7 +411,7 @@
         "on": "2026-11-24",
         "original": "2026-11-24 · 시각 미공개",
         "source": "https://virtual.aistats.org/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Author Reviewer Discussion Period Begins | Nov 24 '26",
         "auto": true
       },
@@ -419,7 +419,7 @@
         "on": "2026-12-03",
         "original": "2026-12-03 · 시각 미공개",
         "source": "https://virtual.aistats.org/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Author Reviewer Discussion Period Ends | Dec 03 '26",
         "auto": true
       }
@@ -516,7 +516,7 @@
         "at": "2026-11-23T23:59:00-12:00",
         "original": "2026-11-23 23:59 AoE",
         "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Supplementary Materials Deadline | Nov 23 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -524,7 +524,7 @@
         "on": "2027-01-25",
         "original": "2027-01-25 23:59 AoE · 시각 미공개",
         "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Reviews Released | Jan 25 '27 (Anywhere on Earth)",
         "auto": true
       },
@@ -532,7 +532,7 @@
         "on": "2027-02-25",
         "original": "2027-02-25 23:59 AoE · 시각 미공개",
         "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Final Decisions | Feb 25 '27 (Anywhere on Earth)",
         "auto": true
       },
@@ -1223,7 +1223,7 @@
         "at": "2026-01-23T23:59:00-12:00",
         "original": "2026-01-23 23:59 AoE",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Abstract Submission Deadline | Jan 23 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -1231,7 +1231,7 @@
         "at": "2026-01-28T23:59:00-12:00",
         "original": "2026-01-28 23:59 AoE",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Full Paper Submission Deadline | Jan 28 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -1246,7 +1246,7 @@
         "on": "2026-03-24",
         "original": "2026-03-24 23:59 AoE · 시각 미공개",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Reviews Released to Authors | Mar 24 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -1254,7 +1254,7 @@
         "on": "2026-04-07",
         "original": "2026-04-07 23:59 AoE · 시각 미공개",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Author Reviewer Discussion Ends | Apr 07 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -1262,7 +1262,7 @@
         "at": "2026-03-30T23:59:00-12:00",
         "original": "2026-03-30 23:59 AoE",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Author Response Deadline | Mar 30 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -1270,7 +1270,7 @@
         "on": "2026-04-12",
         "original": "2026-04-12 23:59 AoE · 시각 미공개",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "AC-Reviewer Discussion Ends | Apr 12 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -1278,7 +1278,7 @@
         "on": "2026-04-30",
         "original": "2026-04-30 23:59 AoE · 시각 미공개",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Author Notification | Apr 30 '26 (Anywhere on Earth)",
         "auto": true
       }
@@ -1317,7 +1317,7 @@
         "on": "2027-02-09",
         "original": "2027-02-09 · 시각 미공개",
         "source": "https://interspeech2027.org/calls/call_for_papers/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "09 Feb 2027 | paper",
         "auto": true
       },
@@ -1325,7 +1325,7 @@
         "on": "2027-04-13",
         "original": "2027-04-13 · 시각 미공개",
         "source": "https://interspeech2027.org/calls/call_for_papers/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "13–20 Apr 2027 Rebuttal period",
         "auto": true
       },
@@ -1333,7 +1333,7 @@
         "on": "2027-04-20",
         "original": "2027-04-20 · 시각 미공개",
         "source": "https://interspeech2027.org/calls/call_for_papers/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "13–20 Apr 2027 Rebuttal period",
         "auto": true
       },
@@ -1341,7 +1341,7 @@
         "on": "2027-06-02",
         "original": "2027-06-02 · 시각 미공개",
         "source": "https://interspeech2027.org/calls/call_for_papers/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "02 Jun 2027 | notification",
         "auto": true
       },
@@ -1349,7 +1349,7 @@
         "on": "2027-06-09",
         "original": "2027-06-09 · 시각 미공개",
         "source": "https://interspeech2027.org/calls/call_for_papers/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "09 Jun 2027 | camera",
         "auto": true
       },
@@ -1364,7 +1364,7 @@
         "on": "2027-02-16",
         "original": "2027-02-16 · 시각 미공개",
         "source": "https://interspeech2027.org/calls/call_for_papers/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "16 Feb 2027 | paper_update",
         "auto": true
       }
@@ -1411,7 +1411,7 @@
         "on": "2026-09-23",
         "original": "2026-09-23 · 시각 미공개",
         "source": "https://2027.ieeeicassp.org/important-dates/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "23 Sep 2026 | paper",
         "auto": true
       },
@@ -1419,7 +1419,7 @@
         "on": "2027-01-13",
         "original": "2027-01-13 · 시각 미공개",
         "source": "https://2027.ieeeicassp.org/important-dates/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "13 Jan 2027 | notification",
         "auto": true
       },
@@ -1427,7 +1427,7 @@
         "on": "2027-01-27",
         "original": "2027-01-27 · 시각 미공개",
         "source": "https://2027.ieeeicassp.org/important-dates/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "27 Jan 2027 | camera",
         "auto": true
       },
@@ -1435,7 +1435,7 @@
         "on": "2027-02-10",
         "original": "2027-02-10 · 시각 미공개",
         "source": "https://2027.ieeeicassp.org/important-dates/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "10 Feb 2027 | registration",
         "auto": true
       },
@@ -1487,7 +1487,7 @@
         "on": "2027-01-31",
         "original": "2027-01-31 · 시각 미공개",
         "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "31 January 2027 | notification",
         "auto": true
       },
@@ -1495,7 +1495,7 @@
         "at": "2027-03-06T23:59:00-08:00",
         "original": "2027-03-06 23:59 America/Los_Angeles",
         "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "6 March 2027 | camera",
         "auto": true
       },
@@ -1503,7 +1503,7 @@
         "at": "2026-09-15T23:59:00-07:00",
         "original": "2026-09-15 23:59 America/Los_Angeles",
         "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "15 September 2026 | paper",
         "auto": true
       },
@@ -1649,7 +1649,7 @@
         "on": "2027-02-11",
         "original": "2027-02-11 · 시각 미공개",
         "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "February 11, 2027 | abstract",
         "auto": true
       },
@@ -1657,7 +1657,7 @@
         "on": "2027-02-25",
         "original": "2027-02-25 · 시각 미공개",
         "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "February 25, 2027 | paper",
         "auto": true
       },
@@ -1700,7 +1700,7 @@
         "on": "2027-04-16",
         "original": "2027-04-16 · 시각 미공개",
         "source": "https://embc.embs.org/2027/important-dates/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "16 April 2027 | notification",
         "auto": true
       },
@@ -1708,7 +1708,7 @@
         "at": "2027-04-30T23:59:00-12:00",
         "original": "2027-04-30 23:59 AoE",
         "source": "https://embc.embs.org/2027/important-dates/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "30 April 2027 | camera",
         "auto": true
       },
@@ -1716,7 +1716,7 @@
         "at": "2027-01-24T23:59:00-12:00",
         "original": "2027-01-24 23:59 AoE",
         "source": "https://embc.embs.org/2027/important-dates/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "24 January 2027 | paper",
         "auto": true
       },
@@ -1777,7 +1777,7 @@
         "on": "2027-01-12",
         "original": "2027-01-12 · 시각 미공개",
         "source": "https://biomedicalimaging.org/2027/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "12 January 2027 | notification",
         "auto": true
       },
@@ -1785,7 +1785,7 @@
         "at": "2027-01-26T23:59:00-05:00",
         "original": "2027-01-26 23:59 America/New_York",
         "source": "https://biomedicalimaging.org/2027/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "26 January 2027 | camera",
         "auto": true
       },
@@ -1793,7 +1793,7 @@
         "at": "2026-11-02T23:59:00-05:00",
         "original": "2026-11-02 23:59 America/New_York",
         "source": "https://biomedicalimaging.org/2027/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "2 November 2026 | paper",
         "auto": true
       },
@@ -1801,7 +1801,7 @@
         "at": "2027-02-01T23:59:00-05:00",
         "original": "2027-02-01 23:59 America/New_York",
         "source": "https://biomedicalimaging.org/2027/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "1 February 2027 | abstract",
         "auto": true
       },
@@ -1877,7 +1877,7 @@
         "at": "2026-08-29T23:59:00-12:00",
         "original": "2026-08-29 23:59 AoE",
         "source": "https://www.climatechange.ai/events/neurips2026",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Abstract submission deadline: August 22, 2026, extended to August 29, 2026, 23:59 AoE",
         "auto": true
       },
@@ -1885,7 +1885,7 @@
         "at": "2026-08-29T23:59:00-12:00",
         "original": "2026-08-29 23:59 AoE",
         "source": "https://www.climatechange.ai/events/neurips2026",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Submission deadline for workshop contributions: August 29, 2026, 23:59 AoE",
         "auto": true
       },
@@ -1893,7 +1893,7 @@
         "at": "2026-09-29T23:59:00-12:00",
         "original": "2026-09-29 23:59 AoE",
         "source": "https://www.climatechange.ai/events/neurips2026",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Decisions released: September 29, 2026, 23:59 AoE",
         "auto": true
       },
@@ -1902,7 +1902,7 @@
         "end": "2026-12-11",
         "zone": "Australia/Sydney",
         "source": "https://www.climatechange.ai/events/neurips2026",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Workshop date: December 11, 2026",
         "auto": true
       }
@@ -1966,7 +1966,7 @@
         "at": "2026-09-04T23:59:00-12:00",
         "original": "2026-09-04 23:59 AoE",
         "source": "https://opt-ml.org/index.html",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Deadline for submission of papers: September 4, 2026 (AoE)",
         "auto": true
       },
@@ -1974,7 +1974,7 @@
         "on": "2026-09-29",
         "original": "2026-09-29 · time not announced",
         "source": "https://opt-ml.org/index.html",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Notification of acceptance: September 29, 2026 (AoE)",
         "auto": true
       },
@@ -1982,7 +1982,7 @@
         "on": "2026-11-27",
         "original": "2026-11-27 · 시각 미공개",
         "source": "https://opt-ml.org/index.html",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Camera-ready papers upload to openreview: Nov 27, 2026 ( OPT2026 style file required )",
         "auto": true
       },
@@ -1991,7 +1991,7 @@
         "end": "2026-12-11",
         "zone": "Australia/Sydney",
         "source": "https://opt-ml.org/index.html",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Workshop date: December 11, 2026",
         "auto": true
       }
@@ -2054,7 +2054,7 @@
         "at": "2026-09-02T23:59:00-12:00",
         "original": "2026-09-02 23:59 AoE",
         "source": "https://www.robot-learning.ml/2026/submissions/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Submission Deadline : September 2, 2026 (11:59 PM AoE)",
         "auto": true
       },
@@ -2062,7 +2062,7 @@
         "on": "2026-09-29",
         "original": "2026-09-29 · 시각 미공개",
         "source": "https://www.robot-learning.ml/2026/submissions/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Decisions Announced : September 29, 2026",
         "auto": true
       },
@@ -2070,7 +2070,7 @@
         "at": "2026-11-06T23:59:00-12:00",
         "original": "2026-11-06 23:59 AoE",
         "source": "https://www.robot-learning.ml/2026/submissions/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Camera Ready Deadline : November 6, 2026 (11:59 PM AoE)",
         "auto": true
       },
@@ -2079,7 +2079,7 @@
         "end": "2026-12-12",
         "zone": "Australia/Sydney",
         "source": "https://www.robot-learning.ml/2026/submissions/",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Workshop Day : Saturday, December 12, 2026 @ NeurIPS 2026, Sydney (Grand Ballroom B2 & B3)",
         "auto": true
       }
@@ -2146,7 +2146,7 @@
         "at": "2026-09-05T23:59:00-12:00",
         "original": "2026-09-05 23:59 AoE",
         "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Submission Deadline September 5, 2026 AoE",
         "auto": true
       },
@@ -2154,7 +2154,7 @@
         "on": "2026-09-29",
         "original": "2026-09-29 · 시각 미공개",
         "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Accept/Reject Notification September 29, 2026",
         "auto": true
       },
@@ -2162,7 +2162,7 @@
         "on": "2026-11-06",
         "original": "2026-11-06 · 시각 미공개",
         "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Camera Ready Deadline November 6, 2026 Upcoming",
         "auto": true
       },
@@ -2171,7 +2171,7 @@
         "end": "2026-12-12",
         "zone": "Australia/Sydney",
         "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Workshop December 12, 2026 Upcoming",
         "auto": true
       }
@@ -2227,7 +2227,7 @@
         "at": "2026-08-29T23:59:00-12:00",
         "original": "2026-08-29 23:59 AoE",
         "source": "https://sites.google.com/view/ai4mat/submissions",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Submission Deadline: August 29th , 2026 (AOE)",
         "auto": true
       },
@@ -2235,7 +2235,7 @@
         "on": "2026-09-29",
         "original": "2026-09-29 · 시각 미공개",
         "source": "https://sites.google.com/view/ai4mat/submissions",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "Author Notification Deadline: September 29th, 2026",
         "auto": true
       },
@@ -2244,7 +2244,7 @@
         "end": "2026-12-12",
         "zone": "Australia/Sydney",
         "source": "https://sites.google.com/view/ai4mat/schedule",
-        "checked": "2026-12-06",
+        "checked": "2026-12-07",
         "evidence": "workshop is scheduled to be on December 12 , 2026",
         "auto": true
       }
