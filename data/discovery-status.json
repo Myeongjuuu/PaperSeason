@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T09:03:51+00:00",
+  "checked_at": "2026-12-11T09:13:01+00:00",
   "editions": [
     {
       "name": "NeurIPS",
@@ -189,6 +189,27 @@
       "source": "https://biomedicalimaging.org/2028/",
       "status": "unconfirmed",
       "message": "Official page does not identify this edition"
+    },
+    {
+      "name": "BHI",
+      "year": 2027,
+      "source": "https://bhi.embs.org/2027/",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    },
+    {
+      "name": "BCI Meeting",
+      "year": 2028,
+      "source": "https://bcisociety.org/bci-meeting/",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    },
+    {
+      "name": "Winter BCI",
+      "year": 2028,
+      "source": "https://brain.korea.ac.kr/bci2028/importantdate.php",
+      "status": "unconfirmed",
+      "message": "HTTP Error 404: Not Found"
     }
   ]
 }

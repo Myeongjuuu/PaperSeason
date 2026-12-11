@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-11T09:11:27+00:00",
+  "last_run": "2026-12-11T09:13:01+00:00",
   "sources": [
     {
       "id": "neurips26",
       "source": "https://nips.cc/Conferences/2026/Dates",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "2d4683722f5a9437926d70b30c64bd9c9c45c208ef3c676fd3ef61d1d3c5f5ae",
       "changed": false,
@@ -28,7 +28,7 @@
       "issues": [],
       "coverage": {
         "dated": 9,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -54,6 +54,8 @@
           "camera_early",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -65,7 +67,7 @@
     {
       "id": "icml27",
       "source": "https://icml.cc/Conferences/2027/Dates",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "87360a784dc3a7d9fffca07d429b24e04f9462bbdc337e7b1482a21a757bda6a",
       "changed": false,
@@ -97,7 +99,7 @@
       "issues": [],
       "coverage": {
         "dated": 6,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "coauthor_profile",
@@ -126,6 +128,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -137,7 +141,7 @@
     {
       "id": "iclr27",
       "source": "https://iclr.cc/Conferences/2027/Dates",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "0599b53a69de24390b818ca1ceb3bf778ab44be865ef7c75126e6fe9b1348a2e",
       "changed": false,
@@ -165,7 +169,7 @@
       "issues": [],
       "coverage": {
         "dated": 9,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -191,6 +195,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -202,7 +208,7 @@
     {
       "id": "aistats27",
       "source": "https://virtual.aistats.org/Conferences/2027/Dates",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "48e6cb931e6110897e7775e7c0d14a5bc4e786131132c228a10ed9a28f50ad28",
       "changed": false,
@@ -249,7 +255,7 @@
       ],
       "coverage": {
         "dated": 6,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -278,6 +284,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -289,11 +297,11 @@
     {
       "id": "cvpr27",
       "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "a6d63b23c05331cb0926c4a439a21677d48df59ffeeaa8aafe32ebe8aab31d64",
       "changed": false,
-      "status": "synced",
+      "status": "needs-review",
       "updated_fields": 6,
       "review_fields": [
         "paper",
@@ -317,10 +325,17 @@
           "status": "checked"
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": "supplement",
+          "reason": "ambiguous-or-unpublished",
+          "source": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines",
+          "evidence": "Supplementary material submission | Authors may optionally submit additional material that could not be included because of format or space constraints. Authors should refer to the contents of the supplementary material appropriately in the paper. Reviewers will be encouraged to look at it, but are not obligated to do so."
+        }
+      ],
       "coverage": {
         "dated": 8,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -347,6 +362,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -358,7 +375,7 @@
     {
       "id": "neurips27",
       "source": "https://nips.cc/Conferences/2027/Dates",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "status": "error",
       "message": "HTTP Error 404: Not Found",
@@ -376,7 +393,7 @@
       "issues": [],
       "coverage": {
         "dated": 0,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -410,6 +427,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -422,7 +441,7 @@
     {
       "id": "uai27",
       "source": "https://www.auai.org/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "c7da11b34e1277521d83b49b5229cf9a2ecbabe66014fc390db17cc240bfe4f9",
       "changed": false,
@@ -437,7 +456,7 @@
       "issues": [],
       "coverage": {
         "dated": 0,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -471,6 +490,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -483,7 +504,7 @@
     {
       "id": "iccv27",
       "source": "https://iccv.thecvf.com/Conferences/2027/Dates",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "5ac988f23d7bf58646eca32461e8b35534bd9ed43821d9b0ca4feba0d64da7fa",
       "changed": false,
@@ -498,7 +519,7 @@
       "issues": [],
       "coverage": {
         "dated": 1,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -532,6 +553,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -543,7 +566,7 @@
     {
       "id": "eccv26",
       "source": "https://eccv.ecva.net/Conferences/2026/Dates",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "c972b65f9c2b733f3d2e27c4c5e0fe1629fc1cf8b623b39656ddbb4f9ade24fc",
       "changed": false,
@@ -583,7 +606,7 @@
       "issues": [],
       "coverage": {
         "dated": 6,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -612,6 +635,8 @@
           "camera_early",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -623,7 +648,7 @@
     {
       "id": "acl27",
       "source": "https://2027.aclweb.org/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "a51ca0b87fb40cd3c6ee70e97bf79b0f6e9e36b4321da60230bc002558b7fdeb",
       "changed": false,
@@ -669,7 +694,7 @@
       ],
       "coverage": {
         "dated": 15,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "abstract",
@@ -689,6 +714,8 @@
           "notification_early",
           "camera_early",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -701,7 +728,7 @@
     {
       "id": "emnlp27",
       "source": "https://2027.aclweb.org/assets/docs/Sponsorship_brochure_for_ACL_2027_Conferences_-_2026-11-11.pdf",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "163e0c9215007b82a9fd5c44653ba2e043e77327bb8f9cd23849867ec18f88c1",
       "changed": false,
@@ -726,7 +753,7 @@
       ],
       "coverage": {
         "dated": 0,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -760,6 +787,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -772,7 +801,7 @@
     {
       "id": "naacl27",
       "source": "https://2027.naacl.org/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "748f3f37feeeef164d71a4c9d7129e4a27ce27219688b4a36f651ee4cacaf5d9",
       "changed": false,
@@ -813,7 +842,7 @@
       ],
       "coverage": {
         "dated": 16,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "abstract",
           "short_abstract",
@@ -832,6 +861,8 @@
           "camera_early",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -844,7 +875,7 @@
     {
       "id": "eacl27",
       "source": "https://2027.eacl.org/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "9bec7e31bb220bbe77e166f82c81c5b126da3beaefad814686edb08e8b1f68c0",
       "changed": false,
@@ -885,7 +916,7 @@
       ],
       "coverage": {
         "dated": 16,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "coauthor_profile",
@@ -904,6 +935,8 @@
           "camera_early",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -916,7 +949,7 @@
     {
       "id": "colm27",
       "source": "https://colm.cc/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "72c675c8da020bf34ec61a4f1e70c30c073a07136d20b06a0624983f3aeb5f60",
       "changed": false,
@@ -932,7 +965,7 @@
       "issues": [],
       "coverage": {
         "dated": 0,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -966,6 +999,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -978,7 +1013,7 @@
     {
       "id": "aaai27",
       "source": "https://aaai.org/conference/aaai/aaai-27/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "7b3a2512b8f3b493f538181e7a213f61c5c0547eedadda66812e3ca9e6650e9d",
       "changed": false,
@@ -1000,7 +1035,7 @@
       "issues": [],
       "coverage": {
         "dated": 9,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1026,6 +1061,8 @@
           "camera_early",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -1038,11 +1075,11 @@
     {
       "id": "ijcai27",
       "source": "https://2027.ijcai.org/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "947f105b4bfcada1bc063ba42c0583934ad22ad11bd6fb07b2f2c1b039b028a4",
       "changed": false,
-      "status": "synced",
+      "status": "needs-review",
       "pages": [
         {
           "source": "https://2027.ijcai.org/",
@@ -1057,10 +1094,23 @@
           "status": "checked"
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": "conference",
+          "reason": "ambiguous-or-unpublished",
+          "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+          "evidence": "Conference | Kyoto, Japan: August 7–13, 2027 and Hengqin, China: August 15–17, 2027"
+        },
+        {
+          "stage": "author response",
+          "reason": "ambiguous-or-unpublished",
+          "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+          "evidence": "Author response | The full paper review process will allow authors to respond to the reviews. Author responses should be concise and are not intended to create a dialogue between reviewers and authors. Author responses will be visible to ACs, SPCs, and PCs."
+        }
+      ],
       "coverage": {
         "dated": 6,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1089,6 +1139,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -1101,7 +1153,7 @@
     {
       "id": "sfn27",
       "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "4c567b75830f9c47bf460ef4acfede443b3996b444b87e7839c883a1661d3903",
       "changed": false,
@@ -1115,7 +1167,7 @@
       "issues": [],
       "coverage": {
         "dated": 4,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1146,6 +1198,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -1158,7 +1212,7 @@
     {
       "id": "cosyne27",
       "source": "https://www.cosyne.org/cosyne-home",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "c9b4b376f9c03a099d4b88e9f0ee6989faaf8b192421455b895259010dade3d8",
       "changed": false,
@@ -1176,7 +1230,7 @@
       "issues": [],
       "coverage": {
         "dated": 2,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1210,6 +1264,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "poster",
           "slides",
           "video",
@@ -1221,7 +1277,7 @@
     {
       "id": "ohbm27",
       "source": "https://humanbrainmapping.org/ohbm-2027/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "97e0722056c3fca546eca8bccbb5c476e7cc79a0fc9e350953f2d22761d887f8",
       "changed": false,
@@ -1244,7 +1300,7 @@
       "issues": [],
       "coverage": {
         "dated": 2,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1277,6 +1333,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -1288,7 +1346,7 @@
     {
       "id": "cns27",
       "source": "https://www.cnsorg.org/future-meetings",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "3ddcae26782bf555da676dd8cfec2a350e822c5a2bca766f7aa146a459129490",
       "changed": false,
@@ -1303,7 +1361,7 @@
       "issues": [],
       "coverage": {
         "dated": 1,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1337,6 +1395,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -1348,7 +1408,7 @@
     {
       "id": "ccn27",
       "source": "https://www.ccneuro.org/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "376b0a660e4c578aec8dfd5157a65f827174e97744b1f54a8d58a43b569bfa13",
       "changed": false,
@@ -1369,8 +1429,8 @@
       ],
       "issues": [],
       "coverage": {
-        "dated": 5,
-        "total": 38,
+        "dated": 6,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1400,6 +1460,7 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
           "registration",
           "poster",
           "slides",
@@ -1407,12 +1468,12 @@
           "proceedings"
         ]
       },
-      "updated_fields": 4
+      "updated_fields": 5
     },
     {
       "id": "icml26",
       "source": "https://icml.cc/Conferences/2026/Dates",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "40f18a63dc6a41d4fb96ccaaf4ba75e43b4ac0cf7e658fa7081fab5efd86b27e",
       "changed": false,
@@ -1449,7 +1510,7 @@
       ],
       "coverage": {
         "dated": 8,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1476,6 +1537,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -1487,7 +1550,7 @@
     {
       "id": "interspeech27",
       "source": "https://interspeech2027.org/calls/call_for_papers/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "a230d52e5c25170bd4db5943ed3fed3863e17a763662685de739bdfe007f46d3",
       "changed": false,
@@ -1519,7 +1582,7 @@
       "issues": [],
       "coverage": {
         "dated": 7,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1547,6 +1610,8 @@
           "camera_early",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -1558,7 +1623,7 @@
     {
       "id": "icassp27",
       "source": "https://2027.ieeeicassp.org/important-dates/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "af785dad30be128cc1978f4f0f56e5305786577172fcfde0ebb78f48fb901ccf",
       "changed": false,
@@ -1602,7 +1667,7 @@
       "issues": [],
       "coverage": {
         "dated": 5,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1633,6 +1698,8 @@
           "camera_early",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "poster",
           "slides",
           "video",
@@ -1643,7 +1710,7 @@
     {
       "id": "icra27",
       "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "0fbcd97e264f7d42cc5bf1c3616448513560d639a4227e520e095e7d59712dc1",
       "changed": false,
@@ -1687,7 +1754,7 @@
       "issues": [],
       "coverage": {
         "dated": 4,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1718,6 +1785,8 @@
           "camera_early",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -1729,7 +1798,7 @@
     {
       "id": "miccai27",
       "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "6a8fa261150ee2175ace4c518bd7ae6a7efd359ad3f03538ce8be3319fb1359a",
       "changed": false,
@@ -1778,7 +1847,7 @@
       ],
       "coverage": {
         "dated": 10,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1804,6 +1873,8 @@
           "commitment",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "poster",
           "slides",
           "video",
@@ -1815,7 +1886,7 @@
     {
       "id": "embc27",
       "source": "https://embc.embs.org/2027/important-dates/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "43b07db102ddc9968ef6c32084c7ca76fe6c998ca6e44e2230d71c8f93779510",
       "changed": false,
@@ -1839,7 +1910,7 @@
       "issues": [],
       "coverage": {
         "dated": 4,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1870,6 +1941,8 @@
           "camera_early",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -1881,7 +1954,7 @@
     {
       "id": "isbi27",
       "source": "https://biomedicalimaging.org/2027/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "b1d75ce9e5aee0542e88c52ae7f9713fd588327bfb25ff2f7e725d48870c1aba",
       "changed": false,
@@ -1901,7 +1974,7 @@
       "issues": [],
       "coverage": {
         "dated": 5,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1931,6 +2004,8 @@
           "camera_early",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -1942,7 +2017,7 @@
     {
       "id": "iros27",
       "source": "https://2027.ieee-iros.org/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "72fa8a2c2aabd0deabd3766a1889ca728319e1f5819383b6c9a565c4a3c8cf6d",
       "changed": false,
@@ -1957,7 +2032,7 @@
       "issues": [],
       "coverage": {
         "dated": 1,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -1991,6 +2066,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -2002,7 +2079,7 @@
     {
       "id": "corl27",
       "source": "https://www.corl.org/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "b29e7d2cb24c417f9e3a9690ff6efac44aef174ef1a3ee00c733056769fb82c1",
       "changed": false,
@@ -2018,7 +2095,7 @@
       "issues": [],
       "coverage": {
         "dated": 0,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -2052,6 +2129,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -2064,7 +2143,7 @@
     {
       "id": "ccai26",
       "source": "https://www.climatechange.ai/events/neurips2026",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "8fd39b3e1d945cec6e83ef1554de99da09f8270b8ade6c1e403757cff5730a51",
       "changed": false,
@@ -2075,7 +2154,7 @@
     {
       "id": "opt26",
       "source": "https://opt-ml.org/index.html",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "7c6fd5e2d4d770dc4e77aa81f32adfa5cc5cc6c74e8386c79ebf133dffe26ad2",
       "changed": false,
@@ -2086,7 +2165,7 @@
     {
       "id": "robotlearning26",
       "source": "https://www.robot-learning.ml/2026/submissions/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "37305ca752438a98816b21da93e4150fa93404320cbeed496f3782b7981fd887",
       "changed": false,
@@ -2097,7 +2176,7 @@
     {
       "id": "brainbody26",
       "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "2581af0eac57891f51a8aa29843ecb0298be40e10c23945e6d2d506d11d35fdf",
       "changed": false,
@@ -2108,7 +2187,7 @@
     {
       "id": "ai4mat26",
       "source": "https://sites.google.com/view/ai4mat/submissions",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "5597a1884bae63976093577b156149869f4dbfb90e7bd7d8930d6dea16e4b900",
       "changed": false,
@@ -2119,7 +2198,7 @@
     {
       "id": "embc28",
       "source": "https://embc.embs.org/2028/important-dates/",
-      "checked_at": "2026-12-11T09:03:51+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "efc188ff6f91fc8e5c20f5c2700854fc1b0c55eb9a76e930c356ea82aba9c15a",
       "changed": false,
@@ -2134,7 +2213,7 @@
       "issues": [],
       "coverage": {
         "dated": 0,
-        "total": 38,
+        "total": 40,
         "unverified": [
           "cfp",
           "profile",
@@ -2168,6 +2247,8 @@
           "camera",
           "withdrawal",
           "copyright",
+          "early_registration",
+          "regular_registration",
           "registration",
           "poster",
           "slides",
@@ -2180,7 +2261,7 @@
     {
       "id": "bhi26",
       "source": "https://bhi.embs.org/2026/",
-      "checked_at": "2026-12-11T09:10:18+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "fb3c01576abc594064b23412dd54699d7466caad3cd2b8f01dd3af99ca390abc",
       "changed": false,
@@ -2246,7 +2327,7 @@
     {
       "id": "bcimeeting27",
       "source": "https://bcisociety.org/bci-meeting/",
-      "checked_at": "2026-12-11T09:11:27+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
       "fingerprint": "6c6b0259de23f1eef307e559ca733470ae78574f79149e66f44ab0b1fb9d3627",
       "changed": false,
@@ -2306,10 +2387,10 @@
     {
       "id": "winterbci27",
       "source": "https://brain.korea.ac.kr/bci2027/importantdate.php",
-      "checked_at": "2026-12-11T09:11:27+00:00",
+      "checked_at": "2026-12-11T09:13:01+00:00",
       "mode": "automatic",
-      "fingerprint": "f8288249de4ebb20c4c82d6ef563631ad4988ef20897da5d712019c058d3b0e5",
-      "changed": false,
+      "fingerprint": "5fec717a3860e09e90902ca539f3ef87272b349af0266c7ee40a1c9779462909",
+      "changed": true,
       "status": "synced",
       "pages": [
         {

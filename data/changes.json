@@ -798,5 +798,15 @@
     "detected_at": "2026-12-11T09:10:18+00:00",
     "source": "https://brain.korea.ac.kr/bci2027/importantdate.php",
     "evidence": "Early-bird registration deadline | December 31, 2026"
+  },
+  {
+    "conference_id": "ccn27",
+    "stage": "regular_registration",
+    "from": null,
+    "to": "2027-07-07T23:59:00-12:00",
+    "kind": "published",
+    "detected_at": "2026-12-11T09:13:01+00:00",
+    "source": "https://www.ccneuro.org/dates-and-deadlines/",
+    "evidence": "Standard Registration Deadline | July 7, 2027"
   }
 ]
