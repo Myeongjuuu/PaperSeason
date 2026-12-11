@@ -119,6 +119,8 @@ def normalize(label):
 
 
 def single(raw, parse, year=None, aoe=False):
+    # Parentheses give an equivalent timezone, not a second deadline.
+    if re.search(r'\bAoE\s*\(',raw,re.I):raw=re.split(r'\bAoE\s*\(',raw,maxsplit=1,flags=re.I)[0]+' AoE'
     raw=re.sub(r'([A-Za-z]+),\s+(20\d{2})',r'\1 \2',raw)
     raw = re.sub(r'(?<=\d)(?:st|nd|rd|th)\b', '', raw)
     raw = re.sub(r'(\d{1,2}),\s*(20\d{2})', r'\1 \2', raw)
@@ -158,6 +160,10 @@ def period(raw, parse, year=None):
     """Explicit endpoints; only an ARR cycle supplies a missing year."""
     raw = raw.replace('–', '-').replace('—', '-').replace('~','-')
     raw = re.sub(r'\s+(?:AoE|Anywhere on Earth)\s*$', '', raw, flags=re.I)
+    full=re.fullmatch(r'\s*([A-Za-z]+\s+\d{1,2},?\s+20\d{2})\s*(?:-|to)\s*([A-Za-z]+\s+\d{1,2},?\s+20\d{2})\s*',raw)
+    if full:
+        a,b=single(full[1],parse),single(full[2],parse)
+        return (a,b) if a and b and a['on']<=b['on'] else None
     match = re.fullmatch(r'\s*([A-Za-z]+)\s+(\d{1,2})\s*(?:-|to)\s*(?:([A-Za-z]+)\s+)?(\d{1,2})(?:,?\s+(20\d{2}))?\*?\s*', raw)
     if not match:
         match2 = re.fullmatch(r'\s*(\d{1,2})\s*(?:-|to)\s*(\d{1,2})\s+([A-Za-z]+),?\s+(20\d{2})\s*', raw)
@@ -200,6 +206,10 @@ def extract(html, venue, url, parse):
         stage = next((s for s, pattern in LABELS.items() if re.fullmatch(pattern, clean, re.I)), None)
         if not stage and clean not in PERIODS: continue
         evidence = f'{label} | {raw}'
+        if re.fullmatch(r'\s*(?:TBA|TBD|To be announced|To be determined|Coming soon|Not yet announced)\s*[.!]?\s*',raw,re.I):
+            issues.append({'stage':stage or clean,'reason':'unannounced','source':url,'evidence':evidence});continue
+        # Matching headings can introduce prose rather than a date.
+        if not re.search(r'\b20\d{2}\b|\b\d{1,2}\s+[A-Za-z]+|\b[A-Za-z]+\s+\d{1,2}\b',raw):continue
         if clean in PERIODS or stage == 'conference':
             bounds = period(raw, parse)
             if bounds:
@@ -259,6 +269,24 @@ def extract_family(p, venue, url, parse):
     elif name=='COSYNE':
         for line in lines:
             if line.startswith('Presenter Registration Deadline:'):add('registration',line.split(':',1)[1])
+            m=re.search(r'Authors notified of review outcome[^:]*:\s*([A-Za-z]+)\s+(20\d{2})',line,re.I)
+            if m:
+                try:month=datetime.strptime(m[1],'%B').month
+                except ValueError:continue
+                result.append(('notification',{'month':f'{m[2]}-{month:02d}','original':m[1]+' '+m[2]},url,line))
+    elif name=='OHBM':
+        months={m:i+1 for i,m in enumerate(['January','February','March','April','May','June','July','August','September','October','November','December'])}
+        for line in lines:
+            m=re.match(r'([A-Za-z]+) (20\d{2}):\s*Accept/reject notifications',line,re.I)
+            if m and m[1].title() in months:
+                result.append(('notification',{'month':f'{m[2]}-{months[m[1].title()]:02d}','original':m[1]+' '+m[2]},url,line))
+    elif name in {'EMBC','IROS'}:
+        # Some next-edition sites publish only the meeting dates in a banner.
+        for line in lines:
+            raw=re.sub(r'^[^A-Za-z0-9]+','',line).strip()
+            bounds=period(raw,parse)
+            if bounds and bounds[0]['on'][:4]==str(venue['year']):
+                result.append(('conference',{'date':bounds[0]['on'],'end':bounds[1]['on']},url,line));break
     elif name=='CCN' and 'dates-and-deadlines' in url:
         # CCN has independent 8-page and 2-page tracks; never overwrite one
         # abstract deadline with the other.
@@ -304,8 +332,10 @@ def official_links(html, source, year, limit=6, venue_name=None):
     for label, href in page(html).links:
         url = urljoin(source, href); parts = urlsplit(url)
         edition_link=bool(venue_name and re.fullmatch(re.escape(venue_name.rstrip('*'))+r'\s+'+str(year),label.strip(),re.I))
-        if parts.scheme != 'https' or (parts.hostname != root.hostname and not edition_link) or '@' in url: continue
-        if re.search(r'\.(?:pdf|png|jpe?g|ics|zip)$', parts.path, re.I): continue
+        same_host=(parts.hostname or '').removeprefix('www.')==(root.hostname or '').removeprefix('www.')
+        if parts.scheme != 'https' or (not same_host and not edition_link) or '@' in url: continue
+        abstract_pdf=venue_name=='OHBM' and re.search(r'OHBM_'+str(year)+r'_Abstract_Submission_(?:Guidelines|Instructions)',parts.path,re.I)
+        if re.search(r'\.(?:pdf|png|jpe?g|ics|zip)$', parts.path, re.I) and not abstract_pdf: continue
         if any(int(y) != year for y in re.findall(r'\b20\d{2}\b', parts.netloc + parts.path)): continue
         if re.search(r'industry|demo|tutorial|workshop|challenge|special.session|affinity|competition|social|educational|ai4science|ai-and-health|ai-arts|social-good|journal.track|travel.award|community.event|call-for-gacs', label + ' ' + parts.path, re.I): continue
         if not edition_link and not re.search(r'important.?dates|deadlines?|call.?for.?papers|call.?for.?content|main_conference_papers|/calls/papers|(?:^|/)cfp(?:[./]|$)|author|submission|review.?process', label + ' ' + parts.path, re.I): continue
@@ -358,11 +388,13 @@ def reconcile(updates):
     groups = {}; chosen = []; conflicts = []
     for item in updates: groups.setdefault(item[0], []).append(item)
     for stage, items in groups.items():
-        days = {(v.get('at') or v.get('on') or v.get('date'))[:10] for _, v, _, _ in items}
+        precise=[x for x in items if x[1].get('at') or x[1].get('on') or x[1].get('date')]
+        if precise and all(not x[1].get('month') or any((y[1].get('at') or y[1].get('on') or y[1].get('date'))[:7]==x[1]['month'] for y in precise) for x in items):items=precise
+        days = {(v.get('at') or v.get('on') or v.get('date') or v.get('month'))[:10] for _, v, _, _ in items}
         exact = {datetime.fromisoformat(v['at']) for _, v, _, _ in items if v.get('at')}
         ends = {v.get('end') for _, v, _, _ in items if v.get('end')}
         if len(days) > 1 or len(exact) > 1 or len(ends) > 1:
-            conflicts.append({'stage': stage, 'reason': 'conflicting-official-dates', 'sources': sorted({x[2] for x in items}), 'candidates': [{'source': u, 'date': v.get('at') or v.get('on') or v.get('date')} for _,v,u,_ in items]})
+            conflicts.append({'stage': stage, 'reason': 'conflicting-official-dates', 'sources': sorted({x[2] for x in items}), 'candidates': [{'source': u, 'date': v.get('at') or v.get('on') or v.get('date') or v.get('month')} for _,v,u,_ in items]})
             # ARR owns its review-cycle schedule. Keep the discrepancy visible,
             # while showing the current ARR date rather than dropping the event.
             arr = [x for x in items if x[2] == ARR_URL and stage in {'reviewer_registration','peer_end','meta','cycle_end','rebuttal_start','rebuttal_end','checklist','profile'}]

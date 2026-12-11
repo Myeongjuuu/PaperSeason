@@ -808,5 +808,15 @@
     "detected_at": "2026-12-11T09:13:01+00:00",
     "source": "https://www.ccneuro.org/dates-and-deadlines/",
     "evidence": "Standard Registration Deadline | July 7, 2027"
+  },
+  {
+    "conference_id": "embc28",
+    "stage": "conference",
+    "from": null,
+    "to": "2028-07-24",
+    "kind": "published",
+    "detected_at": "2026-12-11T09:48:54+00:00",
+    "source": "https://embc.embs.org/2028/important-dates/",
+    "evidence": "24 – 28 July 2028"
   }
 ]

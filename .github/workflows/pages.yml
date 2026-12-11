@@ -24,6 +24,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Install schedule document reader
+        run: python -m pip install -r requirements.txt
       - name: Sync official schedules
         run: python scripts/sync_dates.py
       - name: Refresh official workshop directories
@@ -33,10 +35,11 @@ jobs:
       - name: Check browser scripts and personal settings
         run: |
           node --check time-format.js
+          node --check schedule-ui.js
           node --check app.js
           node --check personal.js
           node --check i18n.js
-          node --test scripts/test_personal.cjs scripts/test_time_format.cjs
+          node --test scripts/test_personal.cjs scripts/test_time_format.cjs scripts/test_schedule_ui.cjs
       - name: Record verified data and source health
         run: |
           git config user.name "Myeongjuuu"
@@ -48,10 +51,7 @@ jobs:
           fi
       - uses: actions/configure-pages@v5
       - name: Prepare static files
-        run: |
-          mkdir -p _site/data
-          cp index.html workshops.html styles.css time-format.js app.js i18n.js conferences.js personal.js catalog.js catalog-ui.js .nojekyll _site/
-          cp data/*.json _site/data/
+        run: python scripts/build_site.py
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

@@ -58,3 +58,11 @@ Object.assign(window.PAPER_I18N,{calendarNote:["공식 시간으로 표시하며
 Object.assign(window.PAPER_STAGE_EN,{early_registration:"Early-bird registration deadline",regular_registration:"Regular registration deadline",registration:"Attendee / author registration"});
 
 Object.assign(window.PAPER_I18N,{boardTitle:["학회 전체 일정","All conference dates"],distance:["다가오는 일정부터 표시합니다. 목록을 스크롤하거나 분야로 좁혀보세요.","Upcoming dates come first. Scroll the list or narrow it by field."]});
+
+Object.assign(window.PAPER_I18N,{
+ showUnknown:['심사위원 세부 일정 포함','Include committee dates'],
+ processNote:['학회가 공개한 투고 과정을 안내합니다. 추가 일정은 공식 발표 후 반영됩니다.','Follow the published submission journey. Further dates are added after official announcements.'],
+ sourceHealth:['학회별 공식 안내','Official venue notices'],
+ unknown:['일정 발표 대기','Dates to be announced'],
+ aboutText:['주요 학회의 공식 안내를 바탕으로 일정을 제공합니다. 시각이 없는 날짜는 날짜로만 표시합니다.','Dates come from official venue notices. Dates without a published clock remain date-only.']
+});

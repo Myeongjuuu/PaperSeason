@@ -151,6 +151,59 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://nips.cc/Conferences/2026/Dates"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://nips.cc/Conferences/2026/Dates"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://nips.cc/Conferences/2026/Dates"
+        },
+        "reviews": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://nips.cc/Conferences/2026/Dates"
+        },
+        "discussion_start": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://nips.cc/Conferences/2026/Dates"
+        },
+        "discussion_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://nips.cc/Conferences/2026/Dates"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://nips.cc/Conferences/2026/Dates"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://nips.cc/Conferences/2026/Dates"
+        },
+        "reviewer_discussion_end": {
+          "state": "published",
+          "audience": "committee",
+          "source": "https://nips.cc/Conferences/2026/Dates"
+        }
+      },
+      "source": "https://nips.cc/Conferences/2026/Dates",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 9
     }
   },
   {
@@ -222,6 +275,34 @@
       "video": "unverified",
       "conference": "unverified",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "schedule_pending",
+      "stages": {
+        "paper": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://neurips.cc/Conferences/FutureMeetings"
+        },
+        "notification": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://neurips.cc/Conferences/FutureMeetings"
+        },
+        "camera": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://neurips.cc/Conferences/FutureMeetings"
+        },
+        "conference": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://neurips.cc/Conferences/FutureMeetings"
+        }
+      },
+      "source": "https://neurips.cc/Conferences/FutureMeetings",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 0
     }
   },
   {
@@ -352,6 +433,44 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://icml.cc/Conferences/2027/Dates"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://icml.cc/Conferences/2027/Dates"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://icml.cc/Conferences/2027/CallForPapers"
+        },
+        "profile": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://icml.cc/Conferences/2027/Dates"
+        },
+        "desk": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://icml.cc/Conferences/2027/Dates"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://icml.cc/Conferences/2027/Dates"
+        }
+      },
+      "source": "https://icml.cc/Conferences/2027/CallForPapers",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 6
     }
   },
   {
@@ -506,6 +625,59 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iclr.cc/Conferences/2027/Dates"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iclr.cc/Conferences/2027/Dates"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iclr.cc/Conferences/2027/Dates"
+        },
+        "reviews": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iclr.cc/Conferences/2027/Dates"
+        },
+        "discussion_start": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iclr.cc/Conferences/2027/Dates"
+        },
+        "discussion_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iclr.cc/Conferences/2027/Dates"
+        },
+        "meta_start": {
+          "state": "published",
+          "audience": "committee",
+          "source": "https://iclr.cc/Conferences/2027/Dates"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iclr.cc/Conferences/2027/Dates"
+        },
+        "meta_end": {
+          "state": "published",
+          "audience": "committee",
+          "source": "https://iclr.cc/Conferences/2027/Dates"
+        }
+      },
+      "source": "https://iclr.cc/Conferences/2027/Dates",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 9
     }
   },
   {
@@ -542,7 +714,7 @@
         "zone": "America/Toronto",
         "note": "",
         "stage": "conference",
-        "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers",
+        "source": "https://aistats.org/aistats2027/dates.html",
         "dateOnly": true
       }
     ],
@@ -568,12 +740,10 @@
         "end": "2027-05-06",
         "dateOnly": true,
         "zone": "America/Toronto",
-        "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers",
+        "source": "https://aistats.org/aistats2027/dates.html",
         "checked": "2026-12-11",
-        "evidence": "Conference | May 3–6, 2027",
-        "auto": true,
-        "needs_review": true,
-        "review_reason": "ambiguous-or-unpublished"
+        "evidence": "Conference dates | May 3, 2027 - May 6, 2027",
+        "auto": true
       },
       "reviews": {
         "on": "2026-11-16",
@@ -600,8 +770,6 @@
         "auto": true
       },
       "camera": {
-        "needs_review": true,
-        "review_reason": "ambiguous-or-unpublished",
         "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers"
       }
     },
@@ -636,7 +804,7 @@
       "notification_early": "unverified",
       "notification": "unverified",
       "camera_early": "unverified",
-      "camera": "needs-review",
+      "camera": "unverified",
       "withdrawal": "unverified",
       "copyright": "unverified",
       "early_registration": "unverified",
@@ -645,8 +813,51 @@
       "poster": "unverified",
       "slides": "unverified",
       "video": "unverified",
-      "conference": "needs-review",
+      "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://virtual.aistats.org/Conferences/2027/Dates"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aistats.org/aistats2027/dates.html"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aistats.org/aistats2027/dates.html"
+        },
+        "reviews": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://virtual.aistats.org/Conferences/2027/Dates"
+        },
+        "discussion_start": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://virtual.aistats.org/Conferences/2027/Dates"
+        },
+        "discussion_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://virtual.aistats.org/Conferences/2027/Dates"
+        },
+        "camera": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers"
+        }
+      },
+      "source": "https://aistats.org/aistats2027/dates.html",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 6
     }
   },
   {
@@ -718,6 +929,34 @@
       "video": "unverified",
       "conference": "unverified",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "schedule_pending",
+      "stages": {
+        "paper": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.auai.org/"
+        },
+        "notification": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.auai.org/"
+        },
+        "camera": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.auai.org/"
+        },
+        "conference": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.auai.org/"
+        }
+      },
+      "source": "https://www.auai.org/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 0
     }
   },
   {
@@ -785,9 +1024,7 @@
         "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
         "checked": "2026-12-11",
         "evidence": "Supplementary Materials Deadline | Nov 23 '26 (Anywhere on Earth)",
-        "auto": true,
-        "needs_review": true,
-        "review_reason": "ambiguous-or-unpublished"
+        "auto": true
       },
       "reviews": {
         "on": "2027-01-25",
@@ -832,7 +1069,7 @@
       "late_abstract": "unverified",
       "paper": "dated",
       "paper_update": "unverified",
-      "supplement": "needs-review",
+      "supplement": "dated",
       "desk": "unverified",
       "reviewer_registration": "unverified",
       "reviewer_profile": "unverified",
@@ -864,6 +1101,54 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
+        },
+        "supplement": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
+        },
+        "reviews": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
+        },
+        "rebuttal_start": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers"
+        },
+        "rebuttal_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers"
+        }
+      },
+      "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 8
     }
   },
   {
@@ -944,6 +1229,34 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "schedule_pending",
+      "stages": {
+        "paper": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://iccv.thecvf.com/Conferences/2027/Dates"
+        },
+        "notification": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://iccv.thecvf.com/Conferences/2027/Dates"
+        },
+        "camera": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://iccv.thecvf.com/Conferences/2027/Dates"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://iccv.thecvf.com/Conferences/2027/Dates"
+        }
+      },
+      "source": "https://iccv.thecvf.com/Conferences/2027/Dates",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 1
     }
   },
   {
@@ -1063,6 +1376,44 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://eccv.ecva.net/Conferences/2026/Dates"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://eccv.ecva.net/Conferences/2026/Dates"
+        },
+        "supplement": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://eccv.ecva.net/Conferences/2026/Dates"
+        },
+        "reviews": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://eccv.ecva.net/Conferences/2026/Dates"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://eccv.ecva.net/Conferences/2026/Dates"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://eccv.ecva.net/Conferences/2026/Dates"
+        }
+      },
+      "source": "https://eccv.ecva.net/Conferences/2026/Dates",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 6
     }
   },
   {
@@ -1281,6 +1632,89 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.aclweb.org/"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.aclweb.org/"
+        },
+        "reviewer_registration": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.aclweb.org/"
+        },
+        "rebuttal_start": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.aclweb.org/"
+        },
+        "rebuttal_end": {
+          "state": "source_difference",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "commitment": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.aclweb.org/"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.aclweb.org/"
+        },
+        "withdrawal": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.aclweb.org/"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.aclweb.org/"
+        },
+        "peer_end": {
+          "state": "published",
+          "audience": "committee",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "meta": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "cycle_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "checklist": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "coauthor_profile": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "profile": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        }
+      },
+      "source": "https://2027.aclweb.org/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 15
     }
   },
   {
@@ -1289,7 +1723,7 @@
     "year": 2027,
     "field": "NLP",
     "location": "Cancún, Mexico",
-    "source": "https://2027.aclweb.org/assets/docs/Sponsorship_brochure_for_ACL_2027_Conferences_-_2026-11-11.pdf",
+    "source": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
     "events": [
       {
         "type": "submission",
@@ -1352,6 +1786,55 @@
       "video": "unverified",
       "conference": "unverified",
       "proceedings": "unverified"
+    },
+    "source_role": "edition_announcement",
+    "schedule": {
+      "state": "schedule_pending",
+      "stages": {
+        "paper": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027"
+        },
+        "rebuttal_start": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027"
+        },
+        "rebuttal_end": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027"
+        },
+        "meta": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027"
+        },
+        "commitment": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027"
+        },
+        "notification": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027"
+        },
+        "camera": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027"
+        },
+        "conference": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027"
+        }
+      },
+      "source": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 0
     }
   },
   {
@@ -1580,6 +2063,94 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.naacl.org/"
+        },
+        "commitment": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.naacl.org/"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.naacl.org/"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.naacl.org/"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.naacl.org/"
+        },
+        "meta": {
+          "state": "source_difference",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "reviewer_registration": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "peer_end": {
+          "state": "published",
+          "audience": "committee",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "cycle_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "rebuttal_start": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "rebuttal_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "checklist": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "reviewer_profile": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.naacl.org/calls/main_conference_papers/"
+        },
+        "cfp": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.naacl.org/"
+        },
+        "coauthor_profile": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "profile": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        }
+      },
+      "source": "https://2027.naacl.org/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 16
     }
   },
   {
@@ -1798,6 +2369,94 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.eacl.org/"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.eacl.org/"
+        },
+        "rebuttal_start": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.eacl.org/calls/papers/"
+        },
+        "rebuttal_end": {
+          "state": "source_difference",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "meta": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.eacl.org/calls/papers/"
+        },
+        "commitment": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.eacl.org/calls/papers/"
+        },
+        "reviewer_registration": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "peer_end": {
+          "state": "published",
+          "audience": "committee",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "cycle_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "checklist": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        },
+        "reviewer_profile": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.eacl.org/calls/papers/"
+        },
+        "discussion_start": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.eacl.org/calls/papers/"
+        },
+        "discussion_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.eacl.org/calls/papers/"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.eacl.org/calls/papers/"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.eacl.org/calls/papers/"
+        },
+        "profile": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aclrollingreview.org/dates"
+        }
+      },
+      "source": "https://2027.eacl.org/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 16
     }
   },
   {
@@ -1869,6 +2528,34 @@
       "video": "unverified",
       "conference": "unverified",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "schedule_pending",
+      "stages": {
+        "paper": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://colm.cc/"
+        },
+        "notification": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://colm.cc/"
+        },
+        "camera": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://colm.cc/"
+        },
+        "conference": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://colm.cc/"
+        }
+      },
+      "source": "https://colm.cc/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 0
     }
   },
   {
@@ -2023,6 +2710,59 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aaai.org/conference/aaai/aaai-27/"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aaai.org/conference/aaai/aaai-27/"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aaai.org/conference/aaai/aaai-27/"
+        },
+        "supplement": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aaai.org/conference/aaai/aaai-27/"
+        },
+        "desk": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aaai.org/conference/aaai/aaai-27/"
+        },
+        "rebuttal_start": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aaai.org/conference/aaai/aaai-27/"
+        },
+        "rebuttal_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aaai.org/conference/aaai/aaai-27/"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aaai.org/conference/aaai/aaai-27/"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://aaai.org/conference/aaai/aaai-27/"
+        }
+      },
+      "source": "https://aaai.org/conference/aaai/aaai-27/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 9
     }
   },
   {
@@ -2155,6 +2895,44 @@
       "video": "unverified",
       "conference": "needs-review",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.ijcai.org/"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.ijcai.org/"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.ijcai.org/"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.ijcai.org/"
+        },
+        "rebuttal_start": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/"
+        },
+        "rebuttal_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/"
+        }
+      },
+      "source": "https://2027.ijcai.org/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 6
     }
   },
   {
@@ -2260,6 +3038,34 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines"
+        },
+        "paper_update": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines"
+        },
+        "late_abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines"
+        }
+      },
+      "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 4
     }
   },
   {
@@ -2295,6 +3101,14 @@
         "source": "https://www.cosyne.org/cosyne-home",
         "checked": "2026-12-11",
         "evidence": "COSYNE 2027 | registration |  31 January 2027, 11:59 PM, AoE",
+        "auto": true
+      },
+      "notification": {
+        "month": "2026-12",
+        "original": "December 2026",
+        "source": "https://www.cosyne.org/cosyne-home",
+        "checked": "2026-12-11",
+        "evidence": "Authors notified of review outcome (talk / poster / reject): December 2026",
         "auto": true
       }
     },
@@ -2340,6 +3154,34 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "submission_closed",
+      "stages": {
+        "abstract": {
+          "state": "submission_closed",
+          "audience": "author",
+          "source": "https://www.cosyne.org/cosyne-home"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.cosyne.org/cosyne-home"
+        },
+        "registration": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.cosyne.org/cosyne-home"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.cosyne.org/cosyne-home"
+        }
+      },
+      "source": "https://www.cosyne.org/cosyne-home",
+      "checked_at": "2026-12-11T09:56:04+00:00",
+      "dates_published": 3
     }
   },
   {
@@ -2355,7 +3197,7 @@
         "label": "초록 마감",
         "at": "2026-12-14T23:59:00-05:00",
         "original": "2026-12-14 23:59 EST",
-        "source": "https://www.humanbrainmapping.org/files/2027-Toronto/OHBM_2027_Abstract_Submission_Guidelines_FINAL_docx_%281%29.pdf",
+        "source": "https://www.humanbrainmapping.org/files/2027-Toronto/OHBM_2027_Abstract_Submission_Guidelines_FINAL_docx_(2).pdf",
         "note": "Organization for Human Brain Mapping",
         "stage": "abstract"
       },
@@ -2373,9 +3215,10 @@
       "abstract": {
         "at": "2026-12-14T23:59:00-05:00",
         "original": "2026-12-14 23:59 EST",
-        "source": "https://www.humanbrainmapping.org/files/2027-Toronto/OHBM_2027_Abstract_Submission_Guidelines_FINAL_docx_%281%29.pdf",
-        "note": "Organization for Human Brain Mapping",
-        "checked": "2026-12-03"
+        "source": "https://www.humanbrainmapping.org/files/2027-Toronto/OHBM_2027_Abstract_Submission_Guidelines_FINAL_docx_(2).pdf",
+        "checked": "2026-12-11",
+        "evidence": "OHBM Abstract Submission Deadline | December 14, 2026 at 11:59 p.m. EST",
+        "auto": true
       },
       "conference": {
         "date": "2027-06-26",
@@ -2384,6 +3227,14 @@
         "note": "",
         "source": "https://humanbrainmapping.org/ohbm-2027/",
         "checked": "2026-12-03"
+      },
+      "notification": {
+        "month": "2027-02",
+        "original": "February 2027",
+        "source": "https://humanbrainmapping.org/ohbm-2027/",
+        "checked": "2026-12-11",
+        "evidence": "February 2027: Accept/reject notifications for poster abstracts and meeting content sent to community members",
+        "auto": true
       }
     },
     "kind": "conference",
@@ -2428,6 +3279,32 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "official_pages": [
+      "https://humanbrainmapping.org/2027CallforContent/"
+    ],
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.humanbrainmapping.org/files/2027-Toronto/OHBM_2027_Abstract_Submission_Guidelines_FINAL_docx_(2).pdf"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://humanbrainmapping.org/ohbm-2027/"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://humanbrainmapping.org/ohbm-2027/"
+        }
+      },
+      "source": "https://humanbrainmapping.org/ohbm-2027/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 3
     }
   },
   {
@@ -2508,6 +3385,34 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "schedule_pending",
+      "stages": {
+        "abstract": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.cnsorg.org/future-meetings"
+        },
+        "notification": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.cnsorg.org/future-meetings"
+        },
+        "registration": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.cnsorg.org/future-meetings"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.cnsorg.org/future-meetings"
+        }
+      },
+      "source": "https://www.cnsorg.org/future-meetings",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 1
     }
   },
   {
@@ -2647,6 +3552,44 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.ccneuro.org/dates-and-deadlines/"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.ccneuro.org/dates-and-deadlines/"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.ccneuro.org/"
+        },
+        "short_abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.ccneuro.org/dates-and-deadlines/"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.ccneuro.org/dates-and-deadlines/"
+        },
+        "regular_registration": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.ccneuro.org/dates-and-deadlines/"
+        }
+      },
+      "source": "https://www.ccneuro.org/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 6
     }
   },
   {
@@ -2690,9 +3633,7 @@
         "source": "https://icml.cc/Conferences/2026/Dates",
         "checked": "2026-12-11",
         "evidence": "Abstract Submission Deadline | Jan 23 '26 (Anywhere on Earth)",
-        "auto": true,
-        "needs_review": true,
-        "review_reason": "ambiguous-or-unpublished"
+        "auto": true
       },
       "paper": {
         "at": "2026-01-28T23:59:00-12:00",
@@ -2700,9 +3641,7 @@
         "source": "https://icml.cc/Conferences/2026/Dates",
         "checked": "2026-12-11",
         "evidence": "Full Paper Submission Deadline | Jan 28 '26 (Anywhere on Earth)",
-        "auto": true,
-        "needs_review": true,
-        "review_reason": "ambiguous-or-unpublished"
+        "auto": true
       },
       "conference": {
         "date": "2026-07-06",
@@ -2757,10 +3696,10 @@
       "cfp": "unverified",
       "profile": "unverified",
       "coauthor_profile": "unverified",
-      "abstract": "needs-review",
+      "abstract": "dated",
       "short_abstract": "unverified",
       "late_abstract": "unverified",
-      "paper": "needs-review",
+      "paper": "dated",
       "paper_update": "unverified",
       "supplement": "unverified",
       "desk": "unverified",
@@ -2794,6 +3733,54 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://icml.cc/Conferences/2026/Dates"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://icml.cc/Conferences/2026/Dates"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://icml.cc/Conferences/2026/Dates"
+        },
+        "reviews": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://icml.cc/Conferences/2026/Dates"
+        },
+        "discussion_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://icml.cc/Conferences/2026/Dates"
+        },
+        "rebuttal_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://icml.cc/Conferences/2026/Dates"
+        },
+        "reviewer_discussion_end": {
+          "state": "published",
+          "audience": "committee",
+          "source": "https://icml.cc/Conferences/2026/Dates"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://icml.cc/Conferences/2026/Dates"
+        }
+      },
+      "source": "https://icml.cc/Conferences/2026/Dates",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 8
     }
   },
   {
@@ -2930,6 +3917,49 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://interspeech2027.org/calls/call_for_papers/"
+        },
+        "rebuttal_start": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://interspeech2027.org/calls/call_for_papers/"
+        },
+        "rebuttal_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://interspeech2027.org/calls/call_for_papers/"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://interspeech2027.org/calls/call_for_papers/"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://interspeech2027.org/calls/call_for_papers/"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://interspeech2027.org/calls/call_for_papers/"
+        },
+        "paper_update": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://interspeech2027.org/calls/call_for_papers/"
+        }
+      },
+      "source": "https://interspeech2027.org/calls/call_for_papers/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 7
     }
   },
   {
@@ -3050,6 +4080,39 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.ieeeicassp.org/important-dates/"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.ieeeicassp.org/important-dates/"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.ieeeicassp.org/important-dates/"
+        },
+        "registration": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.ieeeicassp.org/important-dates/"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.ieeeicassp.org/important-dates/"
+        }
+      },
+      "source": "https://2027.ieeeicassp.org/important-dates/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 5
     }
   },
   {
@@ -3160,6 +4223,34 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/"
+        }
+      },
+      "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 4
     }
   },
   {
@@ -3183,7 +4274,8 @@
         "stage": "conference",
         "date": "2027-09-27",
         "end": "2027-10-01",
-        "zone": "Europe/Rome"
+        "zone": "Europe/Rome",
+        "source": "https://2027.ieee-iros.org/"
       }
     ],
     "tags": [
@@ -3199,7 +4291,9 @@
         "end": "2027-10-01",
         "zone": "Europe/Rome",
         "source": "https://2027.ieee-iros.org/",
-        "checked": "2026-12-03"
+        "checked": "2026-12-11",
+        "evidence": "📅 September 27 – October 1, 2027",
+        "auto": true
       }
     },
     "coverage": {
@@ -3243,6 +4337,34 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "schedule_pending",
+      "stages": {
+        "paper": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://2027.ieee-iros.org/"
+        },
+        "notification": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://2027.ieee-iros.org/"
+        },
+        "camera": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://2027.ieee-iros.org/"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://2027.ieee-iros.org/"
+        }
+      },
+      "source": "https://2027.ieee-iros.org/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 1
     }
   },
   {
@@ -3318,6 +4440,34 @@
       "video": "unverified",
       "conference": "unverified",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "schedule_pending",
+      "stages": {
+        "paper": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.corl.org/"
+        },
+        "notification": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.corl.org/"
+        },
+        "camera": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.corl.org/"
+        },
+        "conference": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://www.corl.org/"
+        }
+      },
+      "source": "https://www.corl.org/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 0
     }
   },
   {
@@ -3488,6 +4638,69 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/"
+        },
+        "supplement": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
+        },
+        "notification_early": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
+        },
+        "reviews": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
+        },
+        "camera_early": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
+        },
+        "registration": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
+        },
+        "rebuttal_end": {
+          "state": "official_reference",
+          "audience": "author",
+          "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
+        }
+      },
+      "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 10
     }
   },
   {
@@ -3598,6 +4811,34 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://embc.embs.org/2027/important-dates/"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://embc.embs.org/2027/important-dates/"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://embc.embs.org/2027/important-dates/"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://embc.embs.org/2027/important-dates/"
+        }
+      },
+      "source": "https://embc.embs.org/2027/important-dates/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 4
     }
   },
   {
@@ -3723,6 +4964,39 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://biomedicalimaging.org/2027/"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://biomedicalimaging.org/2027/"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://biomedicalimaging.org/2027/"
+        },
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://biomedicalimaging.org/2027/"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://biomedicalimaging.org/2027/"
+        }
+      },
+      "source": "https://biomedicalimaging.org/2027/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 5
     }
   },
   {
@@ -3810,6 +5084,34 @@
         "evidence": "Workshop date: December 11, 2026",
         "auto": true
       }
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.climatechange.ai/events/neurips2026"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.climatechange.ai/events/neurips2026"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.climatechange.ai/events/neurips2026"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.climatechange.ai/events/neurips2026"
+        }
+      },
+      "source": "https://www.climatechange.ai/events/neurips2026",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 4
     }
   },
   {
@@ -3899,6 +5201,34 @@
         "evidence": "Workshop date: December 11, 2026",
         "auto": true
       }
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://opt-ml.org/index.html"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://opt-ml.org/index.html"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://opt-ml.org/index.html"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://opt-ml.org/index.html"
+        }
+      },
+      "source": "https://opt-ml.org/index.html",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 4
     }
   },
   {
@@ -3987,6 +5317,34 @@
         "evidence": "Workshop Day : Saturday, December 12, 2026 @ NeurIPS 2026, Sydney (Grand Ballroom B2 & B3)",
         "auto": true
       }
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.robot-learning.ml/2026/submissions/"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.robot-learning.ml/2026/submissions/"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.robot-learning.ml/2026/submissions/"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://www.robot-learning.ml/2026/submissions/"
+        }
+      },
+      "source": "https://www.robot-learning.ml/2026/submissions/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 4
     }
   },
   {
@@ -4079,6 +5437,34 @@
         "evidence": "Workshop December 12, 2026 Upcoming",
         "auto": true
       }
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html"
+        }
+      },
+      "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 4
     }
   },
   {
@@ -4152,6 +5538,29 @@
         "evidence": "workshop is scheduled to be on December 12 , 2026",
         "auto": true
       }
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://sites.google.com/view/ai4mat/submissions"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://sites.google.com/view/ai4mat/submissions"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://sites.google.com/view/ai4mat/schedule"
+        }
+      },
+      "source": "https://sites.google.com/view/ai4mat/submissions",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 3
     }
   },
   {
@@ -4171,7 +5580,16 @@
     "source": "https://embc.embs.org/2028/important-dates/",
     "kind": "conference",
     "events": [],
-    "milestones": {},
+    "milestones": {
+      "conference": {
+        "date": "2028-07-24",
+        "end": "2028-07-28",
+        "source": "https://embc.embs.org/2028/important-dates/",
+        "checked": "2026-12-11",
+        "evidence": "24 – 28 July 2028",
+        "auto": true
+      }
+    },
     "discovered_at": "2026-12-11T08:44:01+00:00",
     "coverage": {
       "cfp": "unverified",
@@ -4212,8 +5630,36 @@
       "poster": "unverified",
       "slides": "unverified",
       "video": "unverified",
-      "conference": "unverified",
+      "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "schedule_pending",
+      "stages": {
+        "paper": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://embc.embs.org/2028/important-dates/"
+        },
+        "notification": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://embc.embs.org/2028/important-dates/"
+        },
+        "camera": {
+          "state": "not_announced",
+          "audience": "author",
+          "source": "https://embc.embs.org/2028/important-dates/"
+        },
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://embc.embs.org/2028/important-dates/"
+        }
+      },
+      "source": "https://embc.embs.org/2028/important-dates/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 1
     }
   },
   {
@@ -4326,6 +5772,39 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://bhi.embs.org/2026/"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://bhi.embs.org/2026/"
+        },
+        "reviews": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://bhi.embs.org/2026/"
+        },
+        "rebuttal_end": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://bhi.embs.org/2026/"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://bhi.embs.org/2026/"
+        }
+      },
+      "source": "https://bhi.embs.org/2026/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 5
     }
   },
   {
@@ -4455,6 +5934,49 @@
       "video": "unverified",
       "conference": "dated",
       "proceedings": "unverified"
+    },
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://bcisociety.org/bci-meeting/"
+        },
+        "cfp": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://bcisociety.org/bci-meeting/"
+        },
+        "abstract": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://bcisociety.org/bci-meeting/"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://bcisociety.org/bci-meeting/"
+        },
+        "early_registration": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://bcisociety.org/bci-meeting/"
+        },
+        "regular_registration": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://bcisociety.org/bci-meeting/"
+        },
+        "registration": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://bcisociety.org/bci-meeting/"
+        }
+      },
+      "source": "https://bcisociety.org/bci-meeting/",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 7
     }
   },
   {
@@ -4573,6 +6095,39 @@
     },
     "official_pages": [
       "https://brain.korea.ac.kr/bci2027/authorinstructions.php"
-    ]
+    ],
+    "schedule": {
+      "state": "dates_published",
+      "stages": {
+        "conference": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://brain.korea.ac.kr/bci2027/importantdate.php"
+        },
+        "paper": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://brain.korea.ac.kr/bci2027/importantdate.php"
+        },
+        "notification": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://brain.korea.ac.kr/bci2027/importantdate.php"
+        },
+        "camera": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://brain.korea.ac.kr/bci2027/importantdate.php"
+        },
+        "early_registration": {
+          "state": "published",
+          "audience": "author",
+          "source": "https://brain.korea.ac.kr/bci2027/importantdate.php"
+        }
+      },
+      "source": "https://brain.korea.ac.kr/bci2027/importantdate.php",
+      "checked_at": "2026-12-11T09:48:54+00:00",
+      "dates_published": 5
+    }
   }
 ]

@@ -18,6 +18,7 @@ from official_adapters import CUSTOM_SOURCES, extract_custom
 from workshop_adapters import WORKSHOPS, extract_workshop
 from published_time import with_clock, has_clock
 from venue_fields import VENUE_FIELDS
+from schedule_states import build_schedule
 from lifecycle import (extract as extract_lifecycle, extract_arr, official_links,
                        discover, reconcile, wrong_edition, NLP, ARR_URL)
 
@@ -278,12 +279,13 @@ def main():
         if c.get('kind')!='workshop':
             sync_lifecycle(c,entry,now,changes,records)
         report.append(entry)
+    merged={**old,**{r['id']:r for r in report}}
+    for c in data:c['schedule']=build_schedule(c,merged.get(c['id'],{}),now[:10])
     registry=[{'id':s,'label':label,'group':group} for s,label,group in STAGES]
     (ROOT/'data/stages.json').write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (ROOT/'data/conferences.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (ROOT/'data/changes.json').write_text(json.dumps(changes[-250:],ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     if not args.offline:
-        merged={**old,**{r['id']:r for r in report}}
         status={'last_run':now,'sources':list(merged.values())}
         previous_path.write_text(json.dumps(status,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     else: status=previous
@@ -295,7 +297,7 @@ def main():
     discovery=json.loads(discovery_path.read_text(encoding='utf-8')) if discovery_path.exists() else {}
     js+='window.DISCOVERY_STATUS = '+json.dumps(discovery,ensure_ascii=False)+';\n'
     (ROOT/'conferences.js').write_text(js,encoding='utf-8')
-    print(json.dumps(report,ensure_ascii=False,indent=2))
+    print(json.dumps(report,ensure_ascii=True,indent=2))
 
 def sync_lifecycle(c,entry,now,changes,records):
     """Add linked author/CFP pages and ARR, retaining failures per page/stage."""
@@ -310,11 +312,17 @@ def sync_lifecycle(c,entry,now,changes,records):
         seen.add(url)
         try:
             content,_=fetch(url); html=content.decode('utf-8',errors='replace')
+            if c['name']=='COSYNE' and re.search(r'Abstract\s+Submissions?\s+Are\s+Closed',re.sub('<[^>]+>',' ',html),re.I):entry['publication']='submission_closed'
+            if urlsplit_path_is_pdf(url):
+                from pdf_dates import extract_pdf_dates
+                found=extract_pdf_dates(content,c,url,parse_date)
+                if not found:raise ValueError('No explicit supported author deadline in PDF')
+                updates.extend(found);pages.append({'source':url,'status':'checked','format':'pdf'});continue
             if wrong_edition(html,c['name'],c['year']):
                 pages.append({'source':url,'status':'error','message':'Official page identifies another edition; no dates copied'})
                 continue
             # Legacy platform Dates tables already have strict main-track scope.
-            if not re.search(r'/Conferences/\d{4}/Dates/?$',url,re.I):
+            if c.get('source_role')!='edition_announcement' and not re.search(r'/Conferences/\d{4}/Dates/?$',url,re.I):
                 found,problems=extract_lifecycle(html,c,url,parse_date)
                 updates.extend(found);issues.extend(problems);generic_count+=len(found)
             pages.append({'source':url,'status':'checked'})
@@ -329,8 +337,12 @@ def sync_lifecycle(c,entry,now,changes,records):
     for stage,value,source,evidence in updates:
         apply_update(c,stage,value,source,evidence,now,changes);collected.add(stage)
     # Disappearing stages, conflicting sources and partial crawls stay visible.
-    problem_stages={x['stage'] for x in issues}
+    problem_stages={x['stage'] for x in issues if x.get('reason')!='unannounced'}
     for issue in issues:
+        if issue.get('reason')=='unannounced':
+            r=records.get(issue['stage'],{})
+            if not date_value(r):r.pop('needs_review',None);r.pop('review_reason',None)
+            continue
         stage=issue['stage']
         if any(stage==s for s,_,_ in STAGES):
             r=records.setdefault(stage,{})
@@ -350,10 +362,24 @@ def sync_lifecycle(c,entry,now,changes,records):
     entry['mode']='automatic'
     legacy_ok=entry.get('status')=='synced'
     if updates or legacy_ok:
-        entry['status']='needs-review' if failures or issues or any(r.get('needs_review') for r in records.values()) else 'synced'
+        entry['status']='needs-review' if failures or any(x.get('reason')!='unannounced' for x in issues) or any(r.get('needs_review') for r in records.values()) else 'synced'
         entry['updated_fields']=len(collected)
         entry.pop('message',None)
     elif entry.get('status')!='error':
         entry.update(status='needs-review',message='공식 일정 미발표 또는 수집 규칙 추가 확인 필요')
+    actual_submission=any(date_value(r) for s,r in records.items() if s in {'paper','abstract','commitment'})
+    edition_pending=any('another edition' in p.get('message','') for p in pages)
+    planned_404=any('404' in p.get('message','') for p in pages) and c['year']>int(now[:4])
+    no_released_dates=not actual_submission and (any(p['status']=='checked' for p in pages) or edition_pending or planned_404 or c.get('source_role')=='edition_announcement')
+    if entry.get('publication')=='submission_closed':
+        entry['status']='needs-review' if failures or any(x.get('reason')!='unannounced' for x in issues) else 'synced'
+    elif no_released_dates:
+        entry['publication']='awaiting_schedule'
+        if not any(x.get('reason') not in {'unannounced','venue-not-listed'} for x in issues):entry['status']='awaiting-publication'
+    else:entry.pop('publication',None)
+
+def urlsplit_path_is_pdf(url):
+    from urllib.parse import urlsplit
+    return urlsplit(url).path.lower().endswith('.pdf')
 
 if __name__=='__main__': main()
