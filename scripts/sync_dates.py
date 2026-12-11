@@ -16,20 +16,24 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 from official_adapters import CUSTOM_SOURCES, extract_custom
 from workshop_adapters import WORKSHOPS, extract_workshop
+from lifecycle import (extract as extract_lifecycle, extract_arr, official_links,
+                       discover, reconcile, wrong_edition, NLP, ARR_URL)
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGES = [
     ('cfp', 'CFP 공개', '준비'), ('profile', 'OpenReview 프로필 등록', '준비'),
-    ('abstract', '초록 제출', '제출'), ('paper', '본논문 제출', '제출'),
+    ('abstract', '초록 제출', '제출'), ('short_abstract', '단문·확장 초록 제출 · 별도 트랙', '제출'), ('late_abstract', 'Late-breaking 초록 제출', '제출'), ('paper', '본논문 제출', '제출'),
     ('paper_update', '논문 수정 마감', '제출'), ('supplement', '추가 자료 제출', '제출'), ('desk', '사전 심사 / Phase 1', '심사'),
-    ('peer', '논문 심사', '심사'), ('reviews', '리뷰 공개', '심사'),
+    ('reviewer_registration', '리뷰 기여자 등록', '제출'), ('reviewer_profile', '모든 저자 리뷰어 등록', '제출'), ('checklist', '윤리·Responsible NLP 체크리스트', '제출'),
+    ('peer', '논문 심사 시작', '심사'), ('peer_end', '리뷰 작성 마감 · 리뷰어', '심사'), ('reviews', '리뷰 공개', '심사'),
     ('rebuttal_start', 'Rebuttal 시작', '심사'), ('rebuttal_end', 'Rebuttal 마감', '심사'),
     ('discussion_start', '저자·리뷰어 토론 시작', '심사'), ('discussion_end', '저자·리뷰어 토론 마감', '심사'),
-    ('meta_start', '메타리뷰 시작', '심사'), ('meta', '메타리뷰 공개 / 종료', '심사'),
+    ('meta_start', '메타리뷰 시작', '심사'), ('meta_end', '메타리뷰 작성 마감 · AC', '심사'), ('meta', '메타리뷰 공개', '심사'),
+    ('cycle_end', 'ARR 심사 회차 종료', '심사'),
     ('reviewer_discussion_end', '리뷰어·AC 토론 마감', '심사'),
-    ('commitment', 'ARR 커밋', '결과'), ('notification', '채택 결과 발표', '결과'),
-    ('camera', '최종 논문 제출', '결과'), ('registration', '저자 등록', '발표'),
-    ('poster', '포스터·영상 제출', '발표'), ('conference', '학회 개최', '발표'),
+    ('commitment', 'ARR 커밋', '결과'), ('notification_early', '조기 채택 결과', '결과'), ('notification', '채택 결과 발표', '결과'),
+    ('camera_early', '조기 채택 논문 최종본', '결과'), ('camera', '최종 논문 제출', '결과'), ('withdrawal', '논문 철회 마감', '결과'), ('copyright', '저작권·출판 동의서', '결과'), ('registration', '저자 등록', '발표'),
+    ('poster', '포스터 제출', '발표'), ('slides', '발표 슬라이드 제출', '발표'), ('video', '발표 영상 제출', '발표'), ('conference', '학회 개최', '발표'),
     ('proceedings', '논문집 출판', '발표')]
 
 # Whole-label matches, explicitly limited to the main-paper section.
@@ -44,7 +48,7 @@ RULES = {
     'discussion_end': r'author[ +\-]+reviewer(?:[ +\-]+ac)? discussion (?:period )?ends',
     'rebuttal_end': r'(?:author )?rebuttals? due|author response deadline',
     'meta_start': r'reviewer[ +\-]+a ?c discussion and meta.reviewing begins',
-    'meta': r'reviewer[ +\-]+a ?c discussion and meta.reviewing ends',
+    'meta_end': r'reviewer[ +\-]+a ?c discussion and meta.reviewing ends',
     'reviewer_discussion_end': r'reviewer[ +\-]+ac discussion period ends|ac[ \-]+reviewer discussion ends',
     'notification': r'final decisions|author notification(?: \(final decisions\))?|paper author notifications',
     'camera': r'(?:paper )?camera[ \-]?ready(?: submission)? deadline',
@@ -97,6 +101,13 @@ def date_value(record):
 
 def apply_update(c,stage,value,source,evidence,now,changes):
     records=c.setdefault('milestones',{}); previous=records.get(stage,{})
+    value=value.copy()
+    # A date-only source must not erase an already verified clock for that day.
+    if value.get('on') and previous.get('at') and value['on']==previous['at'][:10]:
+        value={**value,'at':previous['at'],'original':previous.get('original',previous['at'])};value.pop('on')
+    if value.get('date') and stage=='conference':
+        for key in ('zone',):
+            if key in previous:value.setdefault(key,previous[key])
     before=date_value(previous); after=date_value(value)
     keep={k:previous[k] for k in ('previous','change_kind','changed_at') if k in previous}
     def comparable(raw):
@@ -133,14 +144,19 @@ def infer_stage(e):
     if '본논문' in label or '논문 마감' in label: return 'paper'
     return e.get('stage','paper')
 
-def fetch(url):
-    for attempt in range(3):
+_FETCH_CACHE={}
+
+def fetch(url,attempts=3,timeout=25):
+    if url in _FETCH_CACHE:return _FETCH_CACHE[url]
+    for attempt in range(attempts):
         try:
-            with urlopen(Request(url,headers={'User-Agent':'PaperSeason-ScheduleMonitor/1.0 (+public conference dates)'}),timeout=25) as r:
-                return r.read(3_000_000),r.headers.get('Content-Type','')
+            with urlopen(Request(url,headers={'User-Agent':'PaperSeason-ScheduleMonitor/1.0 (+public conference dates)'}),timeout=timeout) as r:
+                result=r.read(3_000_000),r.headers.get('Content-Type','')
+                _FETCH_CACHE[url]=result
+                return result
         except OSError as exc:
             if isinstance(exc,HTTPError) and exc.code not in (429,500,502,503,504):raise
-            if attempt==2:raise
+            if attempt==attempts-1:raise
             time.sleep(attempt+1)
 
 def main():
@@ -153,7 +169,17 @@ def main():
     changes=json.loads(changes_path.read_text(encoding='utf-8')) if changes_path.exists() else []
     old={r['id']:r for r in previous.get('sources',[])}
     target=set(args.only.split(',')) if args.only else None
+    discovery_path=ROOT/'data/discovery-status.json'
+    if not args.offline and not target:
+        discovery={'checked_at':now,'editions':discover(data,lambda url:fetch(url,attempts=1,timeout=8),datetime.now(timezone.utc))}
+        discovery_path.write_text(json.dumps(discovery,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     for c in data:
+        if c['name']=='CCN':
+            for event in c['events']:
+                if event.get('label','').startswith('2쪽'):event['stage']='short_abstract'
+        # Earlier versions used the release key for an internal AC deadline.
+        if 'meta' in c.get('milestones',{}) and re.search(r'meta.reviewing ends',c['milestones']['meta'].get('evidence',''),re.I):
+            c['milestones']['meta_end']=c['milestones'].pop('meta')
         for e in c['events']: e.setdefault('stage',infer_stage(e))
         records=c.setdefault('milestones',{})
         for e in c['events']:
@@ -163,7 +189,16 @@ def main():
                 records[e['stage']].setdefault('checked','2026-12-03')
         if args.offline or (target and c['id'] not in target): continue
         url,section=SOURCES.get(c['id'],(WORKSHOPS[c['id']]['pages'][0] if c['id'] in WORKSHOPS else CUSTOM_SOURCES.get(c['id'],c['source']),None))
-        automatic=bool(section or c['id'] in CUSTOM_SOURCES or c['id'] in WORKSHOPS)
+        platform=re.match(r'(https://[^/]+/Conferences/20\d{2})/(?:Dates|CallForPapers)/?$',url,re.I)
+        if not platform and c['name'] in {'ICLR','ICML','NeurIPS','CVPR','ICCV','ECCV','AISTATS'}:
+            template=next((x['source'] for x in data if x['name']==c['name'] and re.search(r'/Conferences/20\d{2}/(?:Dates|CallForPapers)/?$',x['source'],re.I)),None)
+            if template:
+                url=re.sub(r'(?<=/Conferences/)20\d{2}',str(c['year']),template)
+                platform=re.match(r'(https://[^/]+/Conferences/20\d{2})/',url,re.I)
+        if not section and platform and c['name'] in {'ICLR','ICML','NeurIPS','CVPR','ICCV','ECCV','AISTATS'}:
+            url=platform[1]+'/Dates';section='Main Conference Paper Submission' if c['name']=='NeurIPS' else 'Paper Submissions'
+        custom=bool(c['id'] in CUSTOM_SOURCES or c['name'] in {'INTERSPEECH','ICASSP','ICRA','EMBC','ISBI','MICCAI'})
+        automatic=bool(section or custom or c['id'] in WORKSHOPS)
         entry={'id':c['id'],'source':url,'checked_at':now,'mode':'automatic' if automatic else 'monitor'}
         try:
             content,kind=fetch(url)
@@ -187,7 +222,7 @@ def main():
                 for stage in missing:
                     if stage in records:records[stage]['needs_review']=True
                 entry.update(status='needs-review' if missing else 'synced',updated_fields=len(updates),review_fields=missing)
-            elif c['id'] in CUSTOM_SOURCES:
+            elif custom:
                 updates=extract_custom(c['id'],content.decode('utf-8',errors='replace'),parse_date)
                 if not updates: raise ValueError('Published-date structure changed; last verified values retained')
                 for stage,value,evidence in updates:apply_update(c,stage,value,url,evidence,now,changes)
@@ -232,6 +267,8 @@ def main():
                 entry.update(status='needs-review' if missing else 'synced',updated_fields=found,review_fields=missing)
         except Exception as exc:
             entry.update(status='error',message=str(exc)[:180])
+        if c.get('kind')!='workshop':
+            sync_lifecycle(c,entry,now,changes,records)
         report.append(entry)
     registry=[{'id':s,'label':label,'group':group} for s,label,group in STAGES]
     (ROOT/'data/stages.json').write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
@@ -247,7 +284,68 @@ def main():
     js+='window.STAGES = '+json.dumps(registry,ensure_ascii=False)+';\n'
     js+='window.SYNC_STATUS = '+json.dumps(status,ensure_ascii=False)+';\n'
     js+='window.DATE_CHANGES = '+json.dumps(changes[-250:],ensure_ascii=False)+';\n'
+    discovery=json.loads(discovery_path.read_text(encoding='utf-8')) if discovery_path.exists() else {}
+    js+='window.DISCOVERY_STATUS = '+json.dumps(discovery,ensure_ascii=False)+';\n'
     (ROOT/'conferences.js').write_text(js,encoding='utf-8')
     print(json.dumps(report,ensure_ascii=False,indent=2))
+
+def sync_lifecycle(c,entry,now,changes,records):
+    """Add linked author/CFP pages and ARR, retaining failures per page/stage."""
+    legacy_ok=entry.get('status') in {'synced','needs-review'}
+    updates=[(s,{k:v for k,v in r.items() if k in {'at','on','date','end','zone','original'}},r['source'],r.get('evidence','Official schedule')) for s,r in records.items() if legacy_ok and r.get('auto') and r.get('checked')==now[:10] and r.get('source')==entry['source'] and not r.get('needs_review') and date_value(r)]
+    legacy_stages={x[0] for x in updates}
+    issues=[]; pages=[]; queue=list(dict.fromkeys([entry['source'],c['source']]))
+    seen=set(); collected=set(); generic_count=0
+    while queue and len(seen)<8:
+        url=queue.pop(0)
+        if url in seen:continue
+        seen.add(url)
+        try:
+            content,_=fetch(url); html=content.decode('utf-8',errors='replace')
+            if wrong_edition(html,c['name'],c['year']):
+                pages.append({'source':url,'status':'error','message':'Official page identifies another edition; no dates copied'})
+                continue
+            # Legacy platform Dates tables already have strict main-track scope.
+            if not re.search(r'/Conferences/\d{4}/Dates/?$',url,re.I):
+                found,problems=extract_lifecycle(html,c,url,parse_date)
+                updates.extend(found);issues.extend(problems);generic_count+=len(found)
+            pages.append({'source':url,'status':'checked'})
+            queue.extend(u for u in official_links(html,url,c['year'],venue_name=c['name']) if u not in seen and u not in queue)
+        except Exception as exc:pages.append({'source':url,'status':'error','message':str(exc)[:180]})
+    if c['name'] in NLP:
+        try:
+            content,_=fetch(ARR_URL); found,problems=extract_arr(content.decode('utf-8',errors='replace'),c,parse_date)
+            updates.extend(found);issues.extend(problems);pages.append({'source':ARR_URL,'status':'checked'})
+        except Exception as exc:pages.append({'source':ARR_URL,'status':'error','message':str(exc)[:180]})
+    updates,conflicts=reconcile(updates);issues.extend(conflicts)
+    for stage,value,source,evidence in updates:
+        apply_update(c,stage,value,source,evidence,now,changes);collected.add(stage)
+    # Disappearing stages, conflicting sources and partial crawls stay visible.
+    problem_stages={x['stage'] for x in issues}
+    for issue in issues:
+        stage=issue['stage']
+        if any(stage==s for s,_,_ in STAGES):
+            r=records.setdefault(stage,{})
+            r['needs_review']=True;r['review_reason']=issue['reason']
+            if 'candidates' in issue:r['conflicting_dates']=issue['candidates']
+            r.setdefault('source',issue.get('source',c['source']))
+    for stage,r in records.items():
+        if stage in problem_stages or (r.get('auto') and stage not in collected and r.get('source') in seen and not re.search(r'/Conferences/\d{4}/Dates/?$',r.get('source',''),re.I)):
+            r['needs_review']=True
+    failures=any(p['status']=='error' for p in pages)
+    failed_sources={p['source'] for p in pages if p['status']=='error'}
+    for r in records.values():
+        if r.get('source') in failed_sources:r['needs_review']=True
+    confirmed={s for s,r in records.items() if date_value(r)}
+    c['coverage']={s:('needs-review' if records.get(s,{}).get('needs_review') else 'dated' if s in confirmed else 'unverified') for s,_,_ in STAGES}
+    entry['pages']=pages;entry['issues']=issues;entry['coverage']={'dated':len(confirmed),'total':len(STAGES),'unverified':[s for s,_,_ in STAGES if s not in confirmed]}
+    entry['mode']='automatic'
+    legacy_ok=entry.get('status')=='synced'
+    if updates or legacy_ok:
+        entry['status']='needs-review' if failures or issues or any(r.get('needs_review') for r in records.values()) else 'synced'
+        entry['updated_fields']=len(collected)
+        entry.pop('message',None)
+    elif entry.get('status')!='error':
+        entry.update(status='needs-review',message='공식 일정 미발표 또는 수집 규칙 추가 확인 필요')
 
 if __name__=='__main__': main()

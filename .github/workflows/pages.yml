@@ -15,6 +15,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -31,9 +32,9 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_*.py'
       - name: Record verified data and source health
         run: |
-          git config user.name "paper-season-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/conferences.json data/stages.json data/sync-status.json data/changes.json data/workshop-catalog.json conferences.js catalog.js
+          git config user.name "Myeongjuuu"
+          git config user.email "155465796+Myeongjuuu@users.noreply.github.com"
+          git add data/conferences.json data/stages.json data/sync-status.json data/discovery-status.json data/changes.json data/workshop-catalog.json conferences.js catalog.js
           if ! git diff --cached --quiet; then
             git commit -m "Update official schedules and source health"
             git push origin HEAD:main

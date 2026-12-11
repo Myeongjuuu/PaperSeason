@@ -1,0 +1,200 @@
+{
+  "checked_at": "2026-12-11T08:44:01+00:00",
+  "editions": [
+    {
+      "name": "NeurIPS",
+      "year": 2028,
+      "source": "https://nips.cc/Conferences/2028/Dates",
+      "status": "unconfirmed",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "ICML",
+      "year": 2028,
+      "source": "https://icml.cc/Conferences/2028/CallForPapers",
+      "status": "unconfirmed",
+      "message": "HTTP Error 404: Not Found; HTTP Error 404: Not Found"
+    },
+    {
+      "name": "ICLR",
+      "year": 2028,
+      "source": "https://iclr.cc/Conferences/2028/Dates",
+      "status": "unconfirmed",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "AISTATS",
+      "year": 2028,
+      "source": "https://aistats.org/aistats2028/dates.html",
+      "status": "unconfirmed",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "UAI",
+      "year": 2028,
+      "source": "https://www.auai.org/",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    },
+    {
+      "name": "CVPR",
+      "year": 2028,
+      "source": "https://cvpr.thecvf.com/accounts/login?nextp=/Conferences/2028/CallForPapers ",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition; HTTP Error 404: Not Found"
+    },
+    {
+      "name": "ICCV",
+      "year": 2028,
+      "source": "https://iccv.thecvf.com/Conferences/2028/Dates",
+      "status": "unconfirmed",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "ECCV",
+      "year": 2027,
+      "source": "https://eccv.ecva.net/Conferences/2027/Dates",
+      "status": "unconfirmed",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "ACL",
+      "year": 2028,
+      "source": "https://2028.aclweb.org/",
+      "status": "unconfirmed",
+      "message": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "name": "EMNLP",
+      "year": 2028,
+      "source": "https://2028.aclweb.org/assets/docs/Sponsorship_brochure_for_ACL_2028_Conferences_-_2026-11-11.pdf",
+      "status": "unconfirmed",
+      "message": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "name": "NAACL",
+      "year": 2028,
+      "source": "https://2028.naacl.org/",
+      "status": "unconfirmed",
+      "message": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "name": "EACL",
+      "year": 2028,
+      "source": "https://2028.eacl.org/",
+      "status": "unconfirmed",
+      "message": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "name": "COLM",
+      "year": 2028,
+      "source": "https://colm.cc/",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    },
+    {
+      "name": "AAAI",
+      "year": 2028,
+      "source": "https://aaai.org/conference/aaai/aaai-27/",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    },
+    {
+      "name": "IJCAI",
+      "year": 2028,
+      "source": "https://2028.ijcai.org/",
+      "status": "unconfirmed",
+      "message": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "name": "SfN",
+      "year": 2028,
+      "source": "https://www.sfn.org/meetings/neuroscience-2028/general-information/dates-and-deadlines",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    },
+    {
+      "name": "COSYNE",
+      "year": 2028,
+      "source": "https://www.cosyne.org/cosyne-home",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    },
+    {
+      "name": "OHBM",
+      "year": 2028,
+      "source": "https://humanbrainmapping.org/ohbm-2028/",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    },
+    {
+      "name": "CNS*",
+      "year": 2028,
+      "source": "https://www.cnsorg.org/future-meetings",
+      "status": "unconfirmed",
+      "message": "No confirmed edition link or year URL pattern"
+    },
+    {
+      "name": "CCN",
+      "year": 2028,
+      "source": "https://www.ccneuro.org/",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    },
+    {
+      "name": "INTERSPEECH",
+      "year": 2028,
+      "source": "https://interspeech2028.org/calls/call_for_papers/",
+      "status": "unconfirmed",
+      "message": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>"
+    },
+    {
+      "name": "ICASSP",
+      "year": 2028,
+      "source": "https://2028.ieeeicassp.org/important-dates/",
+      "status": "unconfirmed",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "ICRA",
+      "year": 2028,
+      "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    },
+    {
+      "name": "IROS",
+      "year": 2028,
+      "source": "https://2028.ieee-iros.org/",
+      "status": "unconfirmed",
+      "message": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1081)>"
+    },
+    {
+      "name": "CoRL",
+      "year": 2028,
+      "source": "https://www.corl.org/",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    },
+    {
+      "name": "MICCAI",
+      "year": 2028,
+      "source": "https://miccai.org/2026/11/24/miccai-2028-auckland-new-zealand/",
+      "status": "unconfirmed",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "EMBC",
+      "year": 2028,
+      "source": "https://embc.embs.org/2028/important-dates/",
+      "status": "discovered"
+    },
+    {
+      "name": "ISBI",
+      "year": 2028,
+      "source": "https://biomedicalimaging.org/2028/",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    }
+  ]
+}

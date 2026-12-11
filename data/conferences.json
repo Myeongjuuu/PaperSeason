@@ -40,7 +40,7 @@
         "at": "2026-05-04T23:59:00-12:00",
         "original": "2026-05-04 23:59 AoE",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Paper Abstract Submission Deadline | May 04 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -48,7 +48,7 @@
         "at": "2026-05-06T23:59:00-12:00",
         "original": "2026-05-06 23:59 AoE",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Full Paper Submission Deadline | May 06 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -64,7 +64,7 @@
         "on": "2026-07-22",
         "original": "2026-07-22 23:59 AoE · 시각 미공개",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Reviews Released to Authors | Jul 22 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -72,7 +72,7 @@
         "on": "2026-07-27",
         "original": "2026-07-27 23:59 AoE · 시각 미공개",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Author + Reviewer + AC Discussion Period Starts | Jul 27 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -80,7 +80,7 @@
         "on": "2026-08-03",
         "original": "2026-08-03 23:59 AoE · 시각 미공개",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Author + Reviewer + AC Discussion Period Ends | Aug 03 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -88,7 +88,7 @@
         "on": "2026-09-24",
         "original": "2026-09-24 23:59 AoE · 시각 미공개",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Paper Author Notifications | Sep 24 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -96,7 +96,7 @@
         "at": "2026-11-06T23:59:00-12:00",
         "original": "2026-11-06 23:59 AoE",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Paper Camera Ready Deadline | Nov 06 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -104,12 +104,49 @@
         "on": "2026-08-10",
         "original": "2026-08-10 23:59 AoE · 시각 미공개",
         "source": "https://nips.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Reviewer + AC Discussion Period Ends | Aug 10 '26 (Anywhere on Earth)",
         "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "dated",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "dated",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "dated",
+      "discussion_end": "dated",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "dated",
+      "commitment": "unverified",
+      "notification": "dated",
+      "camera": "dated",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "neurips27",
@@ -138,7 +175,46 @@
       }
     ],
     "milestones": {},
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "unverified",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification_early": "unverified",
+      "notification": "unverified",
+      "camera_early": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "unverified",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "icml27",
@@ -181,7 +257,7 @@
         "at": "2027-01-14T23:59:00-12:00",
         "original": "2027-01-14 23:59 AoE",
         "source": "https://icml.cc/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Abstract Submission Deadline | Jan 14 '27 (Anywhere on Earth)",
         "auto": true
       },
@@ -189,7 +265,7 @@
         "at": "2027-01-22T23:59:00-12:00",
         "original": "2027-01-22 23:59 AoE",
         "source": "https://icml.cc/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Full Paper Submission Deadline | Jan 22 '27 (Anywhere on Earth)",
         "auto": true
       },
@@ -205,7 +281,7 @@
         "at": "2026-12-31T23:59:00-12:00",
         "original": "2026-12-31 23:59 AoE",
         "source": "https://icml.cc/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Suggested OpenReview Account Creation Deadline | Dec 31 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -213,7 +289,7 @@
         "on": "2027-02-23",
         "original": "2027-02-23 · 시각 미공개",
         "source": "https://icml.cc/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "First-Stage Rejection Notification | Feb 23 '27",
         "auto": true
       },
@@ -221,12 +297,49 @@
         "on": "2027-05-03",
         "original": "2027-05-03 · 시각 미공개",
         "source": "https://icml.cc/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Author Notification (Final Decisions) | May 03 '27",
         "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "dated",
+      "abstract": "dated",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "dated",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "dated",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "iclr27",
@@ -269,7 +382,7 @@
         "at": "2026-09-18T23:59:00-12:00",
         "original": "2026-09-18 23:59 AoE",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Abstract Deadline | Sep 18 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -277,7 +390,7 @@
         "at": "2026-09-25T23:59:00-12:00",
         "original": "2026-09-25 23:59 AoE",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Paper Deadline | Sep 25 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -293,7 +406,7 @@
         "on": "2026-11-05",
         "original": "2026-11-05 · 시각 미공개",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Reviews Released | Nov 05 '26",
         "auto": true
       },
@@ -301,7 +414,7 @@
         "on": "2026-11-05",
         "original": "2026-11-05 · 시각 미공개",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Author- Reviewer Discussion Begins | Nov 05 '26",
         "auto": true
       },
@@ -309,7 +422,7 @@
         "on": "2026-11-18",
         "original": "2026-11-18 · 시각 미공개",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Author- Reviewer Discussion Ends | Nov 18 '26",
         "auto": true
       },
@@ -317,28 +430,65 @@
         "on": "2026-11-19",
         "original": "2026-11-19 · 시각 미공개",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Reviewer- A C Discussion and Meta-reviewing Begins | Nov 19 '26",
-        "auto": true
-      },
-      "meta": {
-        "on": "2026-12-16",
-        "original": "2026-12-16 · 시각 미공개",
-        "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-10",
-        "evidence": "Reviewer- A C Discussion and Meta-reviewing Ends | Dec 16 '26",
         "auto": true
       },
       "notification": {
         "on": "2026-12-16",
         "original": "2026-12-16 · 시각 미공개",
         "source": "https://iclr.cc/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Final Decisions | Dec 16 '26",
+        "auto": true
+      },
+      "meta_end": {
+        "on": "2026-12-16",
+        "original": "2026-12-16 · 시각 미공개",
+        "source": "https://iclr.cc/Conferences/2027/Dates",
+        "checked": "2026-12-11",
+        "evidence": "Reviewer- A C Discussion and Meta-reviewing Ends | Dec 16 '26",
         "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "dated",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "dated",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "dated",
+      "discussion_end": "dated",
+      "meta_start": "dated",
+      "meta_end": "dated",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "dated",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "aistats27",
@@ -363,7 +513,8 @@
         "at": "2026-10-06T23:59:00-12:00",
         "original": "2026-10-06 23:59 AoE",
         "note": "초록 선등록 필요",
-        "stage": "paper"
+        "stage": "paper",
+        "source": "https://aistats.org/aistats2027/dates.html"
       },
       {
         "type": "conference",
@@ -372,7 +523,9 @@
         "end": "2027-05-06",
         "zone": "America/Toronto",
         "note": "",
-        "stage": "conference"
+        "stage": "conference",
+        "dateOnly": true,
+        "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers"
       }
     ],
     "milestones": {
@@ -380,30 +533,35 @@
         "at": "2026-09-29T23:59:00-12:00",
         "original": "2026-09-29 23:59 AoE",
         "source": "https://virtual.aistats.org/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Abstract Submission Deadline | Sep 29 '26 (Anywhere on Earth)",
         "auto": true
       },
       "paper": {
-        "at": "2026-10-06T23:59:00-12:00",
         "original": "2026-10-06 23:59 AoE",
-        "note": "초록 선등록 필요",
+        "at": "2026-10-06T23:59:00-12:00",
         "source": "https://aistats.org/aistats2027/dates.html",
-        "checked": "2026-12-03"
+        "checked": "2026-12-11",
+        "evidence": "Paper submission deadline | October 6, 2026",
+        "auto": true
       },
       "conference": {
         "date": "2027-05-03",
         "end": "2027-05-06",
+        "dateOnly": true,
         "zone": "America/Toronto",
-        "note": "",
-        "source": "https://aistats.org/aistats2027/dates.html",
-        "checked": "2026-12-03"
+        "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers",
+        "checked": "2026-12-11",
+        "evidence": "Conference | May 3–6, 2027",
+        "auto": true,
+        "needs_review": true,
+        "review_reason": "ambiguous-or-unpublished"
       },
       "reviews": {
         "on": "2026-11-16",
         "original": "2026-11-16 · 시각 미공개",
         "source": "https://virtual.aistats.org/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Reviews Released | Nov 16 '26",
         "auto": true
       },
@@ -411,7 +569,7 @@
         "on": "2026-11-24",
         "original": "2026-11-24 · 시각 미공개",
         "source": "https://virtual.aistats.org/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Author Reviewer Discussion Period Begins | Nov 24 '26",
         "auto": true
       },
@@ -419,12 +577,54 @@
         "on": "2026-12-03",
         "original": "2026-12-03 · 시각 미공개",
         "source": "https://virtual.aistats.org/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Author Reviewer Discussion Period Ends | Dec 03 '26",
         "auto": true
+      },
+      "camera": {
+        "needs_review": true,
+        "review_reason": "ambiguous-or-unpublished",
+        "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers"
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "dated",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "dated",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "dated",
+      "discussion_end": "dated",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "unverified",
+      "camera": "needs-review",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "needs-review",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "uai27",
@@ -453,7 +653,44 @@
       }
     ],
     "milestones": {},
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "unverified",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "unverified",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "cvpr27",
@@ -477,7 +714,8 @@
         "at": "2026-11-16T23:59:00-12:00",
         "original": "2026-11-16 23:59 AoE",
         "note": "논문 선등록 필요",
-        "stage": "paper"
+        "stage": "paper",
+        "source": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers"
       },
       {
         "type": "conference",
@@ -500,9 +738,10 @@
       "paper": {
         "at": "2026-11-16T23:59:00-12:00",
         "original": "2026-11-16 23:59 AoE",
-        "note": "논문 선등록 필요",
-        "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-        "checked": "2026-12-03"
+        "source": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+        "checked": "2026-12-11",
+        "evidence": "Submission Deadline* | Nov 16, 2026 AOE",
+        "auto": true
       },
       "conference": {
         "date": "2027-06-20",
@@ -516,7 +755,7 @@
         "at": "2026-11-23T23:59:00-12:00",
         "original": "2026-11-23 23:59 AoE",
         "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Supplementary Materials Deadline | Nov 23 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -524,7 +763,7 @@
         "on": "2027-01-25",
         "original": "2027-01-25 23:59 AoE · 시각 미공개",
         "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Reviews Released | Jan 25 '27 (Anywhere on Earth)",
         "auto": true
       },
@@ -532,26 +771,67 @@
         "on": "2027-02-25",
         "original": "2027-02-25 23:59 AoE · 시각 미공개",
         "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Final Decisions | Feb 25 '27 (Anywhere on Earth)",
         "auto": true
       },
       "rebuttal_start": {
-        "on": "2027-01-25",
+        "original": "2027-01-25 23:59 AoE",
+        "at": "2027-01-25T23:59:00-12:00",
         "source": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "evidence": "Rebuttal Period | January 25 - February 1, 2027 AOE",
-        "note": "공식 CFP의 기간 · 정확한 시각 추가 확인"
+        "auto": true
       },
       "rebuttal_end": {
-        "on": "2027-02-01",
+        "at": "2027-02-01T23:59:00-12:00",
+        "original": "2027-02-01 23:59 AoE",
         "source": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "evidence": "Rebuttal Period | January 25 - February 1, 2027 AOE",
-        "note": "공식 CFP의 기간 · 정확한 시각 추가 확인"
+        "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "dated",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "dated",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "dated",
+      "rebuttal_start": "dated",
+      "rebuttal_end": "dated",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification_early": "unverified",
+      "notification": "dated",
+      "camera_early": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "iccv27",
@@ -589,7 +869,44 @@
         "checked": "2026-12-03"
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "unverified",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "eccv26",
@@ -632,9 +949,78 @@
         "note": "격년 개최 · 2027년 행사 없음",
         "source": "https://eccv.ecva.net/Conferences/2026/Dates",
         "checked": "2026-12-03"
+      },
+      "supplement": {
+        "on": "2026-03-12",
+        "original": "2026-03-12 · 시각 미공개",
+        "source": "https://eccv.ecva.net/Conferences/2026/Dates",
+        "checked": "2026-12-11",
+        "evidence": "Supplemental materials deadline | Mar 12 '26 10:00 PM UTC",
+        "auto": true
+      },
+      "reviews": {
+        "on": "2026-05-02",
+        "original": "2026-05-02 · 시각 미공개",
+        "source": "https://eccv.ecva.net/Conferences/2026/Dates",
+        "checked": "2026-12-11",
+        "evidence": "Reviews released to authors | May 02 '26",
+        "auto": true
+      },
+      "notification": {
+        "on": "2026-06-17",
+        "original": "2026-06-17 · 시각 미공개",
+        "source": "https://eccv.ecva.net/Conferences/2026/Dates",
+        "checked": "2026-12-11",
+        "evidence": "Final decisions | Jun 17 '26",
+        "auto": true
+      },
+      "camera": {
+        "at": "2026-06-30T23:59:00-12:00",
+        "original": "2026-06-30 23:59 AoE",
+        "source": "https://eccv.ecva.net/Conferences/2026/Dates",
+        "checked": "2026-12-11",
+        "evidence": "Camera ready deadline | Jun 30 '26 (Anywhere on Earth)",
+        "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "dated",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "dated",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "dated",
+      "camera": "dated",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "acl27",
@@ -647,32 +1033,201 @@
       {
         "type": "submission",
         "label": "ARR 제출 마감",
-        "at": null,
-        "original": "",
+        "at": "2027-01-04T23:59:00-12:00",
+        "original": "2027-01-04 23:59 AoE",
         "note": "공식 제출 일정 재확인 필요",
-        "stage": "paper"
+        "stage": "paper",
+        "source": "https://2027.aclweb.org/"
       },
       {
         "type": "conference",
         "label": "학회 개최",
-        "date": "2027-08-17",
+        "date": "2027-08-20",
         "end": "2027-08-22",
         "zone": "Asia/Tokyo",
         "note": "",
-        "stage": "conference"
+        "stage": "conference",
+        "source": "https://2027.aclweb.org/",
+        "dateOnly": true
       }
     ],
     "milestones": {
       "conference": {
-        "date": "2027-08-17",
+        "date": "2027-08-20",
         "end": "2027-08-22",
+        "dateOnly": true,
         "zone": "Asia/Tokyo",
-        "note": "",
+        "previous": "2027-08-17",
+        "change_kind": "extended",
+        "changed_at": "2026-12-11T08:37:05+00:00",
         "source": "https://2027.aclweb.org/",
-        "checked": "2026-12-03"
+        "checked": "2026-12-11",
+        "evidence": "Main Conference | August 20–22, 2027",
+        "auto": true
+      },
+      "paper": {
+        "at": "2027-01-04T23:59:00-12:00",
+        "original": "2027-01-04 23:59 AoE",
+        "source": "https://2027.aclweb.org/",
+        "checked": "2026-12-11",
+        "evidence": "ARR submission deadline | January 4, 2027",
+        "auto": true
+      },
+      "reviewer_registration": {
+        "at": "2027-01-06T23:59:00-12:00",
+        "original": "2027-01-06 23:59 AoE",
+        "source": "https://2027.aclweb.org/",
+        "checked": "2026-12-11",
+        "evidence": "Reviewer registration deadline | January 6, 2027",
+        "auto": true
+      },
+      "rebuttal_start": {
+        "original": "2027-02-14 23:59 AoE",
+        "at": "2027-02-14T23:59:00-12:00",
+        "source": "https://2027.aclweb.org/",
+        "checked": "2026-12-11",
+        "evidence": "Author response period | February 14-18, 2027",
+        "auto": true
+      },
+      "rebuttal_end": {
+        "on": "2027-02-20",
+        "original": "2027-02-20 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR January 2027 | Author Response | February 14-February 20",
+        "auto": true,
+        "needs_review": true,
+        "review_reason": "conflicting-official-dates",
+        "conflicting_dates": [
+          {
+            "source": "https://2027.aclweb.org/",
+            "date": "2027-02-18T23:59:00-12:00"
+          },
+          {
+            "source": "https://2027.aclweb.org",
+            "date": "2027-02-18T23:59:00-12:00"
+          },
+          {
+            "source": "https://aclrollingreview.org/dates",
+            "date": "2027-02-20"
+          }
+        ]
+      },
+      "commitment": {
+        "at": "2027-03-15T23:59:00-12:00",
+        "original": "2027-03-15 23:59 AoE",
+        "source": "https://2027.aclweb.org/",
+        "checked": "2026-12-11",
+        "evidence": "Commitment deadline | March 15, 2027",
+        "auto": true
+      },
+      "notification": {
+        "on": "2027-05-07",
+        "original": "2027-05-07 · 시각 미공개",
+        "source": "https://2027.aclweb.org/",
+        "checked": "2026-12-11",
+        "evidence": "Notification of acceptance | May 7, 2027",
+        "auto": true
+      },
+      "withdrawal": {
+        "at": "2027-05-21T23:59:00-12:00",
+        "original": "2027-05-21 23:59 AoE",
+        "source": "https://2027.aclweb.org/",
+        "checked": "2026-12-11",
+        "evidence": "Withdrawal deadline | May 21, 2027",
+        "auto": true
+      },
+      "camera": {
+        "at": "2027-05-21T23:59:00-12:00",
+        "original": "2027-05-21 23:59 AoE",
+        "source": "https://2027.aclweb.org/",
+        "checked": "2026-12-11",
+        "evidence": "Camera-ready deadline | May 21, 2027",
+        "auto": true
+      },
+      "peer_end": {
+        "on": "2027-02-06",
+        "original": "2027-02-06 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR January 2027 | peer_end | February 6",
+        "auto": true
+      },
+      "meta": {
+        "on": "2027-03-09",
+        "original": "2027-03-09 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR January 2027 | meta | March 9",
+        "auto": true
+      },
+      "cycle_end": {
+        "on": "2027-03-12",
+        "original": "2027-03-12 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR January 2027 | cycle_end | March 12",
+        "auto": true
+      },
+      "checklist": {
+        "on": "2027-01-06",
+        "original": "2027-01-06 · 시각 미공개",
+        "derived_rule": "Checklist. It is now a separate form, to be completed 48h after submission",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR January 2027 | Checklist. It is now a separate form, to be completed 48h after submission",
+        "auto": true
+      },
+      "profile": {
+        "on": "2027-01-11",
+        "original": "2027-01-11 · 시각 미공개",
+        "derived_rule": "ALL authors. Starting from October 2026, ALL authors must register OpenReview accounts (email registration no longer sufficient), including their ORCID. More details here . We are aware that it may be difficult to get in touch with all authors, and the grace period for this task for the non-submitting authors is as long as we can provide before assignment: one week after submission deadline",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR January 2027 | ALL authors. Starting from October 2026, ALL authors must register OpenReview accounts (email registration no longer sufficient), including their ORCID. More details here . We are aware that it may be difficult to get in touch with all authors, and the grace period for this task for the non-submitting authors is as long as we can provide before assignment: one week after submission deadline",
+        "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "dated",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "dated",
+      "reviewer_profile": "unverified",
+      "checklist": "dated",
+      "peer": "unverified",
+      "peer_end": "dated",
+      "reviews": "unverified",
+      "rebuttal_start": "dated",
+      "rebuttal_end": "needs-review",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "dated",
+      "cycle_end": "dated",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "dated",
+      "notification_early": "unverified",
+      "notification": "dated",
+      "camera_early": "unverified",
+      "camera": "dated",
+      "withdrawal": "dated",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "emnlp27",
@@ -701,7 +1256,44 @@
       }
     ],
     "milestones": {},
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "unverified",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "unverified",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "naacl27",
@@ -717,7 +1309,8 @@
         "at": "2026-10-12T23:59:00-12:00",
         "original": "2026-10-12 23:59 AoE",
         "note": "",
-        "stage": "paper"
+        "stage": "paper",
+        "source": "https://2027.naacl.org/"
       },
       {
         "type": "submission",
@@ -725,7 +1318,8 @@
         "at": "2026-12-23T23:59:00-12:00",
         "original": "2026-12-23 23:59 AoE",
         "note": "기존 ARR 심사를 받은 논문의 학회 지정 단계",
-        "stage": "commitment"
+        "stage": "commitment",
+        "source": "https://2027.naacl.org/"
       },
       {
         "type": "conference",
@@ -734,34 +1328,181 @@
         "end": "2027-06-05",
         "zone": "America/Los_Angeles",
         "note": "",
-        "stage": "conference"
+        "stage": "conference",
+        "source": "https://2027.naacl.org/",
+        "dateOnly": true
       }
     ],
     "milestones": {
       "paper": {
         "at": "2026-10-12T23:59:00-12:00",
         "original": "2026-10-12 23:59 AoE",
-        "note": "",
         "source": "https://2027.naacl.org/",
-        "checked": "2026-12-03"
+        "checked": "2026-12-11",
+        "evidence": "Main submission deadline (ARR) | October 12, 2026",
+        "auto": true
       },
       "commitment": {
         "at": "2026-12-23T23:59:00-12:00",
         "original": "2026-12-23 23:59 AoE",
-        "note": "기존 ARR 심사를 받은 논문의 학회 지정 단계",
         "source": "https://2027.naacl.org/",
-        "checked": "2026-12-03"
+        "checked": "2026-12-11",
+        "evidence": "NAACL commitment deadline | December 23, 2026",
+        "auto": true
       },
       "conference": {
         "date": "2027-06-01",
         "end": "2027-06-05",
+        "dateOnly": true,
         "zone": "America/Los_Angeles",
-        "note": "",
         "source": "https://2027.naacl.org/",
-        "checked": "2026-12-03"
+        "checked": "2026-12-11",
+        "evidence": "Conference dates | June 1-5, 2027",
+        "auto": true
+      },
+      "notification": {
+        "on": "2027-02-10",
+        "original": "2027-02-10 · 시각 미공개",
+        "source": "https://2027.naacl.org/",
+        "checked": "2026-12-11",
+        "evidence": "Notification of acceptance (main) | February 10, 2027",
+        "auto": true
+      },
+      "camera": {
+        "at": "2027-03-03T23:59:00-12:00",
+        "original": "2027-03-03 23:59 AoE",
+        "source": "https://2027.naacl.org/",
+        "checked": "2026-12-11",
+        "evidence": "Camera-ready papers due (main) | March 3, 2027",
+        "auto": true
+      },
+      "meta": {
+        "on": "2026-12-17",
+        "original": "2026-12-17 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR October 2026 | meta | December 17",
+        "auto": true,
+        "needs_review": true,
+        "review_reason": "conflicting-official-dates",
+        "conflicting_dates": [
+          {
+            "source": "https://2027.naacl.org/calls/main_conference_papers/",
+            "date": "2026-12-18"
+          },
+          {
+            "source": "https://aclrollingreview.org/dates",
+            "date": "2026-12-17"
+          }
+        ]
+      },
+      "reviewer_registration": {
+        "on": "2026-10-14",
+        "original": "2026-10-14 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR October 2026 | reviewer_registration | October 14",
+        "auto": true
+      },
+      "peer_end": {
+        "on": "2026-11-16",
+        "original": "2026-11-16 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR October 2026 | peer_end | November 16",
+        "auto": true
+      },
+      "cycle_end": {
+        "on": "2026-12-20",
+        "original": "2026-12-20 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR October 2026 | cycle_end | December 20",
+        "auto": true
+      },
+      "rebuttal_start": {
+        "on": "2026-11-24",
+        "original": "2026-11-24 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR October 2026 | Author Response | November 24-November 30",
+        "auto": true
+      },
+      "rebuttal_end": {
+        "on": "2026-11-30",
+        "original": "2026-11-30 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR October 2026 | Author Response | November 24-November 30",
+        "auto": true
+      },
+      "checklist": {
+        "on": "2026-10-14",
+        "original": "2026-10-14 · 시각 미공개",
+        "derived_rule": "Checklist. It is now a separate form, to be completed 48h after submission",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR October 2026 | Checklist. It is now a separate form, to be completed 48h after submission",
+        "auto": true
+      },
+      "profile": {
+        "on": "2026-10-19",
+        "original": "2026-10-19 · 시각 미공개",
+        "derived_rule": "ALL authors. Starting from October 2026, ALL authors must register OpenReview accounts (email registration no longer sufficient), including their ORCID. More details here . We are aware that it may be difficult to get in touch with all authors, and the grace period for this task for the non-submitting authors is as long as we can provide before assignment: one week after submission deadline",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR October 2026 | ALL authors. Starting from October 2026, ALL authors must register OpenReview accounts (email registration no longer sufficient), including their ORCID. More details here . We are aware that it may be difficult to get in touch with all authors, and the grace period for this task for the non-submitting authors is as long as we can provide before assignment: one week after submission deadline",
+        "auto": true
+      },
+      "reviewer_profile": {
+        "at": "2026-10-12T23:59:00-12:00",
+        "original": "2026-10-12 23:59 AoE",
+        "source": "https://2027.naacl.org/calls/main_conference_papers/",
+        "checked": "2026-12-11",
+        "evidence": "Reviewer registration deadline for ALL authors | October 12, 2026",
+        "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "dated",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "dated",
+      "reviewer_profile": "dated",
+      "checklist": "dated",
+      "peer": "unverified",
+      "peer_end": "dated",
+      "reviews": "unverified",
+      "rebuttal_start": "dated",
+      "rebuttal_end": "dated",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "needs-review",
+      "cycle_end": "dated",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "dated",
+      "notification_early": "unverified",
+      "notification": "dated",
+      "camera_early": "unverified",
+      "camera": "dated",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "eacl27",
@@ -777,7 +1518,8 @@
         "at": "2026-08-03T23:59:00-12:00",
         "original": "2026-08-03 23:59 AoE",
         "note": "",
-        "stage": "paper"
+        "stage": "paper",
+        "source": "https://2027.eacl.org/"
       },
       {
         "type": "conference",
@@ -786,27 +1528,188 @@
         "end": "2027-03-14",
         "zone": "Europe/Athens",
         "note": "",
-        "stage": "conference"
+        "stage": "conference",
+        "source": "https://2027.eacl.org/",
+        "dateOnly": true
       }
     ],
     "milestones": {
       "paper": {
         "at": "2026-08-03T23:59:00-12:00",
         "original": "2026-08-03 23:59 AoE",
-        "note": "",
         "source": "https://2027.eacl.org/",
-        "checked": "2026-12-03"
+        "checked": "2026-12-11",
+        "evidence": "ARR submission deadline (long & short papers) | August 3, 2026",
+        "auto": true
       },
       "conference": {
         "date": "2027-03-09",
         "end": "2027-03-14",
+        "dateOnly": true,
         "zone": "Europe/Athens",
-        "note": "",
         "source": "https://2027.eacl.org/",
-        "checked": "2026-12-03"
+        "checked": "2026-12-11",
+        "evidence": "Conference | March 9–14, 2027",
+        "auto": true
+      },
+      "rebuttal_start": {
+        "original": "2026-09-14 23:59 AoE",
+        "at": "2026-09-14T23:59:00-12:00",
+        "source": "https://2027.eacl.org/calls/papers/",
+        "checked": "2026-12-11",
+        "evidence": "Author response period | Sept 14-19, 2026",
+        "auto": true
+      },
+      "rebuttal_end": {
+        "on": "2026-09-24",
+        "original": "2026-09-24 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR August 2026 | Author Response | September 14-September 24*",
+        "auto": true,
+        "needs_review": true,
+        "review_reason": "conflicting-official-dates",
+        "conflicting_dates": [
+          {
+            "source": "https://2027.eacl.org/calls/papers/",
+            "date": "2026-09-19T23:59:00-12:00"
+          },
+          {
+            "source": "https://aclrollingreview.org/dates",
+            "date": "2026-09-24"
+          }
+        ]
+      },
+      "meta": {
+        "on": "2026-10-08",
+        "original": "2026-10-08 · 시각 미공개",
+        "source": "https://2027.eacl.org/calls/papers/",
+        "checked": "2026-12-11",
+        "evidence": "Meta review released | October 8, 2026",
+        "auto": true
+      },
+      "commitment": {
+        "at": "2026-10-11T23:59:00-12:00",
+        "original": "2026-10-11 23:59 AoE",
+        "source": "https://2027.eacl.org/calls/papers/",
+        "checked": "2026-12-11",
+        "evidence": "EACL 2027 commitment deadline | October 11, 2026",
+        "auto": true
+      },
+      "reviewer_registration": {
+        "on": "2026-08-05",
+        "original": "2026-08-05 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR August 2026 | reviewer_registration | August 5",
+        "auto": true
+      },
+      "peer_end": {
+        "on": "2026-09-07",
+        "original": "2026-09-07 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR August 2026 | peer_end | September 7",
+        "auto": true
+      },
+      "cycle_end": {
+        "on": "2026-10-11",
+        "original": "2026-10-11 · 시각 미공개",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR August 2026 | cycle_end | October 11",
+        "auto": true
+      },
+      "checklist": {
+        "on": "2026-08-05",
+        "original": "2026-08-05 · 시각 미공개",
+        "derived_rule": "Checklist. It is now a separate form, to be completed 48h after submission",
+        "source": "https://aclrollingreview.org/dates",
+        "checked": "2026-12-11",
+        "evidence": "ARR August 2026 | Checklist. It is now a separate form, to be completed 48h after submission",
+        "auto": true
+      },
+      "reviewer_profile": {
+        "at": "2026-08-05T23:59:00-12:00",
+        "original": "2026-08-05 23:59 AoE",
+        "source": "https://2027.eacl.org/calls/papers/",
+        "checked": "2026-12-11",
+        "evidence": "Reviewer registration deadline for ALL authors | Aug 5, 2026",
+        "auto": true
+      },
+      "discussion_start": {
+        "on": "2026-09-20",
+        "original": "2026-09-20 · 시각 미공개",
+        "source": "https://2027.eacl.org/calls/papers/",
+        "checked": "2026-12-11",
+        "evidence": "Reviewer engagement and Author-reviewer discussion | Sept 20-24, 2026",
+        "auto": true
+      },
+      "discussion_end": {
+        "at": "2026-09-24T23:59:00-12:00",
+        "original": "2026-09-24 23:59 AoE",
+        "source": "https://2027.eacl.org/calls/papers/",
+        "checked": "2026-12-11",
+        "evidence": "Reviewer engagement and Author-reviewer discussion | Sept 20-24, 2026",
+        "auto": true
+      },
+      "notification": {
+        "on": "2026-11-12",
+        "original": "2026-11-12 · 시각 미공개",
+        "source": "https://2027.eacl.org/calls/papers/",
+        "checked": "2026-12-11",
+        "evidence": "Notification of acceptance (long & short papers) | November 12, 2026",
+        "auto": true
+      },
+      "camera": {
+        "at": "2026-11-26T23:59:00-12:00",
+        "original": "2026-11-26 23:59 AoE",
+        "source": "https://2027.eacl.org/calls/papers/",
+        "checked": "2026-12-11",
+        "evidence": "Camera-ready papers due (long & short) | November 26, 2026",
+        "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "dated",
+      "reviewer_profile": "dated",
+      "checklist": "dated",
+      "peer": "unverified",
+      "peer_end": "dated",
+      "reviews": "unverified",
+      "rebuttal_start": "dated",
+      "rebuttal_end": "needs-review",
+      "discussion_start": "dated",
+      "discussion_end": "dated",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "dated",
+      "cycle_end": "dated",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "dated",
+      "notification_early": "unverified",
+      "notification": "dated",
+      "camera_early": "unverified",
+      "camera": "dated",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "colm27",
@@ -835,7 +1738,44 @@
       }
     ],
     "milestones": {},
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "unverified",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "unverified",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "aaai27",
@@ -851,7 +1791,8 @@
         "at": "2026-07-21T23:59:00-12:00",
         "original": "2026-07-21 23:59 AoE",
         "note": "",
-        "stage": "abstract"
+        "stage": "abstract",
+        "source": "https://aaai.org/conference/aaai/aaai-27/"
       },
       {
         "type": "submission",
@@ -859,7 +1800,8 @@
         "at": "2026-07-28T23:59:00-12:00",
         "original": "2026-07-28 23:59 AoE",
         "note": "초록 선등록 필요",
-        "stage": "paper"
+        "stage": "paper",
+        "source": "https://aaai.org/conference/aaai/aaai-27/"
       },
       {
         "type": "conference",
@@ -875,16 +1817,18 @@
       "abstract": {
         "at": "2026-07-21T23:59:00-12:00",
         "original": "2026-07-21 23:59 AoE",
-        "note": "",
         "source": "https://aaai.org/conference/aaai/aaai-27/",
-        "checked": "2026-12-03"
+        "checked": "2026-12-11",
+        "evidence": "AAAI 2027 | abstract | July 21, 2026",
+        "auto": true
       },
       "paper": {
         "at": "2026-07-28T23:59:00-12:00",
         "original": "2026-07-28 23:59 AoE",
-        "note": "초록 선등록 필요",
         "source": "https://aaai.org/conference/aaai/aaai-27/",
-        "checked": "2026-12-03"
+        "checked": "2026-12-11",
+        "evidence": "AAAI 2027 | paper | July 28, 2026",
+        "auto": true
       },
       "conference": {
         "date": "2027-02-16",
@@ -893,9 +1837,94 @@
         "note": "",
         "source": "https://aaai.org/conference/aaai/aaai-27/",
         "checked": "2026-12-03"
+      },
+      "supplement": {
+        "at": "2026-07-31T23:59:00-12:00",
+        "original": "2026-07-31 23:59 AoE",
+        "source": "https://aaai.org/conference/aaai/aaai-27/",
+        "checked": "2026-12-11",
+        "evidence": "AAAI 2027 | supplement | July 31, 2026",
+        "auto": true
+      },
+      "desk": {
+        "on": "2026-09-24",
+        "original": "2026-09-24 · 시각 미공개",
+        "source": "https://aaai.org/conference/aaai/aaai-27/",
+        "checked": "2026-12-11",
+        "evidence": "AAAI 2027 | desk | September 24, 2026",
+        "auto": true
+      },
+      "rebuttal_start": {
+        "on": "2026-10-24",
+        "original": "2026-10-24 · 시각 미공개",
+        "source": "https://aaai.org/conference/aaai/aaai-27/",
+        "checked": "2026-12-11",
+        "evidence": "October 24-31, 2026 | Author feedback window",
+        "auto": true
+      },
+      "rebuttal_end": {
+        "on": "2026-10-31",
+        "original": "2026-10-31 · 시각 미공개",
+        "source": "https://aaai.org/conference/aaai/aaai-27/",
+        "checked": "2026-12-11",
+        "evidence": "October 24-31, 2026 | Author feedback window",
+        "auto": true
+      },
+      "notification": {
+        "on": "2026-11-30",
+        "original": "2026-11-30 · 시각 미공개",
+        "source": "https://aaai.org/conference/aaai/aaai-27/",
+        "checked": "2026-12-11",
+        "evidence": "AAAI 2027 | notification | November 30, 2026",
+        "auto": true
+      },
+      "camera": {
+        "at": "2026-12-14T23:59:00-12:00",
+        "original": "2026-12-14 23:59 AoE",
+        "source": "https://aaai.org/conference/aaai/aaai-27/",
+        "checked": "2026-12-11",
+        "evidence": "AAAI 2027 | camera | December 14, 2026 ",
+        "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "dated",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "dated",
+      "desk": "dated",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "dated",
+      "rebuttal_end": "dated",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "dated",
+      "camera": "dated",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "ijcai27",
@@ -911,7 +1940,8 @@
         "at": "2027-01-04T23:59:00-12:00",
         "original": "2027-01-04 23:59 AoE",
         "note": "",
-        "stage": "abstract"
+        "stage": "abstract",
+        "source": "https://2027.ijcai.org/"
       },
       {
         "type": "submission",
@@ -919,7 +1949,8 @@
         "at": "2027-01-11T23:59:00-12:00",
         "original": "2027-01-11 23:59 AoE",
         "note": "초록 선등록 필요",
-        "stage": "paper"
+        "stage": "paper",
+        "source": "https://2027.ijcai.org/"
       },
       {
         "type": "conference",
@@ -935,16 +1966,18 @@
       "abstract": {
         "at": "2027-01-04T23:59:00-12:00",
         "original": "2027-01-04 23:59 AoE",
-        "note": "",
         "source": "https://2027.ijcai.org/",
-        "checked": "2026-12-03"
+        "checked": "2026-12-11",
+        "evidence": "Abstract Submission Deadline | January 4, 2027",
+        "auto": true
       },
       "paper": {
         "at": "2027-01-11T23:59:00-12:00",
         "original": "2027-01-11 23:59 AoE",
-        "note": "초록 선등록 필요",
         "source": "https://2027.ijcai.org/",
-        "checked": "2026-12-03"
+        "checked": "2026-12-11",
+        "evidence": "Full Paper Submission Deadline | January 11, 2027",
+        "auto": true
       },
       "conference": {
         "date": "2027-08-07",
@@ -953,9 +1986,70 @@
         "note": "교토 본 행사 기준 · 위성 행사 별도",
         "source": "https://2027.ijcai.org/",
         "checked": "2026-12-03"
+      },
+      "notification": {
+        "on": "2027-04-21",
+        "original": "2027-04-21 · 시각 미공개",
+        "source": "https://2027.ijcai.org/",
+        "checked": "2026-12-11",
+        "evidence": "Paper Notification | April 21, 2027",
+        "auto": true
+      },
+      "rebuttal_start": {
+        "on": "2027-03-30",
+        "original": "2027-03-30 · 시각 미공개",
+        "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+        "checked": "2026-12-11",
+        "evidence": "Author response period | March 30 – April 2, 2027",
+        "auto": true
+      },
+      "rebuttal_end": {
+        "on": "2027-04-02",
+        "original": "2027-04-02 · 시각 미공개",
+        "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+        "checked": "2026-12-11",
+        "evidence": "Author response period | March 30 – April 2, 2027",
+        "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "dated",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "dated",
+      "rebuttal_end": "dated",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "dated",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "sfn27",
@@ -971,7 +2065,8 @@
         "at": "2027-05-25T17:00:00-04:00",
         "original": "2027-05-25 17:00 EDT",
         "note": "Society for Neuroscience 정규 초록",
-        "stage": "abstract"
+        "stage": "abstract",
+        "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines"
       },
       {
         "type": "conference",
@@ -987,9 +2082,10 @@
       "abstract": {
         "at": "2027-05-25T17:00:00-04:00",
         "original": "2027-05-25 17:00 EDT",
-        "note": "Society for Neuroscience 정규 초록",
         "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines",
-        "checked": "2026-12-03"
+        "checked": "2026-12-11",
+        "evidence": "May 25 | Deadline for abstract submission, 5 p.m. EDT",
+        "auto": true
       },
       "conference": {
         "date": "2027-10-23",
@@ -998,9 +2094,62 @@
         "note": "",
         "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines",
         "checked": "2026-12-03"
+      },
+      "paper_update": {
+        "at": "2027-05-27T14:00:00-04:00",
+        "original": "2027-05-27 14:00 EDT",
+        "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines",
+        "checked": "2026-12-11",
+        "evidence": "May 27 | Edits to submitted abstracts must be entered by 2 p.m. EDT",
+        "auto": true
+      },
+      "late_abstract": {
+        "on": "2027-08-12",
+        "original": "2027-08-12 · 시각 미공개",
+        "source": "https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines",
+        "checked": "2026-12-11",
+        "evidence": "SfN 2027 | late_abstract | August 12",
+        "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "dated",
+      "short_abstract": "unverified",
+      "late_abstract": "dated",
+      "paper": "unverified",
+      "paper_update": "dated",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "cosyne27",
@@ -1028,9 +2177,54 @@
         "note": "Computational and Systems Neuroscience · 초록 접수 종료",
         "source": "https://www.cosyne.org/cosyne-home",
         "checked": "2026-12-03"
+      },
+      "registration": {
+        "at": "2027-01-31T23:59:00-12:00",
+        "original": "2027-01-31 23:59 UTC-12:00",
+        "source": "https://www.cosyne.org/cosyne-home",
+        "checked": "2026-12-11",
+        "evidence": "COSYNE 2027 | registration |  31 January 2027, 11:59 PM, AoE",
+        "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "unverified",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "dated",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "ohbm27",
@@ -1076,7 +2270,46 @@
         "checked": "2026-12-03"
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "dated",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "unverified",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification_early": "unverified",
+      "notification": "unverified",
+      "camera_early": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "cns27",
@@ -1114,7 +2347,44 @@
         "checked": "2026-12-03"
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "unverified",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "ccn27",
@@ -1130,7 +2400,8 @@
         "at": "2027-02-01T23:59:00-12:00",
         "original": "2027-02-01 23:59 AoE",
         "note": "",
-        "stage": "abstract"
+        "stage": "abstract",
+        "source": "https://www.ccneuro.org/dates-and-deadlines/"
       },
       {
         "type": "submission",
@@ -1138,7 +2409,8 @@
         "at": "2027-02-04T23:59:00-12:00",
         "original": "2027-02-04 23:59 AoE",
         "note": "초록 선등록 필요",
-        "stage": "paper"
+        "stage": "paper",
+        "source": "https://www.ccneuro.org/dates-and-deadlines/"
       },
       {
         "type": "submission",
@@ -1146,7 +2418,8 @@
         "at": "2027-04-01T23:59:00-12:00",
         "original": "2027-04-01 23:59 AoE",
         "note": "8쪽 proceedings 논문과 별도 트랙",
-        "stage": "abstract"
+        "stage": "short_abstract",
+        "source": "https://www.ccneuro.org/dates-and-deadlines/"
       },
       {
         "type": "conference",
@@ -1160,18 +2433,20 @@
     ],
     "milestones": {
       "abstract": {
-        "at": "2027-02-01T23:59:00-12:00",
         "original": "2027-02-01 23:59 AoE",
-        "note": "",
-        "source": "https://www.ccneuro.org/",
-        "checked": "2026-12-03"
+        "at": "2027-02-01T23:59:00-12:00",
+        "source": "https://www.ccneuro.org/dates-and-deadlines/",
+        "checked": "2026-12-11",
+        "evidence": "CCN 2027 | abstract | February 1, 2027",
+        "auto": true
       },
       "paper": {
-        "at": "2027-02-04T23:59:00-12:00",
         "original": "2027-02-04 23:59 AoE",
-        "note": "초록 선등록 필요",
-        "source": "https://www.ccneuro.org/",
-        "checked": "2026-12-03"
+        "at": "2027-02-04T23:59:00-12:00",
+        "source": "https://www.ccneuro.org/dates-and-deadlines/",
+        "checked": "2026-12-11",
+        "evidence": "CCN 2027 | paper | February 4, 2027",
+        "auto": true
       },
       "conference": {
         "date": "2027-07-26",
@@ -1180,9 +2455,62 @@
         "note": "Cognitive Computational Neuroscience",
         "source": "https://www.ccneuro.org/",
         "checked": "2026-12-03"
+      },
+      "short_abstract": {
+        "original": "2027-04-01 23:59 AoE",
+        "at": "2027-04-01T23:59:00-12:00",
+        "source": "https://www.ccneuro.org/dates-and-deadlines/",
+        "checked": "2026-12-11",
+        "evidence": "CCN 2027 | short_abstract | April 1, 2027",
+        "auto": true
+      },
+      "notification": {
+        "on": "2027-05-03",
+        "original": "2027-05-03 · 시각 미공개",
+        "source": "https://www.ccneuro.org/dates-and-deadlines/",
+        "checked": "2026-12-11",
+        "evidence": "CCN 2027 | notification | May 3, 2027",
+        "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "dated",
+      "short_abstract": "dated",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "dated",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "icml26",
@@ -1223,17 +2551,21 @@
         "at": "2026-01-23T23:59:00-12:00",
         "original": "2026-01-23 23:59 AoE",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Abstract Submission Deadline | Jan 23 '26 (Anywhere on Earth)",
-        "auto": true
+        "auto": true,
+        "needs_review": true,
+        "review_reason": "ambiguous-or-unpublished"
       },
       "paper": {
         "at": "2026-01-28T23:59:00-12:00",
         "original": "2026-01-28 23:59 AoE",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Full Paper Submission Deadline | Jan 28 '26 (Anywhere on Earth)",
-        "auto": true
+        "auto": true,
+        "needs_review": true,
+        "review_reason": "ambiguous-or-unpublished"
       },
       "conference": {
         "date": "2026-07-06",
@@ -1246,7 +2578,7 @@
         "on": "2026-03-24",
         "original": "2026-03-24 23:59 AoE · 시각 미공개",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Reviews Released to Authors | Mar 24 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -1254,7 +2586,7 @@
         "on": "2026-04-07",
         "original": "2026-04-07 23:59 AoE · 시각 미공개",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Author Reviewer Discussion Ends | Apr 07 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -1262,7 +2594,7 @@
         "at": "2026-03-30T23:59:00-12:00",
         "original": "2026-03-30 23:59 AoE",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Author Response Deadline | Mar 30 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -1270,7 +2602,7 @@
         "on": "2026-04-12",
         "original": "2026-04-12 23:59 AoE · 시각 미공개",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "AC-Reviewer Discussion Ends | Apr 12 '26 (Anywhere on Earth)",
         "auto": true
       },
@@ -1278,12 +2610,49 @@
         "on": "2026-04-30",
         "original": "2026-04-30 23:59 AoE · 시각 미공개",
         "source": "https://icml.cc/Conferences/2026/Dates",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Author Notification | Apr 30 '26 (Anywhere on Earth)",
         "auto": true
       }
     },
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "needs-review",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "needs-review",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "dated",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "dated",
+      "discussion_start": "unverified",
+      "discussion_end": "dated",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "dated",
+      "commitment": "unverified",
+      "notification": "dated",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "interspeech27",
@@ -1317,7 +2686,7 @@
         "on": "2027-02-09",
         "original": "2027-02-09 · 시각 미공개",
         "source": "https://interspeech2027.org/calls/call_for_papers/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "09 Feb 2027 | paper",
         "auto": true
       },
@@ -1325,7 +2694,7 @@
         "on": "2027-04-13",
         "original": "2027-04-13 · 시각 미공개",
         "source": "https://interspeech2027.org/calls/call_for_papers/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "13–20 Apr 2027 Rebuttal period",
         "auto": true
       },
@@ -1333,7 +2702,7 @@
         "on": "2027-04-20",
         "original": "2027-04-20 · 시각 미공개",
         "source": "https://interspeech2027.org/calls/call_for_papers/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "13–20 Apr 2027 Rebuttal period",
         "auto": true
       },
@@ -1341,7 +2710,7 @@
         "on": "2027-06-02",
         "original": "2027-06-02 · 시각 미공개",
         "source": "https://interspeech2027.org/calls/call_for_papers/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "02 Jun 2027 | notification",
         "auto": true
       },
@@ -1349,7 +2718,7 @@
         "on": "2027-06-09",
         "original": "2027-06-09 · 시각 미공개",
         "source": "https://interspeech2027.org/calls/call_for_papers/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "09 Jun 2027 | camera",
         "auto": true
       },
@@ -1364,7 +2733,7 @@
         "on": "2027-02-16",
         "original": "2027-02-16 · 시각 미공개",
         "source": "https://interspeech2027.org/calls/call_for_papers/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "16 Feb 2027 | paper_update",
         "auto": true
       }
@@ -1377,7 +2746,44 @@
       "음성 인식",
       "음성 합성"
     ],
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "dated",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "dated",
+      "rebuttal_end": "dated",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "dated",
+      "camera": "dated",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "icassp27",
@@ -1411,7 +2817,7 @@
         "on": "2026-09-23",
         "original": "2026-09-23 · 시각 미공개",
         "source": "https://2027.ieeeicassp.org/important-dates/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "23 Sep 2026 | paper",
         "auto": true
       },
@@ -1419,7 +2825,7 @@
         "on": "2027-01-13",
         "original": "2027-01-13 · 시각 미공개",
         "source": "https://2027.ieeeicassp.org/important-dates/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "13 Jan 2027 | notification",
         "auto": true
       },
@@ -1427,7 +2833,7 @@
         "on": "2027-01-27",
         "original": "2027-01-27 · 시각 미공개",
         "source": "https://2027.ieeeicassp.org/important-dates/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "27 Jan 2027 | camera",
         "auto": true
       },
@@ -1435,7 +2841,7 @@
         "on": "2027-02-10",
         "original": "2027-02-10 · 시각 미공개",
         "source": "https://2027.ieeeicassp.org/important-dates/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "10 Feb 2027 | registration",
         "auto": true
       },
@@ -1455,7 +2861,44 @@
       "오디오",
       "음성"
     ],
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "dated",
+      "camera": "dated",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "dated",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "icra27",
@@ -1487,7 +2930,7 @@
         "on": "2027-01-31",
         "original": "2027-01-31 · 시각 미공개",
         "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "31 January 2027 | notification",
         "auto": true
       },
@@ -1495,7 +2938,7 @@
         "at": "2027-03-06T23:59:00-08:00",
         "original": "2027-03-06 23:59 America/Los_Angeles",
         "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "6 March 2027 | camera",
         "auto": true
       },
@@ -1503,7 +2946,7 @@
         "at": "2026-09-15T23:59:00-07:00",
         "original": "2026-09-15 23:59 America/Los_Angeles",
         "source": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "15 September 2026 | paper",
         "auto": true
       },
@@ -1523,7 +2966,44 @@
       "로보틱스",
       "자동화"
     ],
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "dated",
+      "camera": "dated",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "iros27",
@@ -1564,6 +3044,43 @@
         "source": "https://2027.ieee-iros.org/",
         "checked": "2026-12-03"
       }
+    },
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "unverified",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
     }
   },
   {
@@ -1597,7 +3114,44 @@
       "강화 학습"
     ],
     "kind": "conference",
-    "milestones": {}
+    "milestones": {},
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "unverified",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "unverified",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "miccai27",
@@ -1611,21 +3165,17 @@
         "type": "submission",
         "label": "초록 마감",
         "stage": "abstract",
-        "date": "2027-02-11",
-        "end": "2027-02-11",
-        "dateOnly": true,
-        "original": "2027-02-11 · 시각 미공개",
-        "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/"
+        "original": "2027-02-11 23:59 PST",
+        "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+        "at": "2027-02-11T23:59:00-08:00"
       },
       {
         "type": "submission",
         "label": "본논문 마감",
         "stage": "paper",
-        "date": "2027-02-25",
-        "end": "2027-02-25",
-        "dateOnly": true,
-        "original": "2027-02-25 · 시각 미공개",
-        "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/"
+        "original": "2027-02-25 23:59 PST",
+        "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+        "at": "2027-02-25T23:59:00-08:00"
       },
       {
         "type": "conference",
@@ -1646,19 +3196,19 @@
     "kind": "conference",
     "milestones": {
       "abstract": {
-        "on": "2027-02-11",
-        "original": "2027-02-11 · 시각 미공개",
-        "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
-        "checked": "2026-12-09",
-        "evidence": "February 11, 2027 | abstract",
+        "at": "2027-02-11T23:59:00-08:00",
+        "original": "2027-02-11 23:59 PST",
+        "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+        "checked": "2026-12-11",
+        "evidence": "MICCAI 2027 | abstract | Thursday, February 11, 2027, 23:59 Pacific Standard Time (PST) 11",
         "auto": true
       },
       "paper": {
-        "on": "2027-02-25",
-        "original": "2027-02-25 · 시각 미공개",
-        "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
-        "checked": "2026-12-09",
-        "evidence": "February 25, 2027 | paper",
+        "at": "2027-02-25T23:59:00-08:00",
+        "original": "2027-02-25 23:59 PST",
+        "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+        "checked": "2026-12-11",
+        "evidence": "MICCAI 2027 | paper | Thursday, February 25, 2027, 23:59 Pacific Standard Time (PST) 25",
         "auto": true
       },
       "conference": {
@@ -1667,7 +3217,107 @@
         "zone": "Pacific/Auckland",
         "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
         "checked": "2026-12-03"
+      },
+      "supplement": {
+        "at": "2027-02-25T23:59:00-08:00",
+        "original": "2027-02-25 23:59 PST",
+        "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+        "checked": "2026-12-11",
+        "evidence": "MICCAI 2027 | supplement | Thursday, February 25, 2027, 23:59 Pacific Standard Time (PST) 25",
+        "auto": true
+      },
+      "notification_early": {
+        "on": "2027-05-06",
+        "original": "2027-05-06 · 시각 미공개",
+        "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+        "checked": "2026-12-11",
+        "evidence": "MICCAI 2027 | notification_early | EOD on May 6, 2027, Pacific Time 6",
+        "auto": true
+      },
+      "reviews": {
+        "on": "2027-05-06",
+        "original": "2027-05-06 · 시각 미공개",
+        "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+        "checked": "2026-12-11",
+        "evidence": "MICCAI 2027 | reviews | EOD on May 6, 2027, Pacific Time 6",
+        "auto": true
+      },
+      "notification": {
+        "on": "2027-06-11",
+        "original": "2027-06-11 · 시각 미공개",
+        "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+        "checked": "2026-12-11",
+        "evidence": "MICCAI 2027 | notification | EOD on June 11, 2027, Pacific Time 11",
+        "auto": true
+      },
+      "camera_early": {
+        "on": "2027-05-24",
+        "original": "2027-05-24 · 시각 미공개",
+        "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+        "checked": "2026-12-11",
+        "evidence": "MICCAI 2027 | camera_early | Monday, May 24, 2027 24",
+        "auto": true
+      },
+      "camera": {
+        "on": "2027-06-25",
+        "original": "2027-06-25 · 시각 미공개",
+        "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+        "checked": "2026-12-11",
+        "evidence": "MICCAI 2027 | camera | Friday, June 25, 2027 25",
+        "auto": true
+      },
+      "registration": {
+        "on": "2027-06-25",
+        "original": "2027-06-25 · 시각 미공개",
+        "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+        "checked": "2026-12-11",
+        "evidence": "MICCAI 2027 | registration | Friday, June 25, 2027 25",
+        "auto": true
+      },
+      "rebuttal_end": {
+        "needs_review": true,
+        "review_reason": "ambiguous-or-unpublished",
+        "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
       }
+    },
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "dated",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "dated",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "dated",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "needs-review",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification_early": "dated",
+      "notification": "dated",
+      "camera_early": "dated",
+      "camera": "dated",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "dated",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
     }
   },
   {
@@ -1700,7 +3350,7 @@
         "on": "2027-04-16",
         "original": "2027-04-16 · 시각 미공개",
         "source": "https://embc.embs.org/2027/important-dates/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "16 April 2027 | notification",
         "auto": true
       },
@@ -1708,7 +3358,7 @@
         "at": "2027-04-30T23:59:00-12:00",
         "original": "2027-04-30 23:59 AoE",
         "source": "https://embc.embs.org/2027/important-dates/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "30 April 2027 | camera",
         "auto": true
       },
@@ -1716,7 +3366,7 @@
         "at": "2027-01-24T23:59:00-12:00",
         "original": "2027-01-24 23:59 AoE",
         "source": "https://embc.embs.org/2027/important-dates/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "24 January 2027 | paper",
         "auto": true
       },
@@ -1736,7 +3386,44 @@
       "의공학",
       "뇌공학"
     ],
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "dated",
+      "camera": "dated",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "isbi27",
@@ -1777,7 +3464,7 @@
         "on": "2027-01-12",
         "original": "2027-01-12 · 시각 미공개",
         "source": "https://biomedicalimaging.org/2027/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "12 January 2027 | notification",
         "auto": true
       },
@@ -1785,7 +3472,7 @@
         "at": "2027-01-26T23:59:00-05:00",
         "original": "2027-01-26 23:59 America/New_York",
         "source": "https://biomedicalimaging.org/2027/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "26 January 2027 | camera",
         "auto": true
       },
@@ -1793,7 +3480,7 @@
         "at": "2026-11-02T23:59:00-05:00",
         "original": "2026-11-02 23:59 America/New_York",
         "source": "https://biomedicalimaging.org/2027/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "2 November 2026 | paper",
         "auto": true
       },
@@ -1801,7 +3488,7 @@
         "at": "2027-02-01T23:59:00-05:00",
         "original": "2027-02-01 23:59 America/New_York",
         "source": "https://biomedicalimaging.org/2027/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "1 February 2027 | abstract",
         "auto": true
       },
@@ -1819,7 +3506,44 @@
       "의료 영상",
       "생체 영상"
     ],
-    "kind": "conference"
+    "kind": "conference",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "dated",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "dated",
+      "camera": "dated",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
   },
   {
     "id": "ccai26",
@@ -1877,7 +3601,7 @@
         "at": "2026-08-29T23:59:00-12:00",
         "original": "2026-08-29 23:59 AoE",
         "source": "https://www.climatechange.ai/events/neurips2026",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Abstract submission deadline: August 22, 2026, extended to August 29, 2026, 23:59 AoE",
         "auto": true
       },
@@ -1885,7 +3609,7 @@
         "at": "2026-08-29T23:59:00-12:00",
         "original": "2026-08-29 23:59 AoE",
         "source": "https://www.climatechange.ai/events/neurips2026",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Submission deadline for workshop contributions: August 29, 2026, 23:59 AoE",
         "auto": true
       },
@@ -1893,7 +3617,7 @@
         "at": "2026-09-29T23:59:00-12:00",
         "original": "2026-09-29 23:59 AoE",
         "source": "https://www.climatechange.ai/events/neurips2026",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Decisions released: September 29, 2026, 23:59 AoE",
         "auto": true
       },
@@ -1902,7 +3626,7 @@
         "end": "2026-12-11",
         "zone": "Australia/Sydney",
         "source": "https://www.climatechange.ai/events/neurips2026",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Workshop date: December 11, 2026",
         "auto": true
       }
@@ -1966,7 +3690,7 @@
         "at": "2026-09-04T23:59:00-12:00",
         "original": "2026-09-04 23:59 AoE",
         "source": "https://opt-ml.org/index.html",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Deadline for submission of papers: September 4, 2026 (AoE)",
         "auto": true
       },
@@ -1974,7 +3698,7 @@
         "on": "2026-09-29",
         "original": "2026-09-29 · time not announced",
         "source": "https://opt-ml.org/index.html",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Notification of acceptance: September 29, 2026 (AoE)",
         "auto": true
       },
@@ -1982,7 +3706,7 @@
         "on": "2026-11-27",
         "original": "2026-11-27 · 시각 미공개",
         "source": "https://opt-ml.org/index.html",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Camera-ready papers upload to openreview: Nov 27, 2026 ( OPT2026 style file required )",
         "auto": true
       },
@@ -1991,7 +3715,7 @@
         "end": "2026-12-11",
         "zone": "Australia/Sydney",
         "source": "https://opt-ml.org/index.html",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Workshop date: December 11, 2026",
         "auto": true
       }
@@ -2054,7 +3778,7 @@
         "at": "2026-09-02T23:59:00-12:00",
         "original": "2026-09-02 23:59 AoE",
         "source": "https://www.robot-learning.ml/2026/submissions/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Submission Deadline : September 2, 2026 (11:59 PM AoE)",
         "auto": true
       },
@@ -2062,7 +3786,7 @@
         "on": "2026-09-29",
         "original": "2026-09-29 · 시각 미공개",
         "source": "https://www.robot-learning.ml/2026/submissions/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Decisions Announced : September 29, 2026",
         "auto": true
       },
@@ -2070,7 +3794,7 @@
         "at": "2026-11-06T23:59:00-12:00",
         "original": "2026-11-06 23:59 AoE",
         "source": "https://www.robot-learning.ml/2026/submissions/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Camera Ready Deadline : November 6, 2026 (11:59 PM AoE)",
         "auto": true
       },
@@ -2079,7 +3803,7 @@
         "end": "2026-12-12",
         "zone": "Australia/Sydney",
         "source": "https://www.robot-learning.ml/2026/submissions/",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Workshop Day : Saturday, December 12, 2026 @ NeurIPS 2026, Sydney (Grand Ballroom B2 & B3)",
         "auto": true
       }
@@ -2146,7 +3870,7 @@
         "at": "2026-09-05T23:59:00-12:00",
         "original": "2026-09-05 23:59 AoE",
         "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Submission Deadline September 5, 2026 AoE",
         "auto": true
       },
@@ -2154,7 +3878,7 @@
         "on": "2026-09-29",
         "original": "2026-09-29 · 시각 미공개",
         "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Accept/Reject Notification September 29, 2026",
         "auto": true
       },
@@ -2162,7 +3886,7 @@
         "on": "2026-11-06",
         "original": "2026-11-06 · 시각 미공개",
         "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Camera Ready Deadline November 6, 2026 Upcoming",
         "auto": true
       },
@@ -2171,7 +3895,7 @@
         "end": "2026-12-12",
         "zone": "Australia/Sydney",
         "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Workshop December 12, 2026 Upcoming",
         "auto": true
       }
@@ -2227,7 +3951,7 @@
         "at": "2026-08-29T23:59:00-12:00",
         "original": "2026-08-29 23:59 AoE",
         "source": "https://sites.google.com/view/ai4mat/submissions",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Submission Deadline: August 29th , 2026 (AOE)",
         "auto": true
       },
@@ -2235,7 +3959,7 @@
         "on": "2026-09-29",
         "original": "2026-09-29 · 시각 미공개",
         "source": "https://sites.google.com/view/ai4mat/submissions",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "Author Notification Deadline: September 29th, 2026",
         "auto": true
       },
@@ -2244,10 +3968,67 @@
         "end": "2026-12-12",
         "zone": "Australia/Sydney",
         "source": "https://sites.google.com/view/ai4mat/schedule",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "evidence": "workshop is scheduled to be on December 12 , 2026",
         "auto": true
       }
+    }
+  },
+  {
+    "name": "EMBC",
+    "field": "Science",
+    "tags": [
+      "biomedical engineering",
+      "neural engineering",
+      "BCI",
+      "생체 신호",
+      "의공학",
+      "뇌공학"
+    ],
+    "id": "embc28",
+    "year": 2028,
+    "location": "개최지 확인 대기",
+    "source": "https://embc.embs.org/2028/important-dates/",
+    "kind": "conference",
+    "events": [],
+    "milestones": {},
+    "discovered_at": "2026-12-11T08:44:01+00:00",
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "unverified",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "unverified",
+      "proceedings": "unverified"
     }
   }
 ]

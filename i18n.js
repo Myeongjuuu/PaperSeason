@@ -43,3 +43,9 @@ window.PAPER_FIELDS = {
   ML:['머신러닝','Machine learning','#5e78be'],CV:['컴퓨터비전','Computer vision','#7b68a9'],NLP:['자연어처리·LLM','NLP & LLMs','#3b92a1'],Speech:['음성·오디오','Speech & audio','#bb7c42'],Robotics:['로보틱스','Robotics','#5b9b7a'],Science:['AI for Science','AI for Science','#b85c78'],Neuroscience:['신경과학','Neuroscience','#788796'],AI:['AI 전반','General AI','#6f7a91']
 };
 window.PAPER_STAGE_EN = {cfp:'Call for papers',profile:'OpenReview profile registration',abstract:'Abstract submission',paper:'Full paper submission',paper_update:'Paper update deadline',supplement:'Supplementary material',desk:'Desk review / Phase 1',peer:'Peer review',reviews:'Review release',rebuttal_start:'Rebuttal begins',rebuttal_end:'Rebuttal deadline',discussion_start:'Author–reviewer discussion begins',discussion_end:'Author–reviewer discussion ends',meta_start:'Meta-review begins',meta:'Meta-review release / end',reviewer_discussion_end:'Reviewer–AC discussion ends',commitment:'ARR commitment',notification:'Acceptance notification',camera:'Camera-ready submission',registration:'Author registration',poster:'Poster / video submission',conference:'Conference',proceedings:'Proceedings publication'};
+
+Object.assign(window.PAPER_STAGE_EN, {reviewer_registration:"Review contributor registration",reviewer_profile:"Reviewer registration for all authors",checklist:"Ethics / Responsible NLP checklist",peer_end:"Review submission · reviewers",meta:"Meta-reviews released",meta_end:"Meta-review deadline · ACs",cycle_end:"ARR cycle ends",withdrawal:"Withdrawal deadline",copyright:"Copyright / publication agreement",slides:"Presentation slides",video:"Presentation video"});
+
+Object.assign(window.PAPER_STAGE_EN,{short_abstract:"Short / extended abstract · separate track",late_abstract:"Late-breaking abstract"});
+
+Object.assign(window.PAPER_STAGE_EN,{notification_early:"Early acceptance notification",camera_early:"Camera-ready · early accepted papers"});

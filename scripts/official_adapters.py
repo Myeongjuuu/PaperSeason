@@ -27,6 +27,7 @@ class PublishedText(HTMLParser):
 
 DATE=r'(\d{1,2}\s+[A-Za-z]{3,9}\s+20\d{2})'
 def extract_custom(cid,html,parse):
+    family=re.sub(r'\d+$','',cid)
     p=PublishedText();p.feed(html);text=re.sub(r'\s+',' ',' '.join(p.parts)).strip()
     updates=[]
     def add(stage,pattern,zone=None,end_of_day=False):
@@ -42,7 +43,7 @@ def extract_custom(cid,html,parse):
                 at=datetime.fromisoformat(day+'T23:59:00').replace(tzinfo=ZoneInfo(zone)).isoformat()
                 value={'at':at,'original':day+' 23:59 '+zone}
         updates.append((stage,value,raw+' | '+stage))
-    if cid=='interspeech27':
+    if family=='interspeech':
         add('paper',DATE+r'\s+Paper submission deadline')
         add('paper_update',DATE+r'\s+Paper update deadline')
         add('notification',DATE+r'\s+Paper acceptance notification')
@@ -52,16 +53,16 @@ def extract_custom(cid,html,parse):
             for stage,n in [('rebuttal_start',1),('rebuttal_end',2)]:
                 raw=f'{period[n]} {period[3]} {period[4]}';v=parse(raw)
                 if v:updates.append((stage,v,period[0]))
-    elif cid=='icassp27':
+    elif family=='icassp':
         for stage,label in [('paper','Full Paper Submission Deadline'),('notification','Paper Acceptance Notification'),('camera','Final Paper Submission'),('registration','Author Registration Deadline')]:
             add(stage,DATE+r'\s+(?:(?!\b\d{1,2}\s+[A-Za-z]+\s+20\d{2}).){0,120}?'+label)
-    elif cid=='embc27':
+    elif family=='embc':
         start=text.find('Full Contributed Papers');end=text.find('1 Page Research Poster Papers',start)
         text=text[start:end] if start>=0 and end>start else ''
         add('paper',DATE+r'\s+Submission Deadline','AoE',True)
         add('notification',DATE+r'\s+Accept/Reject Notification')
         add('camera',DATE+r'\s+Final Submission Deadline','AoE',True)
-    elif cid=='isbi27':
+    elif family=='isbi':
         start=text.find('Four Page Papers');end=text.find('One Page Abstracts',start)
         main=text[start:end] if start>=0 and end>start else ''
         rest=text[end:text.find('Challenges',end)] if end>=0 else ''
@@ -71,11 +72,11 @@ def extract_custom(cid,html,parse):
         add('camera',r'Final Submission\s+(?:Monday|Tuesday|Wednesday|Thursday|Friday)?\s*'+DATE,'America/New_York',True)
         text=rest
         add('abstract',r'(?<!Final )Submission\s+(?:Monday|Tuesday|Wednesday|Thursday|Friday)?\s*'+DATE,'America/New_York',True)
-    elif cid=='icra27':
+    elif family=='icra':
         add('paper',r'Paper Submission Deadline\s+'+DATE,'America/Los_Angeles',True)
         add('notification',r'Notification of paper acceptance/rejection\s+'+DATE)
         add('camera',r'Submission of final papers\s+'+DATE,'America/Los_Angeles',True)
-    elif cid=='miccai27':
-        add('paper',r'MICCAI 2027 Paper Submissions Due\s*[-–:]?\s*'+r'([A-Za-z]{3,9}\s+\d{1,2},?\s+2027)')
-        add('abstract',r'MICCAI 2027 Abstract Deadline\s*[-–:]?\s*'+r'([A-Za-z]{3,9}\s+\d{1,2},?\s+2027)')
+    elif family=='miccai':
+        add('paper',r'MICCAI 20\d{2} Paper Submissions Due\s*[-–:]?\s*'+r'([A-Za-z]{3,9}\s+\d{1,2},?\s+20\d{2})')
+        add('abstract',r'MICCAI 20\d{2} Abstract Deadline\s*[-–:]?\s*'+r'([A-Za-z]{3,9}\s+\d{1,2},?\s+20\d{2})')
     return updates

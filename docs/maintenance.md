@@ -17,7 +17,7 @@
 - 유형 / 분야 / 검색 / 관심 학회 / 지난 일정 / 상태 필터와 목록 정렬.
 - 정확한 날짜와 시간, KST / UTC / 공식 시간 전환. 시각 미공개 일정은 날짜로만 표시.
 - `.ics` 캘린더 저장. 날짜만 공개된 일정은 종일 일정으로 저장.
-- CFP부터 논문집 출판까지 23개 관리 단계. 기본 화면은 해당 학회에서 확인된 단계만 표시하며 미확인 단계는 선택해 볼 수 있습니다.
+- CFP부터 논문집 출판까지 23개 관리 단계. 기본 화면은 날짜 확인 단계와 미확인 단계를 함께 표시하며, 확인된 단계만 보도록 전환할 수 있습니다.
 - 확인된 추가 자료, 리뷰, 토론, 채택 발표, 최종본 등도 달력에 표시.
 - 공식 출처 링크, 수집 결과 및 마지막 실행 상태 공개.
 
@@ -64,25 +64,31 @@ http://127.0.0.1:8765 에서 확인합니다. `index.html` 직접 열기도 가�
 
 ## 자동화 범위
 
-### 날짜 자동 추출 지원: 17개 연도별 일정
+등록된 모든 본 학회는 메인 일정과 연결된 공식 CFP·저자 안내 페이지를 함께 확인합니다. 공식적으로 날짜가 확인된 단계만 저장하며, 날짜 미확인 단계를 기본 화면에서 함께 표시합니다. 심사·메타리뷰 작성 마감(리뷰어·AC)과 저자가 확인할 리뷰·메타리뷰 공개일을 구분합니다. 저자·기여자 등록, 체크리스트, 답변, 커밋, 결과, 최종본, 출판 동의, 저자 등록, 포스터·슬라이드·영상까지 단계별 수집 규칙을 적용합니다.
 
-- ICML 2026 / ICML 2027
-- ICLR 2027
-- NeurIPS 2026
-- CVPR 2027
-- AISTATS 2027
-- INTERSPEECH / ICASSP / ICRA / MICCAI / EMBC / ISBI 2027
-- NeurIPS 2026 워크숍: Brain & Body FM / Robot Learning / OPT / AI4Mat / Climate Change AI
+### 공식 날짜 수집과 범위
 
-공식 Dates 페이지의 메인 논문 표 또는 해당 공식 출처 전용 규칙으로 읽습니다. 지원 라벨이 있고 날짜가 하나로 해석되는 경우 갱신합니다. 현재 어댑터는 메인 표에 존재하는 단계만 수집하므로, 다른 저자 안내 페이지에 있는 날짜까지 자동 수집하지는 않습니다.
+- 기존 ICML / ICLR / NeurIPS / CVPR / AISTATS 메인 표와 음성·로보틱스·의료영상 전용 수집기를 유지합니다. ICCV / ECCV 및 새 연도의 같은 형식에도 메인 표 규칙을 적용합니다.
+- 나머지 본 학회도 표·목록의 명시된 단계와 날짜를 추출하고, 같은 공식 호스트의 CFP·저자 안내·투고 안내를 회차별로 최대 8페이지 확인합니다. 산업·데모·워크숍·특별 트랙의 일정을 본 학회에 섞지 않습니다.
+- AAAI 메인 저자 일정, COSYNE 발표자 등록, SfN 정규/late-breaking 초록, CCN의 8쪽 논문과 2쪽 초록 트랙을 별도로 다룹니다.
+- 모든 학회의 모든 공지를 이해하는 수집기는 아닙니다. 미지원 레이아웃, 날짜 미발표, 접속 실패, 연도 불일치, 출처 충돌을 숨기지 않고 출처 상태와 미확인 단계에 표시합니다. `synced`는 확인한 페이지의 지원 항목을 수집했다는 뜻이며 모든 단계가 완전하다는 뜻이 아닙니다.
+- PDF, 로그인 뒤 공지, 외부 호스트 안내는 자동 해석하지 않습니다. 출처가 이동하면 공식 링크 또는 수집 규칙을 갱신해야 합니다.
 
-### 공식 페이지 변경 감시: 나머지 18개 기록
+### ARR 회차 연결
 
-해당 URL의 공개 내용을 비교해 변경 여부를 기록합니다. 날짜를 자동으로 추출하거나 새 학회 에디션을 자동 생성하지 않습니다. 변경이 있으면 수집 상태에 ‘페이지 변경 · 확인 필요’로 표시됩니다. 이 학회까지 날짜 반영을 자동화하려면 출처별 추출 규칙을 추가해야 합니다.
+`https://aclrollingreview.org/dates`의 학회별 최종 ARR 제출일로 정확한 심사 회차를 연결합니다. 학회 개최 연도로 ARR 회차를 추정하지 않습니다. 기여자 등록, 리뷰 작성 마감, 답변 기간, 메타리뷰 공개, 회차 종료, 학회 커밋을 각각 저장합니다. 리뷰 작성 마감을 리뷰 공개일로 바꾸지 않습니다. 체크리스트 48시간·공저자 프로필 1주 규칙은 공식 문구가 있을 때에만 날짜로 계산하고 근거를 보존합니다.
 
-### 발표와 마감 변경
+공식 출처끼리 날짜가 다르면 양쪽 날짜·출처와 `needs_review`를 저장합니다. ARR 심사 회차의 일정은 ARR 공식 회차표의 값을 표시하면서 학회 CFP와의 차이도 함께 보여줍니다. 다른 종류의 날짜 충돌은 기존 확인값을 유지하며 재확인 대상으로 표시합니다. 한 페이지의 날짜만 확인되었다고 다른 페이지 오류를 정상으로 덮지 않습니다.
 
-새 공식 날짜를 추출하면 바로 갱신합니다. 연장·앞당김은 `data/changes.json`에 이전/새 날짜와 출처, 감지 시각을 기록하고 UI에서 표시합니다. 취소선으로 폐기한 날짜는 제외합니다. 같은 시각의 시간대 표현 변경은 연장으로 처리하지 않습니다. 새로운 학회 연도나 출처 URL 전환은 자동 발견하지 않습니다. 공식 발표가 다른 페이지로 이동하면 어댑터 수정이 필요합니다.
+### 연도 전환
+
+`lifecycle.discover`가 등록된 학회의 올해·다음 해·최신 회차 다음 해(현재 기준 최대 2년 뒤)를 확인합니다. 공식 페이지에 연결된 새 회차 링크, 등록 출처의 연도별 URL 패턴, 연도 없는 공식 홈페이지를 조사합니다. 응답이 성공했다는 이유만으로 추가하지 않고 페이지 제목/주요 제목 또는 환영 배너에서 학회명과 새 연도를 확인해야 합니다. 다른 연도로 리다이렉트되거나 확인되지 않은 회차는 추가하지 않습니다.
+
+새 회차는 별도 ID로 추가하며 이전 회차의 날짜·개최지·개인 관심 설정을 복사하지 않습니다. 발견 기록과 미확인 이유는 `data/discovery-status.json`에 남기고 UI에 마지막 확인 상태를 표시합니다. 기존 회차를 보존합니다. 새로운 도메인이 기존 공식 페이지에 연결되지 않았다면 수동 출처 등록이 필요합니다. 워크숍은 기존 등록된 개별 CFP 수집 및 공식 디렉터리 갱신 범위를 유지합니다.
+
+### 날짜 변경
+
+확인된 신규 날짜와 연장·앞당김은 `data/changes.json`에 출처·근거·감지 시각과 함께 기록합니다. 시각 없는 같은 날짜를 재수집해 이미 검증된 시각을 지우지 않습니다. 수집 실패나 단계 소실 시 기존 값을 유지하고 재확인 표시를 남깁니다.
 
 ### 저널 통합
 
@@ -154,7 +160,7 @@ python scripts/sync_dates.py --only iclr27,icml27
 
 ECCV는 2026년 기록이며 ‘지난 일정 포함’으로 볼 수 있습니다. CNS*는 계산신경과학 학회로 Cognitive Neuroscience Society와 별개입니다. ACL 2027 제출일은 추가 공식 확인 대기 상태를 유지합니다. CCN의 8쪽 논문과 2쪽 초록 트랙을 구분합니다. 산업 트랙 / 워크숍 / 참가 지원 등 특수 단계는 현재 일부만 수록되거나 미확인입니다.
 
-관심 학회는 현재 브라우저의 localStorage에 저장됩니다. 계정 동기화 / 알림 발송 / 새 에디션 자동 발견 기능은 포함하지 않습니다.
+관심 학회는 현재 브라우저의 localStorage에 저장됩니다. 계정 동기화와 알림 발송은 포함하지 않습니다. 새 회차 발견에는 위 검증 규칙을 적용합니다.
 
 
 ## Official workshop directories
@@ -167,3 +173,9 @@ The optional personal paper tracker is collapsed by default. Saving a venue imme
 ## Conference / workshop page separation
 
 `index.html` uses `data-page="conferences"`; `workshops.html` uses `data-page="workshops"`. App event generation, topic counts, calendar, timeline, process selector and saved-venue plans are built from the current page's scoped venue list. They never combine workshops into the default conference board. The workshop catalog loads only on `workshops.html`. Personal paper forms were removed from the interface; existing browser-stored paper records are not deleted or read into the UI. The main page retains the original board and shared design.
+
+## GitHub 작업 계정
+
+현재 변경과 이후 데이터 갱신 커밋의 작성자 이름은 `Myeongjuuu`, 이메일은 `155465796+Myeongjuuu@users.noreply.github.com`을 사용합니다. 스케줄 실행과 push 인증은 저장소의 `GITHUB_TOKEN`을 사용하므로 Actions 실행 주체는 GitHub Actions일 수 있습니다. 사용자 개인 토큰을 저장소에 넣지 않습니다.
+
+검증: `python -m unittest discover -s scripts -p 'test_*.py'`, `node --check app.js`, `node --check personal.js`, `node --test scripts/test_personal.cjs`. 새 회차·트랙 분리·ARR 연결·출처 충돌·부분 실패·이전 날짜 보존의 회귀 테스트를 포함합니다.
