@@ -8,6 +8,7 @@ from datetime import date, datetime, timedelta
 from html.parser import HTMLParser
 import re
 from urllib.parse import urljoin, urlsplit, urlunsplit
+from published_time import has_clock
 
 ARR_URL = 'https://aclrollingreview.org/dates'
 NLP = {'ACL', 'NAACL', 'EACL', 'EMNLP'}
@@ -208,7 +209,7 @@ def extract(html, venue, url, parse):
         if not value: issues.append({'stage': stage or clean, 'reason': 'ambiguous-or-unpublished', 'source': url, 'evidence': evidence}); continue
         if abs(int((value.get('at') or value['on'])[:4]) - venue['year']) > 1: continue
         # Announcement dates remain dates unless a clock was actually published.
-        if stage not in ACTION_STAGES and 'at' in value and not re.search(r'\d[:.]\d\d', raw):
+        if stage not in ACTION_STAGES and 'at' in value and not has_clock(raw):
             value = {'on': value['at'][:10], 'original': value['at'][:10] + ' · 시각 미공개'}
         updates.append((stage, value, url, evidence))
     return updates, issues

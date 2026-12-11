@@ -179,3 +179,7 @@ The optional personal paper tracker is collapsed by default. Saving a venue imme
 현재 변경과 이후 데이터 갱신 커밋의 작성자 이름은 `Myeongjuuu`, 이메일은 `155465796+Myeongjuuu@users.noreply.github.com`을 사용합니다. 스케줄 실행과 push 인증은 저장소의 `GITHUB_TOKEN`을 사용하므로 Actions 실행 주체는 GitHub Actions일 수 있습니다. 사용자 개인 토큰을 저장소에 넣지 않습니다.
 
 검증: `python -m unittest discover -s scripts -p 'test_*.py'`, `node --check app.js`, `node --check personal.js`, `node --test scripts/test_personal.cjs`. 새 회차·트랙 분리·ARR 연결·출처 충돌·부분 실패·이전 날짜 보존의 회귀 테스트를 포함합니다.
+
+## README와 시간 표시
+
+`README.md`는 영어, `README.ko.md`는 한국어이며 각 문서 상단의 링크로 전환합니다. 공식 시간대와 시각을 먼저 보여주고 한국어에서는 KST를 추가합니다. 달력 기준 시간대를 바꿔도 원래 공개 시각을 함께 확인할 수 있습니다. 공개된 시각은 수집 시 보존하며, 시각만 있고 시간대가 없는 값은 `local_time`으로 보존하고 정확한 타임스탬프를 만들지 않습니다. AAAI·IJCAI의 분야는 `AI`(인공지능 전반 / Broad AI)입니다.

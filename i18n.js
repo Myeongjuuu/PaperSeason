@@ -40,7 +40,7 @@ window.PAPER_I18N = {
   skip:['일정으로 건너뛰기','Skip to schedule'],legendSub:['제출·등록','Submission'],legendConf:['개최','Conference'],legendReview:['심사·결과','Review / decision']
 };
 window.PAPER_FIELDS = {
-  ML:['머신러닝','Machine learning','#5e78be'],CV:['컴퓨터비전','Computer vision','#7b68a9'],NLP:['자연어처리·LLM','NLP & LLMs','#3b92a1'],Speech:['음성·오디오','Speech & audio','#bb7c42'],Robotics:['로보틱스','Robotics','#5b9b7a'],Science:['AI for Science','AI for Science','#b85c78'],Neuroscience:['신경과학','Neuroscience','#788796'],AI:['AI 전반','General AI','#6f7a91']
+  ML:['머신러닝','Machine learning','#5e78be'],CV:['컴퓨터비전','Computer vision','#7b68a9'],NLP:['자연어처리·LLM','NLP & LLMs','#3b92a1'],Speech:['음성·오디오','Speech & audio','#bb7c42'],Robotics:['로보틱스','Robotics','#5b9b7a'],Science:['AI for Science','AI for Science','#b85c78'],Neuroscience:['신경과학','Neuroscience','#788796'],AI:['인공지능 전반','Broad AI','#6f7a91']
 };
 window.PAPER_STAGE_EN = {cfp:'Call for papers',profile:'OpenReview profile registration',abstract:'Abstract submission',paper:'Full paper submission',paper_update:'Paper update deadline',supplement:'Supplementary material',desk:'Desk review / Phase 1',peer:'Peer review',reviews:'Review release',rebuttal_start:'Rebuttal begins',rebuttal_end:'Rebuttal deadline',discussion_start:'Author–reviewer discussion begins',discussion_end:'Author–reviewer discussion ends',meta_start:'Meta-review begins',meta:'Meta-review release / end',reviewer_discussion_end:'Reviewer–AC discussion ends',commitment:'ARR commitment',notification:'Acceptance notification',camera:'Camera-ready submission',registration:'Author registration',poster:'Poster / video submission',conference:'Conference',proceedings:'Proceedings publication'};
 
@@ -51,3 +51,5 @@ Object.assign(window.PAPER_STAGE_EN,{short_abstract:"Short / extended abstract �
 Object.assign(window.PAPER_STAGE_EN,{notification_early:"Early acceptance notification",camera_early:"Camera-ready · early accepted papers"});
 
 Object.assign(window.PAPER_STAGE_EN,{coauthor_profile:"Coauthor profile / ORCID grace deadline",poster:"Poster submission"});
+
+Object.assign(window.PAPER_I18N,{calendarNote:["공식 시간으로 표시하며 한국어에서는 KST를 함께 표시합니다. 달력 날짜는 선택한 기준 시간대를 따릅니다.","Published timezones are shown first. Korean also includes KST; calendar dates follow the selected timezone."],timezone:["달력 기준 시간대","Calendar timezone"]});

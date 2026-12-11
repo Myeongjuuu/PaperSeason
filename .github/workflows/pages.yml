@@ -32,10 +32,11 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_*.py'
       - name: Check browser scripts and personal settings
         run: |
+          node --check time-format.js
           node --check app.js
           node --check personal.js
           node --check i18n.js
-          node --test scripts/test_personal.cjs
+          node --test scripts/test_personal.cjs scripts/test_time_format.cjs
       - name: Record verified data and source health
         run: |
           git config user.name "Myeongjuuu"
@@ -49,7 +50,7 @@ jobs:
       - name: Prepare static files
         run: |
           mkdir -p _site/data
-          cp index.html workshops.html styles.css app.js i18n.js conferences.js personal.js catalog.js catalog-ui.js .nojekyll _site/
+          cp index.html workshops.html styles.css time-format.js app.js i18n.js conferences.js personal.js catalog.js catalog-ui.js .nojekyll _site/
           cp data/*.json _site/data/
       - uses: actions/upload-pages-artifact@v4
         with:

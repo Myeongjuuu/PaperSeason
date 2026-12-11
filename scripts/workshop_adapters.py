@@ -1,3 +1,4 @@
+from published_time import has_clock
 """Explicit, edition-scoped workshop sources; never use the parent suggested deadline."""
 import re
 from html.parser import HTMLParser
@@ -45,7 +46,7 @@ def extract_workshop(cid,html,url,parse):
    if len(dates)!=1:continue
    value=parse(dates[0]+(' AoE' if re.search(r'\bAoE\b',raw,re.I) else ''))
    if not value:continue
-   if stage=='notification' and 'at' in value and not re.search(r'23:59|11:59\s*PM',raw,re.I):value={'on':value['at'][:10],'original':value['at'][:10]+' · time not announced'}
+   if stage=='notification' and 'at' in value and not has_clock(raw):value={'on':value['at'][:10],'original':value['at'][:10]+' · time not announced'}
    if stage=='conference':
     day=(value.get('on') or value['at'][:10]);value={'date':day,'end':day,'zone':'Australia/Sydney'}
    candidates.append((stage,value,url,row))

@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11T08:54:55+00:00",
+  "last_run": "2026-12-11T09:01:57+00:00",
   "sources": [
     {
       "id": "neurips26",
@@ -65,7 +65,7 @@
     {
       "id": "icml27",
       "source": "https://icml.cc/Conferences/2027/Dates",
-      "checked_at": "2026-12-11T08:54:55+00:00",
+      "checked_at": "2026-12-11T09:01:57+00:00",
       "mode": "automatic",
       "fingerprint": "87360a784dc3a7d9fffca07d429b24e04f9462bbdc337e7b1482a21a757bda6a",
       "changed": false,
@@ -137,7 +137,7 @@
     {
       "id": "iclr27",
       "source": "https://iclr.cc/Conferences/2027/Dates",
-      "checked_at": "2026-12-11T08:54:55+00:00",
+      "checked_at": "2026-12-11T09:01:57+00:00",
       "mode": "automatic",
       "fingerprint": "0599b53a69de24390b818ca1ceb3bf778ab44be865ef7c75126e6fe9b1348a2e",
       "changed": false,
@@ -772,7 +772,7 @@
     {
       "id": "naacl27",
       "source": "https://2027.naacl.org/",
-      "checked_at": "2026-12-11T08:54:55+00:00",
+      "checked_at": "2026-12-11T09:01:57+00:00",
       "mode": "automatic",
       "fingerprint": "748f3f37feeeef164d71a4c9d7129e4a27ce27219688b4a36f651ee4cacaf5d9",
       "changed": false,
@@ -978,7 +978,7 @@
     {
       "id": "aaai27",
       "source": "https://aaai.org/conference/aaai/aaai-27/",
-      "checked_at": "2026-12-11T08:54:55+00:00",
+      "checked_at": "2026-12-11T09:01:57+00:00",
       "mode": "automatic",
       "fingerprint": "7b3a2512b8f3b493f538181e7a213f61c5c0547eedadda66812e3ca9e6650e9d",
       "changed": false,
@@ -1729,7 +1729,7 @@
     {
       "id": "miccai27",
       "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
-      "checked_at": "2026-12-11T08:54:55+00:00",
+      "checked_at": "2026-12-11T09:01:57+00:00",
       "mode": "automatic",
       "fingerprint": "6a8fa261150ee2175ace4c518bd7ae6a7efd359ad3f03538ce8be3319fb1359a",
       "changed": false,
@@ -1741,7 +1741,8 @@
         },
         {
           "source": "https://conferences.miccai.org/2027/en/",
-          "status": "checked"
+          "status": "error",
+          "message": "HTTP Error 522: <none>"
         },
         {
           "source": "https://conferences.miccai.org/2027/en/default.asp",

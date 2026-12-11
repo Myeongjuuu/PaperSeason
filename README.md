@@ -1,41 +1,57 @@
 # Paper Season
 
-연구자를 위한 학회 탐색과 투고 일정 사이트입니다. 관심 학회를 고르고, 어떤 순서로 무엇을 준비해야 할지 살펴보세요.
+**English** | [한국어](README.ko.md)
 
-## 이렇게 사용하세요
+[Open Paper Season](https://openprojectarchive.github.io/PaperSeason/) · [Explore workshops](https://openprojectarchive.github.io/PaperSeason/workshops.html)
 
-1. **관심 학회 선택** — `관심 학회 플랜`에서 학회와 연도를 선택하거나, 일정 상세에서 별표로 저장합니다.
-2. **준비 순서 확인** — 관심 학회를 고르면 본논문 마감, 채택 결과 발표, 최종본 마감과 전체 준비 순서가 바로 표시됩니다. 논문을 따로 등록할 필요가 없습니다.
-3. **다가오는 일정 보기** — 일정 보드, 달력, 7·30·90일 타임라인에서 여러 학회의 일정을 비교합니다.
-4. **공식 안내 확인** — 각 날짜의 출처에서 제출 요건과 트랙별 안내를 확인하고, 필요하면 캘린더로 저장합니다.
+Discover research conferences, save the editions you care about, and follow the submission process from the call for papers to presentation and publication.
 
-## 주요 기능
+## Getting started
 
-- 분야·학회 유형·관심 학회·일정 상태로 검색과 필터
-- 관심 학회별 주요 마감과 순서대로 이어지는 준비 가이드
-- 월·날짜별 타임라인과 연속 기간으로 표시되는 개최 일정
-- 메인은 학회 일정 전용, [워크숍 페이지](https://openprojectarchive.github.io/PaperSeason/workshops.html)에서 별도 탐색
-- 한국어 / English, 한국 시간 / UTC / 공식 시간
-- 공식 일정의 정기 갱신, 마감 변경과 출처 표시
+1. **Save venues** — choose a conference and year in **Saved venue plans**, or use the star in a venue’s details.
+2. **Follow the preparation order** — see submission, decision and camera-ready dates alongside the full submission journey. No paper upload or registration is needed.
+3. **Compare upcoming dates** — use the schedule board, calendar, and 7-, 30- or 90-day timeline.
+4. **Check the official instructions** — every dated stage links to its source. Export individual events to your calendar when needed.
 
-## 자주 묻는 질문
+## Features
 
-**별표로 저장한 학회는 어디에서 보나요?**
+- Search and filter by research field, venue type, saved venues and event status.
+- Preparation plans and edition-specific submission journeys.
+- Reviews, responses, meta-reviews, ARR commitment, decisions, final papers and presentation material deadlines.
+- Separate conference and workshop pages.
+- Korean and English interfaces.
+- Published dates, times and timezones shown first; the Korean interface also shows KST.
+- Calendar grouping by the original timezone, KST or UTC. Unpublished times and timezones remain explicitly unverified.
+- Regular official-source checks, deadline-change history and collection-health indicators.
 
-`관심 학회 플랜`에서 준비 순서를 확인하거나 일정 보드의 `관심 학회만`을 켜세요.
+## Frequently asked questions
 
-**논문을 등록해야 사용할 수 있나요?**
+**Where can I find saved conferences?**
 
-아니요. 학회만 고르면 준비 순서가 표시됩니다. 논문 업로드나 논문별 기록 폼은 없습니다.
+Open **Saved venue plans**, or enable **Saved only** on the schedule board.
 
-**일정은 자동으로 바뀌나요?**
+**Do I need to register a paper?**
 
-6시간 간격으로 공식 일정과 연결된 CFP·저자 안내, ARR 회차를 확인합니다. 공식 확인된 새 연도는 별도 회차로 추가합니다. 단계별 날짜·출처와 미확인·충돌·수집 오류를 화면에서 확인할 수 있습니다. 날짜가 없는 단계도 기본으로 표시되며, 모든 단계가 자동으로 완성되는 것은 아닙니다.
+No. Saving a venue is enough to see its preparation order. There is no paper upload or paper-record form.
 
-**개인 기록은 어디에 저장되나요?**
+**Are schedules updated automatically?**
 
-관심 설정은 현재 기기·브라우저에 저장됩니다. 학회와 워크숍의 관심 목록은 각 페이지에서 따로 표시합니다.
+A GitHub Actions workflow checks official schedules, linked calls for papers, author instructions and ARR cycles every six hours. New editions are added only after their official identity is verified. Source disagreements, missing stages and collection failures remain visible. The collector cannot automatically complete every stage for every venue.
 
-**워크숍 이름이 매년 달라져도 되나요?**
+**How are times displayed?**
 
-상위 학회와 개최 연도를 함께 확인하세요. 비슷한 이름이어도 서로 다른 회차의 일정으로 안내합니다.
+The published local date, clock time and timezone come first. For example, an AoE deadline stays in AoE; Korean also shows the corresponding KST date and time, including any date rollover. Exact timestamps are shown only when the published clock and timezone can be verified. A published clock without a timezone is shown with “timezone not announced”; a date without a clock stays date-only.
+
+**Where are personal preferences stored?**
+
+Saved venues stay in the current device and browser. Conference and workshop selections are shown separately. Preferences are not synchronized between devices.
+
+**How are research fields assigned?**
+
+AAAI and IJCAI belong to **Broad AI**. NeurIPS, ICML and ICLR belong to machine learning. A venue is not classified as specializing in generative AI merely because it accepts generative AI papers.
+
+**What if a workshop changes its name next year?**
+
+Check its parent conference and edition. Similar names do not make different editions the same event.
+
+[Collector and maintenance guide](docs/maintenance.md)

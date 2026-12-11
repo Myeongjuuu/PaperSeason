@@ -16,6 +16,7 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 from official_adapters import CUSTOM_SOURCES, extract_custom
 from workshop_adapters import WORKSHOPS, extract_workshop
+from published_time import with_clock, has_clock
 from lifecycle import (extract as extract_lifecycle, extract_arr, official_links,
                        discover, reconcile, wrong_edition, NLP, ARR_URL)
 
@@ -91,10 +92,8 @@ def parse_date(text):
     year=int(m[3]); year=year+2000 if year<100 else year
     try: value=date(year,month,int(m[2])).isoformat()
     except ValueError: return None
-    if re.search(r'(?:Anywhere on Earth|\bAoE\b)',text,re.I):
-        return {'at':value+'T23:59:00-12:00','original':value+' 23:59 AoE'}
-    # A bare date is never interpreted as a known time of day.
-    return {'on':value,'original':value+' · 시각 미공개'}
+    return with_clock(value,text)
+
 
 def date_value(record):
     return record.get('at') or record.get('on') or record.get('date')
@@ -104,7 +103,8 @@ def apply_update(c,stage,value,source,evidence,now,changes):
     value=value.copy()
     # A date-only source must not erase an already verified clock for that day.
     range_start=stage.endswith('_start') and 'period' in previous.get('evidence','').lower() and not re.search(r'\d[:.]\d\d',previous.get('evidence',''))
-    if value.get('on') and previous.get('at') and value['on']==previous['at'][:10] and not range_start:
+    same_clock=not value.get('local_time') or value['local_time']==previous.get('at','')[11:16]
+    if value.get('on') and previous.get('at') and value['on']==previous['at'][:10] and not range_start and same_clock:
         value={**value,'at':previous['at'],'original':previous.get('original',previous['at'])};value.pop('on')
     if value.get('date') and stage=='conference':
         for key in ('zone',):
@@ -132,6 +132,8 @@ def apply_update(c,stage,value,source,evidence,now,changes):
             e.update(value);e['source']=source
         elif 'on' in value:
             for k in ('at','on'): e.pop(k,None)
+            e.pop('local_time',None)
+            if value.get('local_time'):e['local_time']=value['local_time']
             e.update(date=value['on'],end=value['on'],dateOnly=True,original=value.get('original',value['on']),source=source)
         elif 'date' in value:
             for k in ('at','on','dateOnly'):e.pop(k,None)
@@ -261,7 +263,7 @@ def main():
                         if stage in records and records[stage].get('auto'): records[stage]['needs_review']=True; missing.append(stage)
                         continue
                     value,label,evidence=parsed[0]
-                    if stage in {'reviews','discussion_start','discussion_end','meta_start','meta','reviewer_discussion_end','notification','desk'} and 'at' in value:
+                    if stage in {'reviews','discussion_start','discussion_end','meta_start','meta','reviewer_discussion_end','notification','desk'} and 'at' in value and not has_clock(evidence):
                         value={'on':value['at'][:10],'original':value['original']+' · 시각 미공개'}
                     if abs(int((value.get('at') or value['on'])[:4])-c['year'])>1: continue
                     apply_update(c,stage,value,url,label+' | '+evidence,now,changes)
