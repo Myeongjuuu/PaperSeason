@@ -92,23 +92,6 @@ html[lang=en] .dashboard-head h1 br{display:inline}
 .saved-workspace .saved-footnote p,.saved-workspace .saved-footnote a{font-size:12px;line-height:1.6;margin:0;color:#5c687b}
 .saved-workspace .saved-footnote a{color:#4f6aa3;text-decoration:underline;text-underline-offset:3px}
 .saved-workspace .saved-plans{display:grid;gap:18px;margin:22px 0 0}
-.saved-workspace .saved-plan{border:1px solid #e1e6ef;border-radius:12px;background:white;padding:24px;box-shadow:none}
-.saved-workspace .saved-plan-heading h3{font-size:23px;color:#283a58;letter-spacing:-.4px;margin-bottom:5px}
-.saved-workspace .saved-plan-heading p{color:#5c687b;font-size:13px}
-.saved-workspace .saved-plan-heading h3 small{font-size:16px;color:#5c687b}
-.saved-workspace .saved-plan-heading>a{font-size:12px;color:#4f6aa3;white-space:nowrap}
-.saved-workspace .plan-key-dates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid #e4e9f1;background:#f8fafe;border-radius:9px;margin-top:20px;overflow:hidden}
-.saved-workspace .plan-key-date{min-width:0;border:0;border-right:1px solid #e4e9f1;border-radius:0;background:transparent;padding:17px 18px}
-.saved-workspace .plan-key-date:last-child{border-right:0}
-.saved-workspace .plan-key-date>span{font-size:12px;color:#5c687b}
-.saved-workspace .plan-key-date>strong{font-size:14px;font-weight:500;line-height:1.65;color:#354a6b;margin-top:6px}
-.saved-workspace .plan-next{background:#f3f6fc;border-left:3px solid #8fa7cd;border-radius:0 7px 7px 0;padding:14px 17px}
-.saved-workspace .plan-next>strong{color:#405c89;font-size:14px}
-.saved-workspace .plan-next>p{font-size:13px;line-height:1.8;color:#52647e;margin-bottom:0}
-.saved-workspace .plan-storage-note{font-size:12px;line-height:1.8;color:#5c687b;margin:13px 0}
-.saved-workspace .plan-sequence{margin-top:18px;border-top:1px solid #e4e9f1;padding-top:16px}
-.saved-workspace .plan-sequence>summary{font-size:13px;color:#4f6aa3;cursor:pointer}
-.saved-workspace .plan-sequence>summary small{font-size:12px;color:#5c687b;margin-left:8px}
 .saved-workspace .venue-picker{width:min(680px,calc(100vw - 40px));max-width:none;max-height:88dvh;margin:auto;padding:0;border:1px solid #dce3ef;border-radius:16px;color:#283a58;background:#fff;box-shadow:0 20px 80px #22345133;overscroll-behavior:contain}
 .saved-workspace .venue-picker::backdrop{background:#23334f66;backdrop-filter:blur(3px)}
 .saved-workspace .picker-shell{display:flex;flex-direction:column;max-height:86dvh}
@@ -149,11 +132,6 @@ body:has(.venue-picker[open]){overflow:hidden}
  .saved-workspace .saved-empty-mark{width:36px;height:36px;font-size:25px}
  .saved-workspace .saved-empty p{font-size:12px}
  .saved-workspace .saved-footnote{align-items:flex-start;gap:12px;flex-direction:column}
- .saved-workspace .saved-plan{padding:19px 16px}
- .saved-workspace .saved-plan-heading h3{font-size:21px}
- .saved-workspace .plan-key-dates{grid-template-columns:1fr}
- .saved-workspace .plan-key-date{border-right:0;border-bottom:1px solid #e4e9f1;padding:13px 15px}
- .saved-workspace .plan-key-date:last-child{border-bottom:0}
  .saved-workspace .venue-picker{width:calc(100vw - 24px);max-height:90dvh;border-radius:13px}
  .saved-workspace .picker-shell{max-height:88dvh}
  .saved-workspace .picker-heading{padding:22px 18px 17px;gap:12px}
