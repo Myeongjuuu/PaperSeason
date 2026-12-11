@@ -8,7 +8,7 @@ Discover research conferences, save the editions you care about, and follow the 
 
 ## Getting started
 
-1. **Save venues** — choose a conference and year in **Saved venue plans**, or use the star in a venue’s details.
+1. **Save venues** — open **Add conference** in **Saved venue plans**, search or filter by field, and select an edition, or use the star in a venue’s details.
 2. **Follow the preparation order** — see submission, decision and camera-ready dates alongside the full submission journey. No paper upload or registration is needed.
 3. **Compare upcoming dates** — use the schedule board, calendar, and 7-, 30- or 90-day timeline.
 4. **Check the official instructions** — every dated stage links to its source. Export individual events to your calendar when needed.
@@ -16,6 +16,8 @@ Discover research conferences, save the editions you care about, and follow the 
 ## Features
 
 - Search and filter by research field, venue type, saved venues and event status.
+- All conference dates are available on the main board, with upcoming dates first and past dates included by default.
+- A compact saved-venue workspace with a searchable edition picker; detailed preparation journeys expand on demand.
 - Preparation plans and edition-specific submission journeys.
 - Reviews, responses, meta-reviews, ARR commitment, decisions, final papers and presentation material deadlines.
 - Separate conference and workshop pages.

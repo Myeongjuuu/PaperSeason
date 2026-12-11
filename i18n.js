@@ -56,3 +56,5 @@ Object.assign(window.PAPER_STAGE_EN,{coauthor_profile:"Coauthor profile / ORCID 
 Object.assign(window.PAPER_I18N,{calendarNote:["공식 시간으로 표시하며 한국어에서는 KST를 함께 표시합니다. 달력 날짜는 선택한 기준 시간대를 따릅니다.","Published timezones are shown first. Korean also includes KST; calendar dates follow the selected timezone."],timezone:["달력 기준 시간대","Calendar timezone"]});
 
 Object.assign(window.PAPER_STAGE_EN,{early_registration:"Early-bird registration deadline",regular_registration:"Regular registration deadline",registration:"Attendee / author registration"});
+
+Object.assign(window.PAPER_I18N,{boardTitle:["학회 전체 일정","All conference dates"],distance:["다가오는 일정부터 표시합니다. 목록을 스크롤하거나 분야로 좁혀보세요.","Upcoming dates come first. Scroll the list or narrow it by field."]});
