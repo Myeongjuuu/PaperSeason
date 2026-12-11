@@ -16,7 +16,8 @@ ACTION_STAGES = {'profile', 'abstract', 'paper', 'paper_update', 'supplement',
                  'rebuttal_start', 'rebuttal_end', 'commitment', 'camera',
                  'registration', 'poster', 'slides', 'video', 'copyright',
                  'checklist', 'reviewer_registration', 'reviewer_profile', 'withdrawal',
-                 'short_abstract', 'late_abstract', 'camera_early', 'coauthor_profile'}
+                 'short_abstract', 'late_abstract', 'camera_early', 'coauthor_profile',
+                 'early_registration', 'regular_registration'}
 
 # Labels are deliberately anchored. Industry, demo, tutorial and workshop rows
 # never match a main-conference deadline by substring.
@@ -40,6 +41,8 @@ LABELS = {
  'notification': r'(?:main |paper )?(?:acceptance |author )?notification(?: of (?:paper )?acceptance(?:/rejection)?)?(?: \(main\)| date| deadline)?|notification of acceptance \(main\)|(?:final |paper )?(?:decisions?|acceptance notification)(?: released| announcement| date)?',
  'camera': r'(?:main |paper )?(?:camera[ -]?ready|final paper|final version)s?(?: papers?)?(?: submission)?(?: deadline| due|s? due)?(?: \(main\))?',
  'registration': r'(?:early |early-bird |presenting )?author registration(?: deadline| due)?',
+ 'early_registration': r'early[ -]?bird registration(?: deadline| due)?',
+ 'regular_registration': r'(?:regular|standard) registration(?: deadline| due)?',
  'poster': r'poster(?: submission| upload)?(?: deadline| due)',
  'slides': r'(?:presentation )?slides?(?: submission| upload)?(?: deadline| due)',
  'video': r'(?:presentation |pre-recorded )?video(?: submission| upload)?(?: deadline| due)',
@@ -92,7 +95,8 @@ class Page(HTMLParser):
             self.skip = max(0, self.skip - 1); return
         if self.skip: return
         if tag in ('td', 'th') and self.cell is not None:
-            self.cells.append(re.sub(r'\s+', ' ', ' '.join(self.cell)).strip()); self.cell = None
+            if self.cells is not None:self.cells.append(re.sub(r'\s+', ' ', ' '.join(self.cell)).strip())
+            self.cell = None
         if tag == 'tr' and self.cells is not None:
             if self.cells: self.rows.append(self.cells)
             self.cells = None
@@ -108,12 +112,14 @@ def page(html):
 
 
 def normalize(label):
+    label=re.sub('camera-ready manuscripts','camera-ready papers',label,flags=re.I)
     label = re.sub(r'\s*\(long\s*&\s*short(?: papers)?\)', '', label, flags=re.I)
     label = re.sub(r'\b(naacl|eacl|acl|emnlp) 20\d{2}\b', r'\1', label, flags=re.I)
     return re.sub(r'\s+', ' ', label.lower().replace('–', '-').replace('—', '-')).strip(' :*.')
 
 
 def single(raw, parse, year=None, aoe=False):
+    raw=re.sub(r'([A-Za-z]+),\s+(20\d{2})',r'\1 \2',raw)
     raw = re.sub(r'(?<=\d)(?:st|nd|rd|th)\b', '', raw)
     raw = re.sub(r'(\d{1,2}),\s*(20\d{2})', r'\1 \2', raw)
     raw = re.sub(r'\*', '', raw)
@@ -150,11 +156,11 @@ def single(raw, parse, year=None, aoe=False):
 
 def period(raw, parse, year=None):
     """Explicit endpoints; only an ARR cycle supplies a missing year."""
-    raw = raw.replace('–', '-').replace('—', '-')
+    raw = raw.replace('–', '-').replace('—', '-').replace('~','-')
     raw = re.sub(r'\s+(?:AoE|Anywhere on Earth)\s*$', '', raw, flags=re.I)
     match = re.fullmatch(r'\s*([A-Za-z]+)\s+(\d{1,2})\s*(?:-|to)\s*(?:([A-Za-z]+)\s+)?(\d{1,2})(?:,?\s+(20\d{2}))?\*?\s*', raw)
     if not match:
-        match2 = re.fullmatch(r'\s*(\d{1,2})\s*(?:-|to)\s*(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})\s*', raw)
+        match2 = re.fullmatch(r'\s*(\d{1,2})\s*(?:-|to)\s*(\d{1,2})\s+([A-Za-z]+),?\s+(20\d{2})\s*', raw)
         if not match2: return None
         a = single(f'{match2[3]} {match2[1]}, {match2[4]}', parse)
         b = single(f'{match2[3]} {match2[2]}, {match2[4]}', parse)
@@ -181,12 +187,13 @@ def extract(html, venue, url, parse):
     # Also read individually labelled list/paragraph dates; table extraction wins.
     for line in p.lines:
         if len(line) > 350: continue
-        m = re.match(r'(.+?)\s*:\s*([A-Za-z]+\s+\d{1,2}.*20\d{2}.*|\d{1,2}\s+[A-Za-z]+\s+20\d{2}.*|20\d{2}-\d\d-\d\d)', line)
+        m = re.fullmatch(r'(.+?)\s*:\s*(.+)', line)
         if m: pairs.append((m[1], m[2]))
         news=re.fullmatch(r'([A-Za-z]+\s+\d{1,2},\s+20\d{2})\s+((?:Main )?Call for papers is out)\.?',line,re.I)
         if news:pairs.append((news[2],news[1]))
     family,problems=extract_family(p,venue,url,parse)
     updates.extend(family);issues.extend(problems)
+    if venue['name']=='BHI':return updates,issues
     for label, raw in pairs:
         clean = normalize(label)
         if re.search(r'\b(industry|demo|tutorial|workshop|special session|challenge)\b', clean) and venue.get('kind') != 'workshop': continue
@@ -220,8 +227,23 @@ def extract_family(p, venue, url, parse):
     result=[];issues=[];name=venue['name'];lines=p.lines
     def add(stage,raw,aoe=False,year=None):
         value=single(raw,parse,year,aoe)
-        if value:result.append((stage,value,url,f'{name} {venue["year"]} | {stage} | {raw}'))
-    if name=='AAAI' and 'Main Conference Timetable for Authors' in lines:
+        if value and abs(int((value.get('at') or value['on'])[:4])-venue['year'])<=1:result.append((stage,value,url,f'{name} {venue["year"]} | {stage} | {raw}'))
+    if name=='BHI' and 'Regular paper' in lines:
+        start=lines.index('Regular paper');end=next((i for i in range(start+1,len(lines)) if lines[i].lower().startswith('1-page abstract')),len(lines))
+        labels={'Round 1 submission deadline:':'paper','Round 1 reviews released:':'reviews','Round 2 author revisions/rebuttal deadline:':'rebuttal_end','Final paper acceptance notification:':'notification'}
+        pst=bool(re.search(r'All deadlines are 11:59pm USA \(PST\)',' '.join(lines),re.I))
+        for line in lines[start+1:end]:
+            for label,stage in labels.items():
+                if line.startswith(label):add(stage,line[len(label):].strip()+(' 23:59 PST' if pst and stage in ACTION_STAGES else ''))
+    elif name=='BCI Meeting':
+        bounds=next((b for h in p.headings if (b:=period(h,parse)) and int(b[0]['on'][:4])==venue['year']),None)
+        if not bounds:
+            return ([],[{'stage':'conference','reason':'edition-not-identified','source':url}]) if url.rstrip('/')==venue.get('source',url).rstrip('/') else ([],[])
+        result.append(('conference',{'date':bounds[0]['on'],'end':bounds[1]['on']},url,' | '.join(x['on'] for x in bounds)))
+        labels={'Call for abstracts (poster/oral presentation) opens':'cfp','Last day for posters/oral submission':'abstract','Notification abstracts (posters/oral presentation) acceptance':'notification','Last day to register at early-bird conference rate':'early_registration','Last day to register at regular conference rate':'regular_registration','Last day to register at final conference rate':'registration'}
+        for row in p.rows:
+            if len(row)==4 and row[3] in labels:add(labels[row[3]],f'{row[0]} {row[1]}, {row[2]}')
+    elif name=='AAAI' and 'Main Conference Timetable for Authors' in lines:
         start=lines.index('Main Conference Timetable for Authors')
         end=next((i for i in range(start+1,len(lines)) if lines[i].startswith('Note: Deadlines are track-specific')),len(lines))
         rules={'Abstracts due':'abstract','Full papers due':'paper','Supplementary material and code due':'supplement',
@@ -351,6 +373,7 @@ def reconcile(updates):
 
 
 def edition_identity(html, name, year, source=None):
+    name={'Winter BCI':'BCI'}.get(name,name)
     p=page(html);headings = ' '.join(p.headings)
     identity=r'\b'+re.escape(name.rstrip('*'))+r'\b'
     if any(re.search(identity,h,re.I) and re.search(r'\b'+str(year)+r'\b',h) for h in p.headings):return True
@@ -363,6 +386,7 @@ def edition_identity(html, name, year, source=None):
 
 
 def wrong_edition(html, name, year):
+    name={'Winter BCI':'BCI'}.get(name,name)
     headings = ' '.join(page(html).headings)
     pattern = r'\b' + re.escape(name.rstrip('*')) + r'\s*[- ]?\s*(20\d{2})\b'
     years = {int(y) for y in re.findall(pattern, headings, re.I)}

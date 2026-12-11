@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11T09:03:51+00:00",
+  "last_run": "2026-12-11T09:11:27+00:00",
   "sources": [
     {
       "id": "neurips26",
@@ -2176,6 +2176,194 @@
           "proceedings"
         ]
       }
+    },
+    {
+      "id": "bhi26",
+      "source": "https://bhi.embs.org/2026/",
+      "checked_at": "2026-12-11T09:10:18+00:00",
+      "mode": "automatic",
+      "fingerprint": "fb3c01576abc594064b23412dd54699d7466caad3cd2b8f01dd3af99ca390abc",
+      "changed": false,
+      "status": "synced",
+      "pages": [
+        {
+          "source": "https://bhi.embs.org/2026/",
+          "status": "checked"
+        },
+        {
+          "source": "https://bhi.embs.org/2026/contributors/papers/",
+          "status": "checked"
+        },
+        {
+          "source": "https://bhi.embs.org/2026/author-instructions/",
+          "status": "checked"
+        }
+      ],
+      "issues": [],
+      "coverage": {
+        "dated": 5,
+        "total": 40,
+        "unverified": [
+          "cfp",
+          "profile",
+          "coauthor_profile",
+          "abstract",
+          "short_abstract",
+          "late_abstract",
+          "paper_update",
+          "supplement",
+          "desk",
+          "reviewer_registration",
+          "reviewer_profile",
+          "checklist",
+          "peer",
+          "peer_end",
+          "rebuttal_start",
+          "discussion_start",
+          "discussion_end",
+          "meta_start",
+          "meta_end",
+          "meta",
+          "cycle_end",
+          "reviewer_discussion_end",
+          "commitment",
+          "notification_early",
+          "camera_early",
+          "camera",
+          "withdrawal",
+          "copyright",
+          "early_registration",
+          "regular_registration",
+          "registration",
+          "poster",
+          "slides",
+          "video",
+          "proceedings"
+        ]
+      },
+      "updated_fields": 4
+    },
+    {
+      "id": "bcimeeting27",
+      "source": "https://bcisociety.org/bci-meeting/",
+      "checked_at": "2026-12-11T09:11:27+00:00",
+      "mode": "automatic",
+      "fingerprint": "6c6b0259de23f1eef307e559ca733470ae78574f79149e66f44ab0b1fb9d3627",
+      "changed": false,
+      "status": "synced",
+      "pages": [
+        {
+          "source": "https://bcisociety.org/bci-meeting/",
+          "status": "checked"
+        },
+        {
+          "source": "https://bcisociety.org/bci-meeting/abstract-submission/",
+          "status": "checked"
+        }
+      ],
+      "issues": [],
+      "coverage": {
+        "dated": 7,
+        "total": 40,
+        "unverified": [
+          "profile",
+          "coauthor_profile",
+          "short_abstract",
+          "late_abstract",
+          "paper",
+          "paper_update",
+          "supplement",
+          "desk",
+          "reviewer_registration",
+          "reviewer_profile",
+          "checklist",
+          "peer",
+          "peer_end",
+          "reviews",
+          "rebuttal_start",
+          "rebuttal_end",
+          "discussion_start",
+          "discussion_end",
+          "meta_start",
+          "meta_end",
+          "meta",
+          "cycle_end",
+          "reviewer_discussion_end",
+          "commitment",
+          "notification_early",
+          "camera_early",
+          "camera",
+          "withdrawal",
+          "copyright",
+          "poster",
+          "slides",
+          "video",
+          "proceedings"
+        ]
+      },
+      "updated_fields": 7
+    },
+    {
+      "id": "winterbci27",
+      "source": "https://brain.korea.ac.kr/bci2027/importantdate.php",
+      "checked_at": "2026-12-11T09:11:27+00:00",
+      "mode": "automatic",
+      "fingerprint": "f8288249de4ebb20c4c82d6ef563631ad4988ef20897da5d712019c058d3b0e5",
+      "changed": false,
+      "status": "synced",
+      "pages": [
+        {
+          "source": "https://brain.korea.ac.kr/bci2027/importantdate.php",
+          "status": "checked"
+        },
+        {
+          "source": "https://brain.korea.ac.kr/bci2027/authorinstructions.php",
+          "status": "checked"
+        }
+      ],
+      "issues": [],
+      "coverage": {
+        "dated": 5,
+        "total": 40,
+        "unverified": [
+          "cfp",
+          "profile",
+          "coauthor_profile",
+          "abstract",
+          "short_abstract",
+          "late_abstract",
+          "paper_update",
+          "supplement",
+          "desk",
+          "reviewer_registration",
+          "reviewer_profile",
+          "checklist",
+          "peer",
+          "peer_end",
+          "reviews",
+          "rebuttal_start",
+          "rebuttal_end",
+          "discussion_start",
+          "discussion_end",
+          "meta_start",
+          "meta_end",
+          "meta",
+          "cycle_end",
+          "reviewer_discussion_end",
+          "commitment",
+          "notification_early",
+          "camera_early",
+          "withdrawal",
+          "copyright",
+          "regular_registration",
+          "registration",
+          "poster",
+          "slides",
+          "video",
+          "proceedings"
+        ]
+      },
+      "updated_fields": 5
     }
   ]
 }

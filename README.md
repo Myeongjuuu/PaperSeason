@@ -48,10 +48,24 @@ Saved venues stay in the current device and browser. Conference and workshop sel
 
 **How are research fields assigned?**
 
-AAAI and IJCAI belong to **Broad AI**. NeurIPS, ICML and ICLR belong to machine learning. A venue is not classified as specializing in generative AI merely because it accepts generative AI papers.
+AAAI and IJCAI belong to **Artificial Intelligence**. NeurIPS, ICML and ICLR belong to machine learning. A venue is not classified as specializing in generative AI merely because it accepts generative AI papers.
 
 **What if a workshop changes its name next year?**
 
 Check its parent conference and edition. Similar names do not make different editions the same event.
 
 [Collector and maintenance guide](docs/maintenance.md)
+
+## Research fields
+
+| Field | Included venues |
+| --- | --- |
+| Artificial Intelligence | AAAI, IJCAI |
+| Biomedical Engineering | EMBC, BHI |
+| Biomedical Imaging | ISBI, MICCAI |
+| Brain-Computer Interface | BCI Meeting, Winter BCI |
+| Neuroscience | SfN, OHBM |
+| Computational Neuroscience | COSYNE, CNS*, CCN |
+| AI for Science | Explicitly scoped workshops and special tracks at established AI conferences |
+
+Biomedical venues are classified by their own disciplines. AI for Science currently appears on the workshop page, rather than as a standalone conference category. We do not add venues merely to populate a category. BHI currently lists its verified 2026 edition; an unverified 2027 edition is not created.

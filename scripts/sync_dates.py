@@ -17,6 +17,7 @@ from urllib.error import HTTPError
 from official_adapters import CUSTOM_SOURCES, extract_custom
 from workshop_adapters import WORKSHOPS, extract_workshop
 from published_time import with_clock, has_clock
+from venue_fields import VENUE_FIELDS
 from lifecycle import (extract as extract_lifecycle, extract_arr, official_links,
                        discover, reconcile, wrong_edition, NLP, ARR_URL)
 
@@ -33,7 +34,7 @@ STAGES = [
     ('cycle_end', 'ARR 심사 회차 종료', '심사'),
     ('reviewer_discussion_end', '리뷰어·AC 토론 마감', '심사'),
     ('commitment', 'ARR 커밋', '결과'), ('notification_early', '조기 채택 결과', '결과'), ('notification', '채택 결과 발표', '결과'),
-    ('camera_early', '조기 채택 논문 최종본', '결과'), ('camera', '최종 논문 제출', '결과'), ('withdrawal', '논문 철회 마감', '결과'), ('copyright', '저작권·출판 동의서', '결과'), ('registration', '저자 등록', '발표'),
+    ('camera_early', '조기 채택 논문 최종본', '결과'), ('camera', '최종 논문 제출', '결과'), ('withdrawal', '논문 철회 마감', '결과'), ('copyright', '저작권·출판 동의서', '결과'), ('early_registration', '조기 등록 마감', '발표'), ('regular_registration', '일반 등록 마감', '발표'), ('registration', '참가·저자 등록', '발표'),
     ('poster', '포스터 제출', '발표'), ('slides', '발표 슬라이드 제출', '발표'), ('video', '발표 영상 제출', '발표'), ('conference', '학회 개최', '발표'),
     ('proceedings', '논문집 출판', '발표')]
 
@@ -165,6 +166,7 @@ def fetch(url,attempts=3,timeout=25):
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument('--offline',action='store_true'); ap.add_argument('--only'); args=ap.parse_args()
     data=json.loads((ROOT/'data/conferences.json').read_text(encoding='utf-8'))
+    for c in data:c['field']=VENUE_FIELDS.get(c['name'],c['field'])
     now=datetime.now(timezone.utc).isoformat(timespec='seconds'); report=[]
     previous_path=ROOT/'data/sync-status.json'
     previous=json.loads(previous_path.read_text(encoding='utf-8')) if previous_path.exists() else {}
@@ -300,7 +302,7 @@ def sync_lifecycle(c,entry,now,changes,records):
     legacy_ok=entry.get('status') in {'synced','needs-review'}
     updates=[(s,{k:v for k,v in r.items() if k in {'at','on','date','end','zone','original'}},r['source'],r.get('evidence','Official schedule')) for s,r in records.items() if legacy_ok and r.get('auto') and r.get('checked')==now[:10] and r.get('source')==entry['source'] and not r.get('needs_review') and date_value(r)]
     legacy_stages={x[0] for x in updates}
-    issues=[]; pages=[]; queue=list(dict.fromkeys([entry['source'],c['source']]))
+    issues=[]; pages=[]; queue=list(dict.fromkeys([entry['source'],c['source'],*c.get('official_pages',[])]))
     seen=set(); collected=set(); generic_count=0
     while queue and len(seen)<8:
         url=queue.pop(0)

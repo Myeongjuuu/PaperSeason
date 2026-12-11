@@ -48,6 +48,20 @@
 
 ## 분야 분류
 
-AAAI와 IJCAI는 **인공지능 전반(Broad AI)**, NeurIPS·ICML·ICLR은 머신러닝으로 분류합니다. 생성형 AI 논문을 받는다는 이유만으로 학회 전체를 생성형 AI 특화 학회로 분류하지 않습니다.
+AAAI와 IJCAI는 **인공지능(Artificial Intelligence)**, NeurIPS·ICML·ICLR은 머신러닝으로 분류합니다. 생성형 AI 논문을 받는다는 이유만으로 학회 전체를 생성형 AI 특화 학회로 분류하지 않습니다.
 
 [수집·유지보수 안내](docs/maintenance.md)
+
+## 연구 분야
+
+| 분야 | 수록 학회 |
+| --- | --- |
+| 인공지능 · Artificial Intelligence | AAAI, IJCAI |
+| 의공학 · Biomedical Engineering | EMBC, BHI |
+| 의생명 영상 · Biomedical Imaging | ISBI, MICCAI |
+| 뇌-컴퓨터 인터페이스 · Brain-Computer Interface | BCI Meeting, Winter BCI |
+| 신경과학 · Neuroscience | SfN, OHBM |
+| 계산신경과학 · Computational Neuroscience | COSYNE, CNS*, CCN |
+| AI for Science | 주요 AI 학회의 주제가 명확한 워크숍·특별 트랙 |
+
+의생명 분야 학회는 각 학회의 본래 분야로 분류합니다. 현재 AI for Science는 워크숍 페이지에만 표시하며 분류를 채우기 위해 학회를 추가하지 않습니다. BHI는 공식 확인된 2026년 회차를 수록하고, 미확인 2027년 회차는 만들지 않습니다.

@@ -160,8 +160,18 @@
     "group": "결과"
   },
   {
+    "id": "early_registration",
+    "label": "조기 등록 마감",
+    "group": "발표"
+  },
+  {
+    "id": "regular_registration",
+    "label": "일반 등록 마감",
+    "group": "발표"
+  },
+  {
     "id": "registration",
-    "label": "저자 등록",
+    "label": "참가·저자 등록",
     "group": "발표"
   },
   {

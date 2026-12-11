@@ -2228,7 +2228,7 @@
     "id": "cosyne27",
     "name": "COSYNE",
     "year": 2027,
-    "field": "Neuroscience",
+    "field": "ComputationalNeuroscience",
     "location": "Montréal, Canada",
     "source": "https://www.cosyne.org/cosyne-home",
     "events": [
@@ -2392,7 +2392,7 @@
     "id": "cns27",
     "name": "CNS*",
     "year": 2027,
-    "field": "Neuroscience",
+    "field": "ComputationalNeuroscience",
     "location": "Gran Canaria, Spain",
     "source": "https://www.cnsorg.org/future-meetings",
     "events": [
@@ -2470,7 +2470,7 @@
     "id": "ccn27",
     "name": "CCN",
     "year": 2027,
-    "field": "Neuroscience",
+    "field": "ComputationalNeuroscience",
     "location": "Edinburgh, UK",
     "source": "https://www.ccneuro.org/",
     "events": [
@@ -3258,7 +3258,7 @@
     "id": "miccai27",
     "name": "MICCAI",
     "year": 2027,
-    "field": "Science",
+    "field": "BiomedicalImaging",
     "location": "Auckland, New Zealand",
     "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
     "events": [
@@ -3426,7 +3426,7 @@
     "id": "embc27",
     "name": "EMBC",
     "year": 2027,
-    "field": "Science",
+    "field": "BiomedicalEngineering",
     "location": "Singapore",
     "source": "https://embc.embs.org/2027/important-dates/",
     "events": [
@@ -3534,7 +3534,7 @@
     "id": "isbi27",
     "name": "ISBI",
     "year": 2027,
-    "field": "Science",
+    "field": "BiomedicalImaging",
     "location": "Lausanne, Switzerland",
     "source": "https://biomedicalimaging.org/2027/",
     "events": [
@@ -3924,7 +3924,7 @@
     "kind": "workshop",
     "parent": "NeurIPS",
     "year": 2026,
-    "field": "Neuroscience",
+    "field": "ComputationalNeuroscience",
     "location": "Sydney, Australia",
     "source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
     "tags": [
@@ -4084,7 +4084,7 @@
   },
   {
     "name": "EMBC",
-    "field": "Science",
+    "field": "BiomedicalEngineering",
     "tags": [
       "biomedical engineering",
       "neural engineering",
@@ -4141,5 +4141,364 @@
       "conference": "unverified",
       "proceedings": "unverified"
     }
+  },
+  {
+    "id": "bhi26",
+    "name": "BHI",
+    "fullName": "IEEE EMBS International Conference on Biomedical and Health Informatics",
+    "year": 2026,
+    "field": "BiomedicalEngineering",
+    "location": "Hong Kong, China",
+    "source": "https://bhi.embs.org/2026/",
+    "kind": "conference",
+    "tags": [
+      "biomedical engineering",
+      "biomedical and health informatics",
+      "healthcare",
+      "의공학",
+      "의료정보학"
+    ],
+    "events": [
+      {
+        "stage": "conference",
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2026-12-12",
+        "end": "2026-12-15",
+        "zone": "Asia/Hong_Kong",
+        "source": "https://bhi.embs.org/2026/",
+        "checked": "2026-12-11"
+      }
+    ],
+    "milestones": {
+      "conference": {
+        "date": "2026-12-12",
+        "end": "2026-12-15",
+        "zone": "Asia/Hong_Kong",
+        "source": "https://bhi.embs.org/2026/",
+        "checked": "2026-12-11"
+      },
+      "paper": {
+        "at": "2026-07-03T23:59:00-08:00",
+        "original": "2026-07-03 23:59 PST",
+        "source": "https://bhi.embs.org/2026/",
+        "checked": "2026-12-11",
+        "evidence": "BHI 2026 | paper | 3 July 2026 23:59 PST",
+        "auto": true
+      },
+      "reviews": {
+        "on": "2026-08-07",
+        "original": "2026-08-07 · 시각 미공개",
+        "source": "https://bhi.embs.org/2026/",
+        "checked": "2026-12-11",
+        "evidence": "BHI 2026 | reviews | 7 August 2026",
+        "auto": true
+      },
+      "rebuttal_end": {
+        "at": "2026-09-11T23:59:00-08:00",
+        "original": "2026-09-11 23:59 PST",
+        "source": "https://bhi.embs.org/2026/",
+        "checked": "2026-12-11",
+        "evidence": "BHI 2026 | rebuttal_end | 11 September 2026 23:59 PST",
+        "auto": true
+      },
+      "notification": {
+        "on": "2026-09-25",
+        "original": "2026-09-25 · 시각 미공개",
+        "source": "https://bhi.embs.org/2026/",
+        "checked": "2026-12-11",
+        "evidence": "BHI 2026 | notification | 25 September 2026",
+        "auto": true
+      }
+    },
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "coauthor_profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "dated",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "dated",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification_early": "unverified",
+      "notification": "dated",
+      "camera_early": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "early_registration": "unverified",
+      "regular_registration": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
+  },
+  {
+    "id": "bcimeeting27",
+    "name": "BCI Meeting",
+    "fullName": "International Brain-Computer Interface Meeting",
+    "year": 2027,
+    "field": "BCI",
+    "location": "Šibenik, Croatia",
+    "source": "https://bcisociety.org/bci-meeting/",
+    "kind": "conference",
+    "tags": [
+      "brain-computer interface",
+      "BCI",
+      "neural interfaces",
+      "뇌-컴퓨터 인터페이스"
+    ],
+    "events": [
+      {
+        "stage": "conference",
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-06-07",
+        "end": "2027-06-10",
+        "zone": "Europe/Zagreb",
+        "source": "https://bcisociety.org/bci-meeting/",
+        "checked": "2026-12-11"
+      }
+    ],
+    "milestones": {
+      "conference": {
+        "date": "2027-06-07",
+        "end": "2027-06-10",
+        "zone": "Europe/Zagreb",
+        "source": "https://bcisociety.org/bci-meeting/",
+        "checked": "2026-12-11",
+        "evidence": "2027-06-07 | 2027-06-10",
+        "auto": true
+      },
+      "cfp": {
+        "on": "2026-11-16",
+        "original": "2026-11-16 · 시각 미공개",
+        "source": "https://bcisociety.org/bci-meeting/",
+        "checked": "2026-12-11",
+        "evidence": "BCI Meeting 2027 | cfp | November 16, 2026",
+        "auto": true
+      },
+      "abstract": {
+        "on": "2027-01-15",
+        "original": "2027-01-15 · 시각 미공개",
+        "source": "https://bcisociety.org/bci-meeting/",
+        "checked": "2026-12-11",
+        "evidence": "BCI Meeting 2027 | abstract | January 15, 2027",
+        "auto": true
+      },
+      "notification": {
+        "on": "2027-03-03",
+        "original": "2027-03-03 · 시각 미공개",
+        "source": "https://bcisociety.org/bci-meeting/",
+        "checked": "2026-12-11",
+        "evidence": "BCI Meeting 2027 | notification | March 3, 2027",
+        "auto": true
+      },
+      "early_registration": {
+        "on": "2027-04-07",
+        "original": "2027-04-07 · 시각 미공개",
+        "source": "https://bcisociety.org/bci-meeting/",
+        "checked": "2026-12-11",
+        "evidence": "BCI Meeting 2027 | early_registration | April 7, 2027",
+        "auto": true
+      },
+      "regular_registration": {
+        "on": "2027-05-07",
+        "original": "2027-05-07 · 시각 미공개",
+        "source": "https://bcisociety.org/bci-meeting/",
+        "checked": "2026-12-11",
+        "evidence": "BCI Meeting 2027 | regular_registration | May 7, 2027",
+        "auto": true
+      },
+      "registration": {
+        "on": "2027-06-07",
+        "original": "2027-06-07 · 시각 미공개",
+        "source": "https://bcisociety.org/bci-meeting/",
+        "checked": "2026-12-11",
+        "evidence": "BCI Meeting 2027 | registration | June 7, 2027",
+        "auto": true
+      }
+    },
+    "coverage": {
+      "cfp": "dated",
+      "profile": "unverified",
+      "coauthor_profile": "unverified",
+      "abstract": "dated",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "unverified",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification_early": "unverified",
+      "notification": "dated",
+      "camera_early": "unverified",
+      "camera": "unverified",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "early_registration": "dated",
+      "regular_registration": "dated",
+      "registration": "dated",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    }
+  },
+  {
+    "id": "winterbci27",
+    "name": "Winter BCI",
+    "fullName": "International Winter Conference on Brain-Computer Interface",
+    "year": 2027,
+    "field": "BCI",
+    "location": "개최지 확인 대기",
+    "source": "https://brain.korea.ac.kr/bci2027/importantdate.php",
+    "kind": "conference",
+    "tags": [
+      "brain-computer interface",
+      "BCI",
+      "Winter BCI",
+      "뇌-컴퓨터 인터페이스"
+    ],
+    "events": [
+      {
+        "stage": "conference",
+        "type": "conference",
+        "label": "학회 개최",
+        "date": "2027-02-22",
+        "end": "2027-02-24",
+        "zone": "Asia/Seoul",
+        "source": "https://brain.korea.ac.kr/bci2027/importantdate.php",
+        "checked": "2026-12-11",
+        "dateOnly": true
+      }
+    ],
+    "milestones": {
+      "conference": {
+        "date": "2027-02-22",
+        "end": "2027-02-24",
+        "dateOnly": true,
+        "zone": "Asia/Seoul",
+        "source": "https://brain.korea.ac.kr/bci2027/importantdate.php",
+        "checked": "2026-12-11",
+        "evidence": "Conference | February 22~24, 2027",
+        "auto": true
+      },
+      "paper": {
+        "on": "2026-11-25",
+        "original": "2026-11-25 · 시각 미공개",
+        "source": "https://brain.korea.ac.kr/bci2027/importantdate.php",
+        "checked": "2026-12-11",
+        "evidence": "Paper submission deadline | November 25, 2026",
+        "auto": true
+      },
+      "notification": {
+        "on": "2026-12-20",
+        "original": "2026-12-20 · 시각 미공개",
+        "source": "https://brain.korea.ac.kr/bci2027/importantdate.php",
+        "checked": "2026-12-11",
+        "evidence": "Acceptance notification | December 20, 2026",
+        "auto": true
+      },
+      "camera": {
+        "on": "2027-01-01",
+        "original": "2027-01-01 · 시각 미공개",
+        "source": "https://brain.korea.ac.kr/bci2027/importantdate.php",
+        "checked": "2026-12-11",
+        "evidence": "Camera-ready manuscripts deadline | January 1, 2027",
+        "auto": true
+      },
+      "early_registration": {
+        "on": "2026-12-31",
+        "original": "2026-12-31 · 시각 미공개",
+        "source": "https://brain.korea.ac.kr/bci2027/importantdate.php",
+        "checked": "2026-12-11",
+        "evidence": "Early-bird registration deadline | December 31, 2026",
+        "auto": true
+      }
+    },
+    "coverage": {
+      "cfp": "unverified",
+      "profile": "unverified",
+      "coauthor_profile": "unverified",
+      "abstract": "unverified",
+      "short_abstract": "unverified",
+      "late_abstract": "unverified",
+      "paper": "dated",
+      "paper_update": "unverified",
+      "supplement": "unverified",
+      "desk": "unverified",
+      "reviewer_registration": "unverified",
+      "reviewer_profile": "unverified",
+      "checklist": "unverified",
+      "peer": "unverified",
+      "peer_end": "unverified",
+      "reviews": "unverified",
+      "rebuttal_start": "unverified",
+      "rebuttal_end": "unverified",
+      "discussion_start": "unverified",
+      "discussion_end": "unverified",
+      "meta_start": "unverified",
+      "meta_end": "unverified",
+      "meta": "unverified",
+      "cycle_end": "unverified",
+      "reviewer_discussion_end": "unverified",
+      "commitment": "unverified",
+      "notification_early": "unverified",
+      "notification": "dated",
+      "camera_early": "unverified",
+      "camera": "dated",
+      "withdrawal": "unverified",
+      "copyright": "unverified",
+      "early_registration": "dated",
+      "regular_registration": "unverified",
+      "registration": "unverified",
+      "poster": "unverified",
+      "slides": "unverified",
+      "video": "unverified",
+      "conference": "dated",
+      "proceedings": "unverified"
+    },
+    "official_pages": [
+      "https://brain.korea.ac.kr/bci2027/authorinstructions.php"
+    ]
   }
 ]
