@@ -49,3 +49,5 @@ Object.assign(window.PAPER_STAGE_EN, {reviewer_registration:"Review contributor 
 Object.assign(window.PAPER_STAGE_EN,{short_abstract:"Short / extended abstract · separate track",late_abstract:"Late-breaking abstract"});
 
 Object.assign(window.PAPER_STAGE_EN,{notification_early:"Early acceptance notification",camera_early:"Camera-ready · early accepted papers"});
+
+Object.assign(window.PAPER_STAGE_EN,{coauthor_profile:"Coauthor profile / ORCID grace deadline",poster:"Poster submission"});

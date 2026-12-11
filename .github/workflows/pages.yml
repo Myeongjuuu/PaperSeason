@@ -30,6 +30,12 @@ jobs:
         run: python scripts/sync_catalog.py
       - name: Check dates and data integrity
         run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Check browser scripts and personal settings
+        run: |
+          node --check app.js
+          node --check personal.js
+          node --check i18n.js
+          node --test scripts/test_personal.cjs
       - name: Record verified data and source health
         run: |
           git config user.name "Myeongjuuu"

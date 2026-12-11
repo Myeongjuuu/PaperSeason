@@ -21,7 +21,7 @@ from lifecycle import (extract as extract_lifecycle, extract_arr, official_links
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGES = [
-    ('cfp', 'CFP 공개', '준비'), ('profile', 'OpenReview 프로필 등록', '준비'),
+    ('cfp', 'CFP 공개', '준비'), ('profile', 'OpenReview 프로필 등록', '준비'), ('coauthor_profile', '공저자 프로필·ORCID 등록 유예 마감', '준비'),
     ('abstract', '초록 제출', '제출'), ('short_abstract', '단문·확장 초록 제출 · 별도 트랙', '제출'), ('late_abstract', 'Late-breaking 초록 제출', '제출'), ('paper', '본논문 제출', '제출'),
     ('paper_update', '논문 수정 마감', '제출'), ('supplement', '추가 자료 제출', '제출'), ('desk', '사전 심사 / Phase 1', '심사'),
     ('reviewer_registration', '리뷰 기여자 등록', '제출'), ('reviewer_profile', '모든 저자 리뷰어 등록', '제출'), ('checklist', '윤리·Responsible NLP 체크리스트', '제출'),
@@ -103,7 +103,8 @@ def apply_update(c,stage,value,source,evidence,now,changes):
     records=c.setdefault('milestones',{}); previous=records.get(stage,{})
     value=value.copy()
     # A date-only source must not erase an already verified clock for that day.
-    if value.get('on') and previous.get('at') and value['on']==previous['at'][:10]:
+    range_start=stage.endswith('_start') and 'period' in previous.get('evidence','').lower() and not re.search(r'\d[:.]\d\d',previous.get('evidence',''))
+    if value.get('on') and previous.get('at') and value['on']==previous['at'][:10] and not range_start:
         value={**value,'at':previous['at'],'original':previous.get('original',previous['at'])};value.pop('on')
     if value.get('date') and stage=='conference':
         for key in ('zone',):
@@ -174,6 +175,9 @@ def main():
         discovery={'checked_at':now,'editions':discover(data,lambda url:fetch(url,attempts=1,timeout=8),datetime.now(timezone.utc))}
         discovery_path.write_text(json.dumps(discovery,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     for c in data:
+        profile=c.get('milestones',{}).get('profile',{})
+        if profile.get('source')==ARR_URL and 'one week' in profile.get('derived_rule',''):
+            c['milestones']['coauthor_profile']=c['milestones'].pop('profile')
         if c['name']=='CCN':
             for event in c['events']:
                 if event.get('label','').startswith('2쪽'):event['stage']='short_abstract'

@@ -15,12 +15,12 @@ ACTION_STAGES = {'profile', 'abstract', 'paper', 'paper_update', 'supplement',
                  'rebuttal_start', 'rebuttal_end', 'commitment', 'camera',
                  'registration', 'poster', 'slides', 'video', 'copyright',
                  'checklist', 'reviewer_registration', 'reviewer_profile', 'withdrawal',
-                 'short_abstract', 'late_abstract', 'camera_early'}
+                 'short_abstract', 'late_abstract', 'camera_early', 'coauthor_profile'}
 
 # Labels are deliberately anchored. Industry, demo, tutorial and workshop rows
 # never match a main-conference deadline by substring.
 LABELS = {
- 'cfp': r'(?:main )?call for papers (?:published|released|opens)',
+ 'cfp': r'(?:main )?call for papers (?:published|released|opens|is out)',
  'profile': r'(?:all authors? )?(?:openreview )?(?:account|profile|orcid)(?: and orcid)? (?:creation |registration )?deadline',
  'abstract': r'(?:main |full |regular )?(?:paper )?(?:abstract|paper registration)(?: submission)?(?: deadline| due)?',
  'paper': r'(?:main |full |regular |research )?(?:paper |papers? )?(?:submission deadline|submissions? due)|(?:main |full |regular |research )?papers? deadline|main submission deadline(?: \(arr\))?|(?:final )?arr submission(?: date| deadline)?',
@@ -182,6 +182,8 @@ def extract(html, venue, url, parse):
         if len(line) > 350: continue
         m = re.match(r'(.+?)\s*:\s*([A-Za-z]+\s+\d{1,2}.*20\d{2}.*|\d{1,2}\s+[A-Za-z]+\s+20\d{2}.*|20\d{2}-\d\d-\d\d)', line)
         if m: pairs.append((m[1], m[2]))
+        news=re.fullmatch(r'([A-Za-z]+\s+\d{1,2},\s+20\d{2})\s+((?:Main )?Call for papers is out)\.?',line,re.I)
+        if news:pairs.append((news[2],news[1]))
     family,problems=extract_family(p,venue,url,parse)
     updates.extend(family);issues.extend(problems)
     for label, raw in pairs:
@@ -318,11 +320,13 @@ def extract_arr(html, venue, parse):
         text = ' '.join(p.lines)
         for stage, delta, pattern in [
             ('checklist', 2, r'checklist.{0,100}48h after submission'),
-            ('profile', 7, r'all authors.{0,500}one week after submission deadline')]:
+            ('coauthor_profile', 7, r'all authors.{0,500}one week after submission deadline')]:
             rule = re.search(pattern, text, re.I)
-            if rule and (stage != 'profile' or submission['on'] >= '2026-10-01'):
+            if rule and (stage != 'coauthor_profile' or submission['on'] >= '2026-10-01'):
                 day = (date.fromisoformat(submission['on']) + timedelta(days=delta)).isoformat()
                 updates.append((stage, {'on': day, 'original': day + ' · 시각 미공개', 'derived_rule': rule[0]}, ARR_URL, f'ARR {row[0]} | {rule[0]}'))
+        rule=re.search(r'at least the submitting author must have a functional profile by the submission deadline',text,re.I)
+        if rule:updates.append(('profile',submission.copy(),ARR_URL,f'ARR {row[0]} | {rule[0]}'))
     return updates, [] if found else [{'stage': 'arr', 'reason': 'cycle-not-listed', 'source': ARR_URL}]
 
 

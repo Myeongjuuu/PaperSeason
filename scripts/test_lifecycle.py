@@ -70,6 +70,11 @@ class LifecycleExtraction(unittest.TestCase):
         updates,_=extract(table([['Reviews due','November 16, 2026']]),venue(),'https://example.org/',parse_date)
         self.assertEqual(updates[0][0],'peer_end')
 
+    def test_main_cfp_news_is_a_dated_preparation_stage(self):
+        updates,_=extract('<p>August 14, 2026 Call for papers is out.</p><p>July 28, 2026 Call for workshop proposals is out.</p>',venue(),'https://example.org/',parse_date)
+        self.assertEqual([s for s,_,_,_ in updates],['cfp'])
+        self.assertEqual(updates[0][1]['on'],'2026-08-14')
+
     def test_only_safe_official_author_links_are_followed(self):
         html='<a href="/calls/papers/">Call for papers</a><a href="/2028/cfp/">Next</a><a href="https://evil.example/cfp">Authors</a><a href="/calls/industry/">Call for papers</a><a href="chair@example.org">Author contact</a>'
         self.assertEqual(official_links(html,'https://2027.example.org/',2027),['https://2027.example.org/calls/papers/'])
@@ -101,6 +106,13 @@ class ARRCycles(unittest.TestCase):
     def test_unlisted_future_venue_has_no_invented_cycle(self):
         updates,issues=extract_arr(ARR,venue(year=2028),parse_date)
         self.assertEqual(updates,[]);self.assertEqual(issues[0]['reason'],'venue-not-listed')
+
+    def test_submitting_author_deadline_is_separate_from_coauthor_grace(self):
+        policy='<p>ALL authors must register profiles; one week after submission deadline.</p><p>At least the submitting author must have a functional profile by the submission deadline.</p>'
+        updates,_=extract_arr(ARR+policy,venue(),parse_date)
+        values={s:v for s,v,_,_ in updates}
+        self.assertEqual(values['profile']['on'],'2026-10-12')
+        self.assertEqual(values['coauthor_profile']['on'],'2026-10-19')
 
     def test_conflicting_meta_dates_show_arr_date_and_both_sources(self):
         rows=[('meta',{'on':'2026-12-18'},'https://2027.naacl.org/','CFP'),('meta',{'on':'2026-12-17'},ARR_URL,'ARR')]

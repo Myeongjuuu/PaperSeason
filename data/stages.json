@@ -10,6 +10,11 @@
     "group": "준비"
   },
   {
+    "id": "coauthor_profile",
+    "label": "공저자 프로필·ORCID 등록 유예 마감",
+    "group": "준비"
+  },
+  {
     "id": "abstract",
     "label": "초록 제출",
     "group": "제출"
