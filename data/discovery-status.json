@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T09:48:54+00:00",
+  "checked_at": "2026-12-11T10:00:00+00:00",
   "editions": [
     {
       "name": "NeurIPS",
@@ -62,7 +62,7 @@
       "year": 2028,
       "source": "https://2028.aclweb.org/",
       "status": "unconfirmed",
-      "message": "<urlopen error [Errno 11001] getaddrinfo failed>"
+      "message": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
       "name": "EMNLP",
@@ -76,14 +76,14 @@
       "year": 2028,
       "source": "https://2028.naacl.org/",
       "status": "unconfirmed",
-      "message": "<urlopen error [Errno 11001] getaddrinfo failed>"
+      "message": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
       "name": "EACL",
       "year": 2028,
       "source": "https://2028.eacl.org/",
       "status": "unconfirmed",
-      "message": "<urlopen error [Errno 11001] getaddrinfo failed>"
+      "message": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
       "name": "COLM",
@@ -104,7 +104,7 @@
       "year": 2028,
       "source": "https://2028.ijcai.org/",
       "status": "unconfirmed",
-      "message": "<urlopen error [Errno 11001] getaddrinfo failed>"
+      "message": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
       "name": "SfN",
@@ -146,7 +146,7 @@
       "year": 2028,
       "source": "https://interspeech2028.org/calls/call_for_papers/",
       "status": "unconfirmed",
-      "message": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>"
+      "message": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
     },
     {
       "name": "ICASSP",
@@ -167,7 +167,7 @@
       "year": 2028,
       "source": "https://2028.ieee-iros.org/",
       "status": "unconfirmed",
-      "message": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1081)>"
+      "message": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     {
       "name": "CoRL",
